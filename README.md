@@ -16,3 +16,8 @@ A research article in parts, written as the basis for a later video script.
 - Qurʾān text: Tanzil Uthmani (Ḥafṣ), linked to quran.com.
 - Ḥadīth numbers follow the ʿAbd al-Bāqī / Fatḥ al-Bārī numbering used by sunnah.com.
 - Templates in `research/build/*.tmpl.md` are filled by `research/build/fill.py` with the cut list `research/build/chNN.tsv`.
+
+## Reference
+
+- [Glossary](glossary.md): Arabic terms used across the parts.
+- [Sources](sources.md): every work cited, with edition and Shamela link.
