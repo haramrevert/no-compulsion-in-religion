@@ -34,3 +34,4 @@ Text is cut with `q.py` from OpenITI copies of the Shamela editions; the Shamela
 - Abd al-Razzaq Musannaf 13174: no. 18707 (same report, names Umar) = 20217 (10/168).
 - Ibn Hazm Muhalla 767 vol 12: id = page + 4911 (117=5028, 119=5030, 120=5031, 163=5074).
 - Ibn Kathir Bidaya 4445 (ed. al-Turki, Dar Hajar) vol 17: id = OpenITI ordinal + 74 (303=11047, 305=11049, 356=11100, 407=11151, 530=11274).
+- Ibn Hisham al-Saqqa 23833: 2/409=1146 (Mecca exceptions, Ibn Abi Sarh), 2/410=1147 (Ibn Khatal), 2/592=1329 (Khalid to Banu al-Harith b. Ka'b).

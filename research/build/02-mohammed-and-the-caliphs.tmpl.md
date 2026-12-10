@@ -68,6 +68,16 @@ Abū Sufyān says openly that he still doubts Mohammed's prophethood. He then pr
 
 The general rule is the ḥadīth already quoted in the [primer](00-primer.md), section 3: "I have been commanded to fight people until they bear witness that there is no god but God and that Muhammad is the Messenger of God…" (al-Bukhārī no. 25).
 
+The same pattern appears in the missions of the last years. In 10 AH Mohammed sent Khālid b. al-Walīd to the Banū l-Ḥārith b. Kaʿb at Najrān:
+
+{{Q:ish-khalid|وأمره أن يدعوهم الى الاسلام قبل ان يقاتلهم ثلاثا فإن استجابوا فاقبل منهم وان لم يفعلوا فقاتلهم}}
+
+> Then the Messenger of God sent Khālid b. al-Walīd, in Rabīʿ al-Ākhir or Jumādā l-Ūlā of the year 10, to the Banū l-Ḥārith b. Kaʿb at Najrān, **and ordered him to invite them to Islam three [times, or for three days] before fighting them: "If they respond, accept it from them; if they do not, fight them."** Khālid went out until he came to them, and sent riders in every direction calling to Islam and saying: "People, become Muslim!" **So the people became Muslim** and entered into what they were called to.
+
+Ibn Hishām, *al-Sīra al-nabawiyya*, ed. al-Saqqā 2/592 · [shamela 23833/1329](https://shamela.ws/book/23833/1329) (quoted from the Dār al-Jīl edition 5/291)
+
+The order names two outcomes only: Islam, or war. Jizya is not offered. The Arabic *thalāthan* ("three") does not say whether three days or three invitations are meant.
+
 ## 2.4 Zoroastrians ("Magians"): jizya, by precedent
 
 The Magians are not People of the Book, but the sources record that they were allowed to pay jizya. The ground given is a precedent of Mohammed's, accepted late by ʿUmar:
@@ -225,18 +235,64 @@ al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 5/128–129 · [shamela 9783/2589]
 
 In both accounts the apostates were offered Islam on pain of death, and the one who refused was killed. In Abū l-Ṭufayl's report the refusers were fought as a group, their men killed and their children taken captive. The Christians who had never been Muslims were not forced to convert. In Abū Mikhnaf's account they were enslaved for breaking the dhimma (withholding jizya and joining the revolt), and ʿAlī approved the commander's conduct. Neither account cites 2:256.
 
-## 2.9 Summary: who was forced, and on what ground
+## 2.9 Apostates: the verse was never applied to leaving Islam
+
+Every report in this part in which 2:256 is cited concerns a non-Muslim under Muslim rule (2.6). None concerns a Muslim who leaves Islam. The reports on apostates, from Mohammed through the four caliphs, are collected here.
+
+**At the conquest of Mecca (8 AH).** Mohammed's general order was to fight only those who fought. Ibn Isḥāq names the exceptions, and gives apostasy as the ground for two of them:
+
+{{Q:ish-fath|وإنما أمر رسول الله صلى الله عليه وسلم بقتله لأنه قد كا ن أسلم وكان يكتب لرسول الله صلى الله عليه وسلم الوحى فارتد مشركا}}
+
+> The Messenger of God had instructed his commanders, when he ordered them to enter Mecca, to fight only those who fought them, except that he named a group whom he ordered killed even if they were found under the curtains of the Kaʿba. Among them was ʿAbd Allāh b. Saʿd, of the Banū ʿĀmir b. Luʾayy. **The Messenger of God ordered him killed only because he had become Muslim and used to write down the revelation for the Messenger of God, then apostatised as a polytheist** and went back to Quraysh. He fled to ʿUthmān b. ʿAffān, his foster-brother, who hid him until he brought him to the Messenger of God after the people and the Meccans had settled, and asked protection for him. They claim that the Messenger of God was silent a long time, then said: "Yes." When ʿUthmān had left him, the Messenger of God said to the Companions around him: **"I kept silent so that one of you would get up and strike his neck."** A man of the Anṣār said: "Why did you not signal to me, Messenger of God?" He said: "A prophet does not kill by a signal."
+
+Ibn Hishām, *al-Sīra al-nabawiyya*, ed. al-Saqqā 2/409 · [shamela 23833/1146](https://shamela.ws/book/23833/1146) (quoted from the Dār al-Jīl edition 5/69–70)
+
+Ibn Isḥāq hedges the last scene ("they claim", *zaʿamū*). ʿAbd Allāh b. Saʿd b. Abī Sarḥ lived because ʿUthmān interceded, and Ibn Hishām adds that he later became Muslim again and that ʿUmar and then ʿUthmān gave him official posts.
+
+{{Q:ish-khatal|إنما أمر بقتله أنه كان مسلما}}
+
+> And ʿAbd Allāh b. Khaṭal, a man of the Banū Taym b. Ghālib: **he ordered him killed only because he had been a Muslim.** The Messenger of God sent him to collect the alms-tax, with a man of the Anṣār, and he had a freedman with him who served him and was a Muslim. He stopped at a halt and ordered the freedman to slaughter a goat and prepare food for him, and slept. He woke and the man had prepared nothing, so he attacked and killed him, **then apostatised as a polytheist.**
+
+Ibn Hishām, *al-Sīra al-nabawiyya*, ed. al-Saqqā 2/410 · [shamela 23833/1147](https://shamela.ws/book/23833/1147) (quoted from the Dār al-Jīl edition 5/70)
+
+Ibn Khaṭal had also killed a Muslim, so his case combines murder and apostasy. Ibn Isḥāq's wording puts the ground in his having been a Muslim.
+
+**Muʿādh in Yemen.** In al-Bukhārī's report Abū Mūsā, governor in Yemen, had a prisoner when Muʿādh b. Jabal arrived:
+
+{{Q:bukh-muadh|كان يهوديا فأسلم ثم تهود، قال: اجلس، قال: لا أجلس حتى يقتل، قضاء الله ورسوله}}
+
+> And there was a man with him, bound. He said: "What is this?" He said: **"He was a Jew, became Muslim, then became a Jew again."** He said: "Sit down." **He said: "I will not sit until he is killed: the judgement of God and His Messenger"**, three times. So he gave the order and he was killed.
+
+al-Bukhārī, *al-Ṣaḥīḥ*, Kitāb Istitābat al-murtaddīn, no. 6923 · [sunnah.com/bukhari:6923](https://sunnah.com/bukhari:6923)
+
+The man was a Jew by origin, exactly the kind of person whom 2:256 protected on al-Ṭabarī's reading. Once he had become Muslim, the verse no longer covered his return to Judaism.
+
+**The pattern.** The other reports have already been quoted:
+
+| Who | What the source reports | Where |
+|---|---|---|
+| Mohammed | "Whoever changes his religion, kill him" | al-Bukhārī 6922 (2.8) |
+| Mohammed, at Mecca | ʿAbd Allāh b. Saʿd and Ibn Khaṭal excluded from the amnesty for apostasy | Ibn Hishām (above) |
+| Muʿādh, in Yemen | A Jewish convert who returned to Judaism killed: "the judgement of God and His Messenger" | al-Bukhārī 6923 (above) |
+| Abū Bakr | War on the tribes that left Islam or refused zakāt | al-Bukhārī 1400 (2.5) |
+| ʿUthmān (or ʿUmar) | Musaylima's followers in Kufa offered Islam, the rest killed | al-Bayhaqī 16852; ʿAbd al-Razzāq 18707 (2.7) |
+| ʿAlī | Apostates burned; Ibn ʿAbbās objects only to the method | al-Bukhārī 6922 (2.8) |
+| ʿAlī's commander | Christian converts who reverted offered Islam, the one who refused beheaded; ʿAlī approves | al-Ṭabarī, year 38 (2.8) |
+
+No report in this material applies 2:256 to an apostate. The jurists later state this openly. Ibn Rushd reports that "they agreed that the man is killed" (Part 4, 4.2), and Ibn Ḥazm writes that "the community is agreed on forcing the apostate from his religion", which is why, he says, the verse "is not on its apparent sense" (Part 4, 4.6). The disputes are only over women, over whether repentance must first be offered and for how long, and over the forced convert (Part 4, 4.5).
+
+## 2.10 Summary: who was forced, and on what ground
 
 | Group | Treatment in the sources | Ground the sources give |
 |---|---|---|
-| Arab polytheists | Islam or the sword; no jizya | "I have been commanded to fight people until…" (Bukhārī 25); the consensus al-Ṭabarī reports |
+| Arab polytheists | Islam or the sword; no jizya (Abū Sufyān; Khālid at Najrān) | "I have been commanded to fight people until…" (Bukhārī 25); the consensus al-Ṭabarī reports |
 | Jews of Medina | Not forced to say the shahāda; exiled or, in Qurayẓa's case, men killed unless they converted | People of the Book; "the land belongs to God and His Messenger" (Muslim 1765); their alleged hostility |
 | Jews and Christians of Arabia | To be expelled "until I leave none but Muslims" (Muslim 1767); ʿUmar expelled them from the Ḥijāz | Mohammed's instruction |
 | Magians | Jizya accepted | Mohammed's precedent at Hajar (Bukhārī 3157) |
 | Berbers | Jizya accepted (ʿUthmān) | al-Zuhrī's report in the *Muwaṭṭaʾ* |
 | Christian Arabs (Taghlib) | Adults keep Christianity; children may not be raised Christian, on pain of losing protection | ʿUmar's pact; ʿAlī's reported threat |
 | Individual dhimmīs and slaves | Invited, not forced (ʿUmar and the old woman, ʿUmar and Wasq) | 2:256, read as limited to dhimmīs and slaves (Abū ʿUbayd) |
-| Apostates | Offered Islam, killed if they refused (ʿUthmān or ʿUmar via Ibn Masʿūd; ʿAlī's commander at the Banū Nājiya); Muslims who refused zakāt were fought | "Whoever changes his religion, kill him" (Bukhārī 6922); Abū Bakr's ruling (Bukhārī 1400) |
+| Apostates (2.9) | Excluded from the Mecca amnesty; offered Islam, killed if they refused (ʿUthmān or ʿUmar via Ibn Masʿūd; ʿAlī's commander at the Banū Nājiya); Muslims who refused zakāt were fought | "Whoever changes his religion, kill him" (Bukhārī 6922); Abū Bakr's ruling (Bukhārī 1400) |
 | Peoples outside Arabia | Islam, jizya, or war (the three options); Ribʿī's speech | jihād al-ṭalab, as the [primer](00-primer.md) defines it |
 
 **Answer to the brief's question.** In the sources, Mohammed and the first caliphs forced the outward profession of Islam on two groups: Arab polytheists and apostates (including, under Abū Bakr, Muslims who refused zakāt). They did not force it on Jews, Christians or Magians who submitted and paid. The ground the sources give for that exemption is the jizya arrangement, which is exactly the reading of 2:256 that al-Ṭabarī and Abū ʿUbayd adopt. Every report in which ʿUmar cites "There is no compulsion in religion" concerns a Christian under Muslim rule (a dhimmī woman, a slave). None concerns a polytheist or an apostate.
