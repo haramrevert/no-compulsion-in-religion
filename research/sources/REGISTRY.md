@@ -26,3 +26,10 @@ Text is cut with `q.py` from OpenITI copies of the Shamela editions; the Shamela
 - Abū ʿUbayd Amwāl no. 70 = 12999/68, no. 71 = 69, its end "حين نصروا أولادهم" = 70 (pp. 36-37)
 - Riḍā Manār 1/97 = 12304/96, 1/98 = 97 (id = page - 1)
 - Offset-inferred ids confirmed by the user on Shamela (2026-12-10): 21739/412, 21739/929, 2176/469, 2176/579, 767/2110, 21613/2376, 8183/1841.
+
+## Group C research, 2026-12-10 (all probed)
+- al-Tabari Tarikh 9783: 2/418=1043 (Badr), 2/499=1124 (Uhud), 5/125=2586, 5/126=2587, 5/128=2589, 5/129=2590 (Banu Najiya), 8/631=4977 (Mihna letter 218). Vol starts: 2=630, 3=1283, 4=1896, 5=2466, 6=3087, 7=3703, 8=4353, 9=5015, 10=5676.
+- Malik Muwatta 1699: Zakat no. 41 (jizya from Berbers) = 816 (1/278).
+- Bayhaqi Sunan kubra 7861: no. 16852 (Uthman, Kufa apostates) = 19230 (8/350).
+- Abd al-Razzaq Musannaf 13174: no. 18707 (same report, names Umar) = 20217 (10/168).
+- Ibn Hazm Muhalla 767 vol 12: id = page + 4911 (117=5028, 119=5030, 120=5031, 163=5074).

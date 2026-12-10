@@ -147,7 +147,39 @@ al-Ṭabarī, *Tārīkh al-rusul wa-l-mulūk*, ed. Dār al-Turāth 3/520 · [sha
 
 al-Ṭabarī takes this from **Sayf b. ʿUmar** (via al-Sarī and Shuʿayb), the source of most of his account of al-Qādisiyya. The ḥadīth critics grade Sayf as weak. By the standard of the history writers, which is the standard this study applies to historical reports, the account is admitted. The speech does not mention jizya, which the other reports make the second option. It sets out the campaign as the project presumes: a religious war of "seeking", in which "whoever refuses" is fought.
 
-## 2.7 ʿAlī (r. 35–40 AH): apostates
+## 2.7 ʿUthmān (r. 23–35 AH): jizya and apostates
+
+The sources examined here hold few legal reports from ʿUthmān on this subject. Two bear on it.
+
+**Jizya from the Berbers.** Mālik gives al-Zuhrī's statement, without a chain back to the events ("it reached me"):
+
+{{Q:mw-barbar|وأن عثمان بن عفان أخذها من البربر}}
+
+> Yaḥyā related to me from Mālik, from Ibn Shihāb [al-Zuhrī], who said: It reached me that the Messenger of God took jizya from the Magians of Baḥrayn, that ʿUmar b. al-Khaṭṭāb took it from the Magians of Persia, **and that ʿUthmān b. ʿAffān took it from the Berbers.**
+
+Mālik, *al-Muwaṭṭaʾ*, Kitāb al-Zakāt, bāb jizyat ahl al-kitāb wa-l-majūs, no. 41 (ed. ʿAbd al-Bāqī 1/278) · [shamela 1699/816](https://shamela.ws/book/1699/816)
+
+The report does not say what religion these Berbers followed, so it cannot settle the schools' dispute over who may pay jizya (Part 4, 4.3). It does show ʿUthmān extending the jizya arrangement to a newly conquered people.
+
+**Apostates in Kufa.** Ibn Masʿūd arrested men in Kufa who were spreading the teaching of Musaylima, the rival prophet. In al-Bayhaqī's version he wrote to ʿUthmān:
+
+{{Q:bq-uthman|فمن قبلها وبرئ من مسيلمة فلا تقتله، ومن لزم دين مسيلمة فاقتله}}
+
+> ʿAbd Allāh b. Masʿūd seized men in Kufa who were reviving the teaching of Musaylima the liar and calling people to it. He wrote about them to ʿUthmān b. ʿAffān, and ʿUthmān wrote: "Offer them the religion of truth and the testimony that there is no god but God and that Muḥammad is the Messenger of God. **Whoever accepts it and renounces Musaylima, do not kill him; whoever holds to the religion of Musaylima, kill him.**" Some men accepted it and were left alone; some held to Musaylima's religion and were killed.
+
+al-Bayhaqī (d. 458), *al-Sunan al-kubrā*, no. 16852 (ed. ʿAṭā, 8/350) · [shamela 7861/19230](https://shamela.ws/book/7861/19230)
+
+ʿAbd al-Razzāq gives the same report through the same Successor (ʿUbayd Allāh b. ʿAbd Allāh b. ʿUtba, from his father), but names the caliph as ʿUmar:
+
+{{Q:ar-umar|فإن قبلوها , فخل عنهم , وإن لم يقبلوها , فاقتلهم}}
+
+> Ibn Masʿūd seized people from Iraq who had apostatised from Islam and wrote about them to ʿUmar, who wrote to him: "Offer them the religion of truth and the testimony that there is no god but God. **If they accept it, let them go; if they do not accept it, kill them.**" Some of them accepted it and he left them; some did not accept it and he killed them.
+
+ʿAbd al-Razzāq (d. 211), *al-Muṣannaf*, no. 18707 (ed. al-Aʿẓamī, 10/168) · [shamela 13174/20217](https://shamela.ws/book/13174/20217)
+
+The two versions disagree on the caliph, not on the ruling: Islam or death for apostates, after one offer. Ibn Ḥazm names ʿUthmān among those through whom the order to kill the apostate is transmitted (Part 4, 4.6).
+
+## 2.8 ʿAlī (r. 35–40 AH): apostates
 
 Besides the Taghlib report above, the best-attested report about ʿAlī and non-Muslims concerns apostates. ʿAlī burned a group of them, and Ibn ʿAbbās objected only to the method:
 
@@ -157,7 +189,43 @@ Besides the Taghlib report above, the best-attested report about ʿAlī and non-
 
 al-Bukhārī, *al-Ṣaḥīḥ*, no. 6922 · [sunnah.com/bukhari:6922](https://sunnah.com/bukhari:6922)
 
-## 2.8 Summary: who was forced, and on what ground
+**The Banū Nājiya (38 AH).** al-Ṭabarī gives a detailed account of ʿAlī's war against al-Khirrīt b. Rāshid of the Banū Nājiya, who rebelled after the arbitration of Ṣiffīn. Most of it comes from **Abū Mikhnaf** (d. 157), a Kufan historian whom the ḥadīth critics reject. By the history writers' standard it is admitted, as with Sayf in 2.6. Among al-Khirrīt's followers were Christians who had become Muslims and then went back. al-Khirrīt warned them what ʿAlī's ruling was:
+
+{{Q:tt-najiya-claim|وإن حكمه فيهم لضرب العنق ساعة يستمكن منهم}}
+
+> Among them were many Christians who had become Muslims. When the people fell into dispute, they said: "By God, our religion that we left is better and more rightly guided than the religion of these people. Their religion does not stop them from shedding blood, making the roads unsafe and seizing property." So they went back to their religion. al-Khirrīt met them and said: "Woe to you, do you know ʿAlī's ruling on a Christian who became Muslim and then went back to his Christianity? By God, he will not listen to a word from them, accept any excuse, or accept repentance from them, nor invite them to it. **His ruling on them is that their necks are struck the moment he gets hold of them.**"
+
+al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 5/125 · [shamela 9783/2586](https://shamela.ws/book/9783/2586) (quoted from the ʿIlmiyya edition 3/144)
+
+This is a rebel's description, given to rally his men, and the outcome below does not match it: repentance was offered. al-Ṭabarī also gives a report with his own chain, from the Companion Abū l-Ṭufayl:
+
+{{Q:tt-najiya-tufayl|إذا مسحت رأسي ثلاث مرات فشدوا عليهم فاقتلوا المقاتلة واسبوا الذرية}}
+
+> Abū l-Ṭufayl said: I was in the army that ʿAlī b. Abī Ṭālib sent against the Banū Nājiya. We reached them and found them in three groups. Our commander said to one group, "What are you?" They said, "We are Christians. We have seen no religion better than ours, and we have held to it." He said to them, "Stand aside." He said to the next group, "What are you?" They said, "We were Christians and became Muslims, and we have held to our Islam." He said to them, "Stand aside." Then he said to the third group, "What are you?" They said, "We are people who were Christians and became Muslims, and we have seen no religion better than our first one." **He said to them, "Become Muslims," and they refused. He said to his men, "When I wipe my head three times, charge them, kill the fighting men and take the children captive."** The children were brought to ʿAlī. Maṣqala b. Hubayra came and bought them for two hundred thousand, brought one hundred thousand, and ʿAlī would not accept it. He went off with the money. Maṣqala went to the captives, freed them, and joined Muʿāwiya. ʿAlī was asked, "Will you not take the children?" He said, "No," **and he did not touch them.**
+
+al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 5/125–126 · [shamela 9783/2586](https://shamela.ws/book/9783/2586), [2587](https://shamela.ws/book/9783/2587)
+
+In Abū Mikhnaf's account the commander, Maʿqil b. Qays, sorted the captives after the battle:
+
+{{Q:tt-najiya-outcome|وأما من كان ارتد فعرض عليهم الإسلام فرجعوا وخلى سبيلهم وسبيل عيالهم إلا شيخا منهم نصرانيا}}
+
+> As for those who were Muslims, he released them, took their oath of allegiance and left them their families. **As for those who had apostatised, he offered them Islam, and they returned, and he let them and their families go, except an old Christian man among them** called al-Rumāḥis b. Manṣūr, who said: "By God, I have not slipped once since I reached the age of reason, except when I left my religion, the religion of truth, for your religion, the religion of evil. No, by God, I will not leave my religion or come near yours as long as I live." **So he brought him forward and struck his neck.**
+
+Maʿqil's report to ʿAlī states the policy, and gives the reason the Christians were enslaved:
+
+{{Q:tt-najiya-letter|وأما من ارتد فإنا عرضنا عليه الرجوع إلى الإسلام وإلا قتلناه}}
+
+> As for those who were Muslims, we spared them, took their oath of allegiance to the Commander of the Faithful and took from them the alms-tax they owed. **As for those who apostatised, we offered them return to Islam, or else we would kill them. They returned, except one man, and we killed him.** As for the Christians, we took them captive and have brought them, **to be a deterrent to the people of the dhimma after them, so that they do not withhold the jizya** and do not dare to fight the people of the qibla. They are the people of humiliation and abasement.
+
+{{Q:tt-najiya-ali|فقال له أحسنت وأصبت}}
+
+> Maʿqil b. Qays came to the Commander of the Faithful and told him what he had done in that matter, **and he said to him: "You did well and acted rightly."**
+
+al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 5/128–129 · [shamela 9783/2589](https://shamela.ws/book/9783/2589), [2590](https://shamela.ws/book/9783/2590) (quoted from the ʿIlmiyya edition 3/145–146)
+
+In both accounts the apostates were offered Islam on pain of death, and the one who refused was killed. In Abū l-Ṭufayl's report the refusers were fought as a group, their men killed and their children taken captive. The Christians who had never been Muslims were not forced to convert. In Abū Mikhnaf's account they were enslaved for breaking the dhimma (withholding jizya and joining the revolt), and ʿAlī approved the commander's conduct. Neither account cites 2:256.
+
+## 2.9 Summary: who was forced, and on what ground
 
 | Group | Treatment in the sources | Ground the sources give |
 |---|---|---|
@@ -165,9 +233,10 @@ al-Bukhārī, *al-Ṣaḥīḥ*, no. 6922 · [sunnah.com/bukhari:6922](https://s
 | Jews of Medina | Not forced to say the shahāda; exiled or, in Qurayẓa's case, men killed unless they converted | People of the Book; "the land belongs to God and His Messenger" (Muslim 1765); their alleged hostility |
 | Jews and Christians of Arabia | To be expelled "until I leave none but Muslims" (Muslim 1767); ʿUmar expelled them from the Ḥijāz | Mohammed's instruction |
 | Magians | Jizya accepted | Mohammed's precedent at Hajar (Bukhārī 3157) |
+| Berbers | Jizya accepted (ʿUthmān) | al-Zuhrī's report in the *Muwaṭṭaʾ* |
 | Christian Arabs (Taghlib) | Adults keep Christianity; children may not be raised Christian, on pain of losing protection | ʿUmar's pact; ʿAlī's reported threat |
 | Individual dhimmīs and slaves | Invited, not forced (ʿUmar and the old woman, ʿUmar and Wasq) | 2:256, read as limited to dhimmīs and slaves (Abū ʿUbayd) |
-| Apostates | Killed; Muslims who refused zakāt were fought | "Whoever changes his religion, kill him" (Bukhārī 6922); Abū Bakr's ruling (Bukhārī 1400) |
+| Apostates | Offered Islam, killed if they refused (ʿUthmān or ʿUmar via Ibn Masʿūd; ʿAlī's commander at the Banū Nājiya); Muslims who refused zakāt were fought | "Whoever changes his religion, kill him" (Bukhārī 6922); Abū Bakr's ruling (Bukhārī 1400) |
 | Peoples outside Arabia | Islam, jizya, or war (the three options); Ribʿī's speech | jihād al-ṭalab, as the [primer](00-primer.md) defines it |
 
 **Answer to the brief's question.** In the sources, Mohammed and the first caliphs forced the outward profession of Islam on two groups: Arab polytheists and apostates (including, under Abū Bakr, Muslims who refused zakāt). They did not force it on Jews, Christians or Magians who submitted and paid. The ground the sources give for that exemption is the jizya arrangement, which is exactly the reading of 2:256 that al-Ṭabarī and Abū ʿUbayd adopt. Every report in which ʿUmar cites "There is no compulsion in religion" concerns a Christian under Muslim rule (a dhimmī woman, a slave). None concerns a polytheist or an apostate.

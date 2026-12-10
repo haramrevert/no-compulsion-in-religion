@@ -40,6 +40,9 @@ Every Arabic quotation in the parts is cut from an OpenITI digital copy (the com
 |---|---|---|---|---|
 | Ibn Hishām (d. 213) | *al-Sīra al-nabawiyya* | ed. al-Saqqā | [23833](https://shamela.ws/book/23833) | 2 |
 | Abū ʿUbayd (d. 224) | *Kitāb al-Amwāl* | | [12999](https://shamela.ws/book/12999) | 2 |
+| Mālik (d. 179) | *al-Muwaṭṭaʾ* (Yaḥyā's recension) | ed. ʿAbd al-Bāqī | [1699](https://shamela.ws/book/1699) | 2 |
+| ʿAbd al-Razzāq (d. 211) | *al-Muṣannaf* | ed. al-Aʿẓamī | [13174](https://shamela.ws/book/13174) | 2 |
+| al-Bayhaqī (d. 458), Shāfiʿī | *al-Sunan al-kubrā* | ed. ʿAṭā (Dār al-Kutub al-ʿIlmiyya) | [7861](https://shamela.ws/book/7861) | 2 |
 | al-Ṭabarī (d. 310) | *Tārīkh al-rusul wa-l-mulūk* | Dār al-Turāth (quoted from the ʿIlmiyya text) | [9783](https://shamela.ws/book/9783) | 2, 3 |
 | ʿAbd al-Wāḥid al-Marrākushī (wrote 621) | *al-Muʿjib fī talkhīṣ akhbār al-Maghrib* | ed. al-Hawwārī | [8559](https://shamela.ws/book/8559) | 3 |
 | Ibn Khaldūn (d. 808), Mālikī | *al-Muqaddima* (vol. 1 of *Tārīkh Ibn Khaldūn*) | Dār Iḥyāʾ al-Turāth (quoted pages); links to Dār al-Fikr ed. (Khalīl Shaḥāda, 1981) | [12320](https://shamela.ws/book/12320) | primer, 3 |

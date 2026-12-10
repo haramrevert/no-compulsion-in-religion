@@ -28,7 +28,21 @@ The date of that expulsion is itself disputed in the earliest sources. al-Bukhā
 
 al-Bukhārī, *al-Ṣaḥīḥ*, Kitāb al-Maghāzī, bāb ḥadīth Banī l-Naḍīr (before no. 4028), ed. al-Sulṭāniyya 5/88 · [sunnah.com/bukhari:4028](https://sunnah.com/bukhari:4028)
 
-Badr was fought in Ramaḍān 2 AH and Uḥud in Shawwāl 3 AH. So the verse falls either in early 3 AH (al-Zuhrī) or in 4 AH (Ibn Isḥāq, after Biʾr Maʿūna). Either way it belongs to the **early Medinan period**, when Mohammed had a base in Medina but did not yet rule Arabia.
+al-Ṭabarī dates the two battles in his annals. Under the year 2:
+
+{{Q:tt-badr|وذلك في شهر رمضان منها}}
+
+> In it took place the great battle of Badr between the Messenger of God and the unbelievers of Quraysh, **and that was in the month of Ramaḍān of that year.**
+
+al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 2/418 · [shamela 9783/1043](https://shamela.ws/book/9783/1043) (quoted from the ʿIlmiyya edition 2/19)
+
+{{Q:tt-uhud|وكانت في شوال يوم السبت لسبع ليال خلون منه فيما قيل من سنة ثلاث من الهجرة}}
+
+> In it [the year 3] took place the Messenger of God's campaign of Uḥud, **and it was in Shawwāl, on Saturday, the seventh of the month, as is said, in the year 3 of the Hijra.**
+
+al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 2/499 · [shamela 9783/1124](https://shamela.ws/book/9783/1124) (quoted from the ʿIlmiyya edition 2/58)
+
+So Badr was fought in Ramaḍān 2 AH and Uḥud in Shawwāl 3 AH, and the verse falls either in early 3 AH (al-Zuhrī) or in 4 AH (Ibn Isḥāq, after Biʾr Maʿūna). Either way it belongs to the **early Medinan period**, when Mohammed had a base in Medina but did not yet rule Arabia.
 
 The verses that later commentators set against it come from **Sūrat Barāʾa** (also called al-Tawba, sūra 9). A Companion, al-Barāʾ b. ʿĀzib, is reported to have said:
 

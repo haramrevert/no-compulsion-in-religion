@@ -230,7 +230,7 @@ So the Ḥanafī school has both views. Qāḍīkhān's *Fatāwā* (*al-Khāniyy
 | Mālikī | Valid ("by consensus") | Valid | Not established; reverter excused (Ibn al-Qāsim, Aṣbagh) | Ashhab: reverter killed |
 | Shāfiʿī | Valid | Valid | Not valid (*al-aṣaḥḥ*) | A weaker view inside the school; al-Qarāfī ascribes Ashhab's view to al-Shāfiʿī |
 | Ḥanbalī | Valid | Valid | Not valid until he stays Muslim freely; 2:256 cited | Muḥammad b. al-Ḥasan's view refuted |
-| Ẓāhirī | Ḥarbīs other than People of the Book may be forced | Not examined in this study | Not forced (4.6) | |
+| Ẓāhirī | Ḥarbīs other than People of the Book may be forced | Forced: asked to repent, killed if he refuses (4.6) | Not forced; but a dhimmī who changes to another religion is forced into Islam or killed (4.6) | |
 
 Every school allows the threat "Become Muslim or we will kill you" against the ḥarbī and the apostate, and counts the result. The disagreement is only over the dhimmī. Where 2:256 is cited as a rule in this material, it is cited for the dhimmī.
 
@@ -257,6 +257,44 @@ The school that is defined by holding to the apparent sense (*ẓāhir*) of the 
 > If they say: God said {There is no compulsion in religion}, we say: Yes, **we do not force them into Islam, nor into prayer, zakāt, fasting or pilgrimage; but whenever they have a case, we judge it by the ruling of Islam.**
 
 Ibn Ḥazm, *al-Muḥallā* 12/68 · [shamela 767/4979](https://shamela.ws/book/767/4979)
+
+**The apostate, and the unbeliever who changes religion.** In his chapter on apostates (*al-Muḥallā*, question 2199), Ibn Ḥazm takes up a further case: a Jew or Christian under Muslim rule who leaves his religion for another non-Muslim one. Abū Ḥanīfa, Mālik and Abū Thawr leave him alone. al-Shāfiʿī and Dāwūd do not. Ibn Ḥazm reports his own school's view:
+
+{{Q:ih-ashab|بل يجبر على الإسلام وإلا قتل}}
+
+> **And this is what our companions say, except that they do not hold that he is sent to the Abode of War; rather, he is forced into Islam, or else killed.**
+
+Ibn Ḥazm, *al-Muḥallā* 12/117 · [shamela 767/5028](https://shamela.ws/book/767/5028)
+
+Those who would leave him alone cite 2:256. Ibn Ḥazm answers:
+
+{{Q:ih-ikrah|لأن الأمة مجمعة على إكراه المرتد عن دينه، فمن قائل: يكره ولا يقتل، ومن قائل، يكره ويقتل}}
+
+> As for the words of God {There is no compulsion in religion} [2:256], they are no proof for them, because no one in the whole community has disagreed that this verse is not on its apparent sense, **because the community is agreed on forcing the apostate from his religion: some say he is forced and not killed, and some say he is forced and killed.**
+
+{{Q:ih-yujbar|والذي نقول به: فإنه يجبر على الرجوع إلى الإسلام ولا بد}}
+
+> **What we hold is that he is forced to return to Islam, without fail**, and is not allowed to go back to the religion he left.
+
+Ibn Ḥazm, *al-Muḥallā* 12/118–119 · [shamela 767/5030](https://shamela.ws/book/767/5030)
+
+The wording "return to Islam" is the text's own. The person in question was never a Muslim. Ibn Ḥazm then states the general rule for every unbeliever after Sūrat Barāʾa:
+
+{{Q:ih-mushrik|فلا يحل ترك مشرك أصلا، إلا بأن يقتل، أو يسلم}}
+
+> **It is not lawful to leave any polytheist alone at all, except that he is killed or becomes Muslim**, or his treaty is cast back to him once he can be killed wherever found; unless he is of the children of those given the Book, in which case he is confirmed on jizya and abasement, as God commanded; or he seeks protection and is protected until the Qurʾān is read to him, and is then returned to his place of safety without fail, until he becomes Muslim, and is not left longer than that; or he is an envoy, left for the time it takes to deliver his message and take its answer, and is then returned to his country. Beyond these, it is killing without fail, or Islam, as God commanded in the text of the Qurʾān.
+
+Ibn Ḥazm, *al-Muḥallā* 12/120–121 · [shamela 767/5031](https://shamela.ws/book/767/5031)
+
+On the apostate himself, Ibn Ḥazm reports every view from "killed whether or not he repents" to "asked to repent forever and never killed". After a long argument against those who say the apostate is not killed, he concludes:
+
+{{Q:ih-qatl|فإذ قد بطلت هذه المقالة من أن لا يقتل المرتد}}
+
+> So the warning of the Prophet that killing the apostate would become obligatory is established … and that was abrogated by what we have related from Ibn ʿAbbās, Ibn Masʿūd, ʿUthmān and Muʿādh from the Messenger of God. **Since this view, that the apostate is not killed, has been shown false**, and it is established that whoever holds it has clung to an abrogated ruling, there remains only the view of those who say he is asked to repent, which we have set out.
+
+Ibn Ḥazm, *al-Muḥallā* 12/163–164 · [shamela 767/5074](https://shamela.ws/book/767/5074)
+
+So the Ẓāhirī position matches the four schools on the apostate: he is asked to repent and killed if he refuses. It goes further than the Ḥanafīs and Mālikīs on a Jew or Christian who changes religion, who is forced into Islam or killed. Ibn Ḥazm treats 2:256 as giving no protection in either case.
 
 ## 4.7 Creed: did ʿaqīda change the meaning or the ruling?
 

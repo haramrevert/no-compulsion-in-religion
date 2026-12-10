@@ -67,7 +67,21 @@ Ibn Khaldūn, *al-Muqaddima* 1/447–448 · [shamela 12320/564](https://shamela.
 
 ### Aḥmad b. Ḥanbal (d. 241): a creed imposed by the caliph
 
-The fourth school was formed under direct state pressure on a question of creed. From 218 the caliph al-Maʾmūn, followed by al-Muʿtaṣim and al-Wāthiq, required judges and scholars to affirm that the Qurʾān was created, the position of the Muʿtazila. This test is called the **Miḥna** ("ordeal"). al-Ṭabarī records Aḥmad's answer when he was examined:
+The fourth school was formed under direct state pressure on a question of creed. From 218 the caliph al-Maʾmūn, followed by al-Muʿtaṣim and al-Wāthiq, required judges and scholars to affirm that the Qurʾān was created, the position of the Muʿtazila. This test is called the **Miḥna** ("ordeal"). al-Ṭabarī dates its start to the year 218:
+
+<div dir="rtl" lang="ar">
+
+> وفي هذه السنة كتب المأمون إلى إسحاق بن إبراهيم في امتحان القضاة والمحدثين وأمر بإشخاص جماعة منهم إليه إلى الرقة **وكان ذلك أول كتاب كتب في ذلك**
+
+</div>
+
+<!-- `q.py cut 0325AH/data/0310Tabari/0310Tabari.Tarikh/0310Tabari.Tarikh.ShamAY0033812-ara2 'وفي هذه السنة كتب المأمون إلى إسحاق بن إبراهيم في امتحان القضاة' 'وكان ذلك أول كتاب كتب في ذلك'` (OpenITI pages 5/186) -->
+
+> In this year al-Maʾmūn wrote to Isḥāq b. Ibrāhīm about examining the judges and the ḥadīth scholars, and ordered a group of them sent to him at al-Raqqa. **That was the first letter written on the matter.**
+
+al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 8/631 · [shamela 9783/4977](https://shamela.ws/book/9783/4977) (quoted from the ʿIlmiyya edition 5/186)
+
+He records Aḥmad's answer when he was examined:
 
 <div dir="rtl" lang="ar">
 
@@ -340,7 +354,7 @@ What the passage establishes:
 
 - From the start of Almohad rule ("since the rule of the Maṣmūda began"), not only under Abū Yūsuf, no Jew or Christian was granted the status of a protected jizya-payer (*dhimmī*), and no synagogue or church stood. This is the status that, in al-Ṭabarī's and Abū ʿUbayd's reading of 2:256 ([Part 1](01-the-verse.md) and [Part 2](02-mohammed-and-the-caliphs.md)), is exactly what protects People of the Book from compulsion.
 - The Jews who remained professed Islam. al-Marrākushī does not say in this passage how they came to do so. With no dhimma available, the ruler's own words show what applied to anyone judged an unbeliever: the men killed and the women and children enslaved. His doubt ("God knows best what their breasts conceal") is about sincerity, which shows the profession was not taken as freely chosen.
-- The ruler treats them as suspected apostates, not as dhimmīs. That is the logic of the apostasy ruling (Part 2, 2.7) applied to forced converts.
+- The ruler treats them as suspected apostates, not as dhimmīs. That is the logic of the apostasy ruling (Part 2, 2.8) applied to forced converts.
 
 The Mālikī school, like the other Sunni schools, accepts jizya from Jews and Christians (Part 4 quotes each school's book). The Almohad policy therefore stood outside every Sunni school on this point, in the same reign that burned the Mālikī books.
 
