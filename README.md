@@ -4,7 +4,7 @@ A research article in parts, written as the basis for a later video script.
 
 | Part | File | Status |
 |---|---|---|
-| Primer: Islam's sources and how its law works | `00-primer.md` | planned |
+| Primer: how Islam's sources and law work | [`00-primer.md`](00-primer.md) | draft |
 | 1. The verse, its date and the reasons given for it | [`01-the-verse.md`](01-the-verse.md) | draft |
 | 2. Mohammed and the four first caliphs | `02-mohammed-and-the-caliphs.md` | planned |
 | 3. The madhhabs and the empires | `03-madhhabs-and-empires.md` | planned |
