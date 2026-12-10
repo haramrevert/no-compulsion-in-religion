@@ -31,7 +31,7 @@ def rep(m):
     return f'<div dir="rtl" lang="ar">\n\n> {txt}\n\n</div>\n\n<!-- `q.py {shown}` (OpenITI pages {pages}) -->'
 t = re.sub(r'\{\{A:(\d+):(\d+)\}\}', ayah, t)
 t2 = re.sub(r'\{\{Q:([\w-]+)((?:\|[^}|]+)*)\}\}', rep, t)
-missing = re.findall(r'\{\{Q:[^}]*\}\}', t2)
+missing = re.findall(r'\{\{[QA]:.{0,60}', t2)
 if missing: sys.exit(f'unfilled {missing}')
 open(sys.argv[3], 'w', encoding='utf-8').write(t2)
 print('filled', len(cuts))

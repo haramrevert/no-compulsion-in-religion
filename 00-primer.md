@@ -41,7 +41,7 @@ A **ḥadīth** is a report of something Mohammed said, did or approved. The **s
 
 Each ḥadīth has two parts:
 
-- **isnād** (chain): the list of people who passed it on ("A told me, from B, from C, that the Prophet said…").
+- **isnād** (chain): the list of people who passed it on ("A told me, from B, from C, that Mohammed said…").
 - **matn** (text): the report itself.
 
 Muslim ḥadīth critics graded reports by examining their chains: whether each narrator was reliable and whether each actually met the next. The main grades are *ṣaḥīḥ* (sound), *ḥasan* (good) and *ḍaʿīf* (weak). A report from a Follower (see section 4) that skips the Companion is called *mursal* and is weaker. When this study says a report is "ṣaḥīḥ", it means that named critics graded it so, not that the event is proven to have happened.

@@ -81,7 +81,7 @@ The fourth school was formed under direct state pressure on a question of creed.
 
 al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 8/639 · [shamela 9783/4985](https://shamela.ws/book/9783/4985) (quoted from the ʿIlmiyya edition 5/190)
 
-The Miḥna is the clearest early case of a Muslim state forcing a belief, and it was forced on Muslims. The caliphs presented it as a religious duty. Under the project's presumption (section 3.7), a religious explanation would need a clear-text rule within the school and creed. The Miḥna had none: the Qurʾān does not say that it is created, and the position was reversed under al-Mutawakkil. The Ḥanbalī school took its identity from resisting it.
+The Miḥna is the clearest early case of a Muslim state forcing a belief, and it was forced on Muslims. Under the project's presumption (section 3.7), a religious explanation would need a clear-text rule within the school and creed. In this study's judgement the Miḥna did not meet that standard: no verse says in terms that the Qurʾān is created (the Muʿtazila argued it from verses such as 43:3, "We have made it an Arabic Qurʾān", which their opponents read differently), and the policy was reversed under al-Mutawakkil. The Ḥanbalī school took its identity from resisting it.
 
 ### The Ẓāhirīs: Dāwūd (d. 270) and Ibn Ḥazm (d. 456)
 
@@ -89,15 +89,15 @@ The Ẓāhirī school, founded in Baghdad by Dāwūd b. ʿAlī, rejected analogy
 
 <div dir="rtl" lang="ar">
 
-> وقد فعل ذلك ابن حزم بالاندلس على علو رتبته في حفظ الحديث وصار إلى مذهب أهل الظاهر ومهر فيه باجتهاد زعمه في أقوالهم وخالف إمامهم داود وتعرض للكثير من الائمة المسلمين **فنقم الناس ذلك عليه وأوسعوا مذهبه استهجانا وإنكارا** وتلقوا كتبه بالاغفال والترك **حتى إنها ليحصر بيعها بالاسواق** وربما تمزق في بعض الاحيان
+> ثم درس مذهب أهل الظاهر اليوم بدروس أئمته وإنكار الجمهور على منتحله ولم يبق إلا في الكتب المجلدة وربما يعكف كثير من الطالبين ممن تكلف بانتحال مذهبهم على تلك الكتب يروم أخذ فقههم منها ومذهبهم فلا يخلو بطائل ويصير إلى مخالفة الجمهور وإنكارهم عليه وربما عد بهذه النحلة من أهل البدع **بنقله العلم من الكتب من غير مفتاح المعلمين** وقد فعل ذلك ابن حزم بالاندلس على علو رتبته في حفظ الحديث وصار إلى مذهب أهل الظاهر ومهر فيه باجتهاد زعمه في أقوالهم وخالف إمامهم داود وتعرض للكثير من الائمة المسلمين **فنقم الناس ذلك عليه وأوسعوا مذهبه استهجانا وإنكارا** وتلقوا كتبه بالاغفال والترك **حتى إنها ليحصر بيعها بالاسواق** وربما تمزق في بعض الاحيان
 
 </div>
 
-<!-- `q.py cut 0825AH/data/0808IbnKhaldun/0808IbnKhaldun.Tarikh/0808IbnKhaldun.Tarikh.ShamAY0033819-ara1 'وقد فعل ذلك ابن حزم بالاندلس' 'وربما تمزق في بعض الاحيان'` (OpenITI pages 1/447) -->
+<!-- `q.py cut 0825AH/data/0808IbnKhaldun/0808IbnKhaldun.Tarikh/0808IbnKhaldun.Tarikh.ShamAY0033819-ara1 'ثم درس مذهب أهل الظاهر اليوم' 'وربما تمزق في بعض الاحيان'` (OpenITI pages 1/446 to 1/447) -->
 
-> Ibn Ḥazm did that in al-Andalus, despite his high rank in memorising ḥadīth: he went over to the school of the Ẓāhirīs and excelled in it, by an ijtihād he claimed in their views, differed from their imam Dāwūd, and attacked many of the imams of the Muslims. **People resented that in him and showered his school with contempt and rejection.** They received his books with neglect and abandonment, **to the point that their sale in the markets was banned**, and they were sometimes torn up.
+> Then the school of the Ẓāhirīs died out today, with the dying out of its imams and the majority's rejection of anyone who claims it. It remains only in bound books. Many students who take on the claim of their school apply themselves to those books, seeking to take their law and their school from them, and gain nothing, and end up opposing the majority and being rejected by them; and they are sometimes counted among the innovators for this affiliation, **for taking learning from books without the key of teachers**. Ibn Ḥazm did that in al-Andalus, despite his high rank in memorising ḥadīth: he went over to the school of the Ẓāhirīs and excelled in it, by an ijtihād he claimed in their views, differed from their imam Dāwūd, and attacked many of the imams of the Muslims. **People resented that in him and showered his school with contempt and rejection.** They received his books with neglect and abandonment, **to the point that their sale in the markets was banned** [*la-yuḥṣaru*, as printed; read *yuḥẓaru*, "banned"], and they were sometimes torn up.
 
-Ibn Khaldūn, *al-Muqaddima* 1/447 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* 1/446–447 · Shamela book 33819 (page link pending)
 
 Ibn Khaldūn does not say who banned the sale. Section 3.4 shows that the one state that turned against the Mālikī books, the Almohads, did so in the name of a return to the Qurʾān and ḥadīth, which is close to the Ẓāhirī programme.
 
@@ -167,17 +167,17 @@ Ibn Khaldūn, *al-Muqaddima* 1/449 · Shamela book 33819 (page link pending)
 
 <div dir="rtl" lang="ar">
 
-> حيث أن أبا حامد الاسفرايني لما تمكن من الدولة في أيام الخليفة القادر بالله أبي العباس أحمد، قرر معه استخلاف أبي العباس أحمد بن محمد البارزي الشافعي عن أبي محمد بن الأكفاني الحنفي قاضي بغداد، فأجيب إليه بغير رضى الأكفاني وكتب أبو حامد إلى السلطان محمود بن سبكتكين وأهل خراسان **أن الخليفة نقل القضاء عن الحنفية إلى الشافعية**، فاشتهر ذلك بخراسان **وصار أهل بغداد حزبين**
+> كما فشا مذهب أبي حنيفة ببلاد المشرق، حيث أن أبا حامد الاسفرايني لما تمكن من الدولة في أيام الخليفة القادر بالله أبي العباس أحمد، قرر معه استخلاف أبي العباس أحمد بن محمد البارزي الشافعي عن أبي محمد بن الأكفاني الحنفي قاضي بغداد، فأجيب إليه بغير رضى الأكفاني وكتب أبو حامد إلى السلطان محمود بن سبكتكين وأهل خراسان **أن الخليفة نقل القضاء عن الحنفية إلى الشافعية**، فاشتهر ذلك بخراسان **وصار أهل بغداد حزبين**، وقدم بعد ذلك أبو العلاء صاعد بن محمد قاضي نيسابور ورئيس الحنفية بخراسان، فأتاه الحنفية فثارت بينهم وبين أصحاب أبي حامد فتنة ارتفع أمرها إلى السلطان، فجمع الخليفة القادر الأشراف والقضاة وأخرج إليهم رسالة تتضمن: أن الاسفرايني أدخل على أمير المؤمنين مداخل أوهمه فيها النصح والشفقة والأمانة، وكانت على أصول الدخل والخيانة، فلما تبين له أمره ووضح عنده خبث اعتقاده فيما سأل فيه من تقليد البارزي الحكم بالحضرة من الفساد والفتنة **والعدول بأمير المؤمنين عما كان عليه أسلافه من إيثار الحنفية وتقليدهم واستعمالهم، صرف البارزي وأعاد الأمر إلى حقه وأجراه على قديم رسمه**
 
 </div>
 
-<!-- `q.py cut 0850AH/data/0845Maqrizi/0845Maqrizi.Mawaciz/0845Maqrizi.Mawaciz.Masaha004351Vols-ara1 'حيث أن أبا حامد الاسفرايني لما تمكن من الدولة' 'وصار أهل بغداد حزبين'` (OpenITI pages 4/150) -->
+<!-- `q.py cut 0850AH/data/0845Maqrizi/0845Maqrizi.Mawaciz/0845Maqrizi.Mawaciz.Masaha004351Vols-ara1 'كما فشا مذهب أبي حنيفة ببلاد المشرق، حيث أن أبا حامد' 'وأجراه على قديم رسمه'` (OpenITI pages 4/150) -->
 
-> …since Abū Ḥāmid al-Isfarāyīnī, when he gained influence in the state in the days of the caliph al-Qādir bi-llāh Abū l-ʿAbbās Aḥmad, agreed with him on appointing Abū l-ʿAbbās Aḥmad b. Muḥammad al-Bārizī the Shāfiʿī as deputy, in place of Abū Muḥammad b. al-Akfānī the Ḥanafī, judge of Baghdad. This was granted, without al-Akfānī's consent, and Abū Ḥāmid wrote to the sultan Maḥmūd b. Sabuktakīn and the people of Khurāsān **that the caliph had moved the judgeship from the Ḥanafīs to the Shāfiʿīs**. This became well known in Khurāsān, **and the people of Baghdad became two parties.**
+> …just as the school of Abū Ḥanīfa spread in the lands of the East, since Abū Ḥāmid al-Isfarāyīnī, when he gained influence in the state in the days of the caliph al-Qādir bi-llāh Abū l-ʿAbbās Aḥmad, agreed with him on appointing Abū l-ʿAbbās Aḥmad b. Muḥammad al-Bārizī the Shāfiʿī as deputy, in place of Abū Muḥammad b. al-Akfānī the Ḥanafī, judge of Baghdad. This was granted, without al-Akfānī's consent, and Abū Ḥāmid wrote to the sultan Maḥmūd b. Sabuktakīn and the people of Khurāsān **that the caliph had moved the judgeship from the Ḥanafīs to the Shāfiʿīs**. This became well known in Khurāsān, **and the people of Baghdad became two parties.** After that Abū l-ʿAlāʾ Ṣāʿid b. Muḥammad, judge of Nishapur and head of the Ḥanafīs of Khurāsān, arrived; the Ḥanafīs came to him, and civil strife broke out between them and the followers of Abū Ḥāmid, which was raised to the sultan. So the caliph al-Qādir gathered the nobles and judges and brought out to them a letter stating that al-Isfarāyīnī had approached the Commander of the Faithful in ways that made him believe they were good counsel, concern and trust, while they rested on deceit and betrayal; and that when his affair became clear to him, and the wickedness of his intent in asking for al-Bārizī's appointment as judge in the capital became plain, with its corruption and strife, **and with its turning the Commander of the Faithful away from what his forebears had kept to, preferring the Ḥanafīs, appointing them and employing them, he dismissed al-Bārizī, returned the matter to its rightful place and restored it to its old custom.**
 
 al-Maqrīzī, *al-Khiṭaṭ*, ed. Sayyid 4/368 · [shamela 11500/2761](https://shamela.ws/book/11500/2761) (ʿIlmiyya 4/150)
 
-The move was made by a Shāfiʿī jurist with influence at court (Abū Ḥāmid, d. 406), and announced to the most powerful sultan of the east, Maḥmūd of Ghazna. al-Maqrīzī's report is about influence and announcement. It cites no legal argument.
+al-Maqrīzī tells this as an example of how firmly the Ḥanafī school held the East. A Shāfiʿī jurist with influence at court (Abū Ḥāmid, d. 406) obtained the appointment and announced it to the most powerful sultan of the east, Maḥmūd of Ghazna. The result was street conflict, and the caliph reversed the appointment, giving as his reason the Abbasid dynasty's own custom of preferring the Ḥanafīs. Neither the appointment nor the reversal is argued from law. Both are argued from loyalty: to a jurist, and then to dynastic custom.
 
 **Egypt after the Fatimids.** The Fatimids (in Egypt 358–567) were Ismāʿīlī Shīʿīs. Ṣalāḥ al-Dīn (Saladin), the Kurdish general who took control of Egypt in 564, ended their caliphate:
 
@@ -245,31 +245,31 @@ Ibn Khaldūn's reasons are internal to scholarship: complexity, lack of qualifie
 
 <div dir="rtl" lang="ar">
 
-> ثم من المقرر أن القضاء يتخصص، **فإذا ولى السلطان قاضيا ليقضي بمذهب أبي حنيفة لا ينفد قضاؤه بمذهب غيره**
+> ثم من المقرر أن القضاء يتخصص، **فإذا ولى السلطان قاضيا ليقضي بمذهب أبي حنيفة لا ينفد قضاؤه بمذهب غيره**، لأنه معزول عنه بتخصيصه فالتحق فيه بالرعية، نص على ذلك علماؤنا رحمهم الله تعالى اه ما في الخيرية
 
 </div>
 
-<!-- `q.py cut 1275AH/data/1252IbnCabidinDimashqi/1252IbnCabidinDimashqi.RaddMukhtar/1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1 'ثم من المقرر أن القضاء يتخصص، فإذا ولى السلطان قاضيا' 'لا ينفد قضاؤه بمذهب غيره'` (OpenITI pages 5/692) -->
+<!-- `q.py cut 1275AH/data/1252IbnCabidinDimashqi/1252IbnCabidinDimashqi.RaddMukhtar/1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1 'ثم من المقرر أن القضاء يتخصص، فإذا ولى السلطان قاضيا' 'اه ما في الخيرية'` (OpenITI pages 5/692) -->
 
-> Further, it is established that the judgeship can be restricted (*yatakhaṣṣaṣ*): **if the sultan appoints a judge to judge by the school of Abū Ḥanīfa, his judgment by the school of anyone else is not executed** [*lā yanfud*, sic, for *lā yanfudh*].
+> Further, it is established that the judgeship can be restricted (*yatakhaṣṣaṣ*): **if the sultan appoints a judge to judge by the school of Abū Ḥanīfa, his judgment by the school of anyone else is not executed** [*lā yanfud*, sic, for *lā yanfudh*], because he is removed from it by its restriction, and in that respect is like an ordinary subject. Our scholars have stated this. (End of what is in *al-Khayriyya*.)
 
-Ibn ʿĀbidīn, *Radd al-muḥtār ʿalā l-Durr al-mukhtār* (Ḥalabī ed.) 5/692 · [shamela 21613/3425](https://shamela.ws/book/21613/3425)
+Ibn ʿĀbidīn, *Radd al-muḥtār ʿalā l-Durr al-mukhtār* (Ḥalabī ed.) 5/692, quoting Khayr al-Dīn al-Ramlī (d. 1081), *al-Fatāwā al-Khayriyya* · [shamela 21613/3425](https://shamela.ws/book/21613/3425)
 
 The same rule lets the sultan close a court to whole classes of claim. On the Ottoman ban on hearing claims after fifteen years:
 
 <div dir="rtl" lang="ar">
 
-> قد استفيد من كلام الشارح أن عدم سماع الدعوى بعد هذه المدة **إنما هو للنهي عنه من السلطان فيكون القاضي معزولا عن سماعها** لما علمت من أن القضاء يتخصص؛ فلذا قال إلا بأمر أي **فإذا أمر بسماعها بعد هذه المدة تسمع**
+> قد استفيد من كلام الشارح أن عدم سماع الدعوى بعد هذه المدة **إنما هو للنهي عنه من السلطان فيكون القاضي معزولا عن سماعها** لما علمت من أن القضاء يتخصص؛ فلذا قال إلا بأمر أي **فإذا أمر بسماعها بعد هذه المدة تسمع**، **وسبب النهي قطع الحيل والتزوير**، فلا ينافي ما في الأشباه وغيرها من أن الحق لا يسقط بتقادم الزمان اه؛ ولذا قال في الأشباه أيضا: ويجب عليه سماعها اه: أي يجب على السلطان الذي نهى قضاته عن سماع الدعوى بعد هذه المدة أن يسمعها بنفسه، أو يأمر بسماعها، كي لا يضيع حق المدعي
 
 </div>
 
-<!-- `q.py cut 1275AH/data/1252IbnCabidinDimashqi/1252IbnCabidinDimashqi.RaddMukhtar/1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1 'قد استفيد من كلام الشارح أن عدم سماع الدعوى بعد هذه المدة' 'فإذا أمر بسماعها بعد هذه المدة تسمع'` (OpenITI pages 5/420) -->
+<!-- `q.py cut 1275AH/data/1252IbnCabidinDimashqi/1252IbnCabidinDimashqi.RaddMukhtar/1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1 'قد استفيد من كلام الشارح أن عدم سماع الدعوى بعد هذه المدة' 'كي لا يضيع حق المدعي'` (OpenITI pages 5/420) -->
 
-> It is understood from the commentator's words that a claim is not heard after this period **only because the sultan has prohibited it, so the judge is removed from [authority to] hear it**, since, as you know, the judgeship can be restricted. That is why he said "except by order", that is: **if he orders it to be heard after this period, it is heard.**
+> It is understood from the commentator's words that a claim is not heard after this period **only because the sultan has prohibited it, so the judge is removed from [authority to] hear it**, since, as you know, the judgeship can be restricted. That is why he said "except by order", that is: **if he orders it to be heard after this period, it is heard. The reason for the prohibition is to cut off tricks and forgery**, so it does not contradict what is in *al-Ashbāh* and elsewhere, that a right does not lapse with the passage of time. That is why *al-Ashbāh* also says: "and he must hear it", that is, the sultan who forbade his judges to hear claims after this period must hear it himself, or order it to be heard, so that the claimant's right is not lost.
 
 Ibn ʿĀbidīn, *Radd al-muḥtār* 5/420 · [shamela 21613/3153](https://shamela.ws/book/21613/3153)
 
-Here the ruler's order changes what a court will hear, and the school accepts this through its own doctrine of the restricted judgeship. The order is a political act; the school supplies the legal form for obeying it.
+Here the ruler's order changes what a court will hear, and the school accepts this through its own doctrine of the restricted judgeship. The reason Ibn ʿĀbidīn gives for the order is administrative (stopping forged claims), not a text. Under the project's presumption it is read as a ruler's policy, which the school's doctrine makes binding on the courts.
 
 ## 3.3 Creed enforced by the state
 
@@ -322,7 +322,7 @@ al-Marrākushī, *al-Muʿjib* 1/203 · [shamela 8559/212](https://shamela.ws/boo
 
 The books named are the standard works of the Mālikī school, beginning with the *Mudawwana*, its central law book. This is a ruler leaving the school of his own region by force, with a stated religious ground: return to the Qurʾān and ḥadīth. Under the project's presumption that ground is weighed in section 3.7.
 
-The same ruler's treatment of Jews is the one case in this part where a state is reported to have made People of the Book outwardly profess Islam:
+Late in his reign the same ruler ordered the Jews of the Maghrib to wear a distinctive dress: dark garments with very wide sleeves, and in place of turbans ugly caps reaching below the ears (al-Marrākushī, *al-Muʿjib* 1/224). al-Marrākushī explains why, and in doing so describes the position of Jews and Christians under the Almohad state as a whole:
 
 <div dir="rtl" lang="ar">
 
@@ -332,14 +332,14 @@ The same ruler's treatment of Jews is the one case in this part where a state is
 
 <!-- `q.py cut 0650AH/data/0647CabdWahidMarrakushi/0647CabdWahidMarrakushi.Mucjib/0647CabdWahidMarrakushi.Mucjib.Shamela0008559-ara1 'وإنما حمل أبا يوسف على ما صنعه من إفرادهم بهذا الزي' 'وتحويه بيوتهم'` (OpenITI pages 1/224) -->
 
-> What led Abū Yūsuf to do what he did, singling them out with this dress and marking them by it, was his doubt about their Islam. He used to say: **If their Islam were proven to me, I would let them mix with the Muslims in their marriages and all their affairs; and if their unbelief were proven to me, I would kill their men, enslave their children and make their property booty for the Muslims**; but I am undecided about them. **No protection (*dhimma*) has been concluded among us for a Jew or a Christian since the rule of the Maṣmūda began**, and there is no synagogue or church in all the lands of the Muslims in the Maghrib. **The Jews among us only outwardly profess Islam**, pray in the mosques and teach their children the Qurʾān, following our religion and our practice; and God knows best what their breasts conceal and their houses hold.
+> What led Abū Yūsuf to do what he did, singling them out with this dress and marking them by it, was his doubt about their Islam. He used to say: **If their Islam were proven to me, I would let them mix with the Muslims in their marriages and all their affairs; and if their unbelief were proven to me, I would kill their men, enslave their children and make their property booty for the Muslims**; but I am undecided about them. **No protection (*dhimma*) has been concluded among us for a Jew or a Christian since the rule of the Maṣmūda began**, and there is no synagogue or church in all the lands of the Muslims in the Maghrib. **Rather, the Jews among us profess Islam openly**, pray in the mosques and teach their children the Qurʾān, following our religion and our practice; and God knows best what their breasts conceal and their houses hold.
 
 al-Marrākushī, *al-Muʿjib* 1/224 · [shamela 8559/233](https://shamela.ws/book/8559/233)
 
 What the passage establishes:
 
-- Under the Almohads no Jew or Christian was granted the status of a protected jizya-payer (*dhimmī*). This is the status that, in al-Ṭabarī's and Abū ʿUbayd's reading of 2:256 ([Part 1](01-the-verse.md) and [Part 2](02-mohammed-and-the-caliphs.md)), is exactly what protects People of the Book from compulsion.
-- The Jews "only outwardly profess Islam". al-Marrākushī does not describe how they came to do so. The ruler's own words supply the alternative: if they are judged unbelievers, the men are killed and the women and children enslaved.
+- From the start of Almohad rule ("since the rule of the Maṣmūda began"), not only under Abū Yūsuf, no Jew or Christian was granted the status of a protected jizya-payer (*dhimmī*), and no synagogue or church stood. This is the status that, in al-Ṭabarī's and Abū ʿUbayd's reading of 2:256 ([Part 1](01-the-verse.md) and [Part 2](02-mohammed-and-the-caliphs.md)), is exactly what protects People of the Book from compulsion.
+- The Jews who remained professed Islam. al-Marrākushī does not say in this passage how they came to do so. With no dhimma available, the ruler's own words show what applied to anyone judged an unbeliever: the men killed and the women and children enslaved. His doubt ("God knows best what their breasts conceal") is about sincerity, which shows the profession was not taken as freely chosen.
 - The ruler treats them as suspected apostates, not as dhimmīs. That is the logic of the apostasy ruling (Part 2, 2.7) applied to forced converts.
 
 The Mālikī school, like the other Sunni schools, accepts jizya from Jews and Christians (Part 4 quotes each school's book). The Almohad policy therefore stood outside every Sunni school on this point, in the same reign that burned the Mālikī books.
@@ -350,14 +350,14 @@ The episodes above give a consistent pattern.
 
 - **Appointment decides the school.** In every case al-Maqrīzī records (Abbasid Iraq, Umayyad al-Andalus, Zīrid Ifrīqiya, Ayyubid Egypt), a school spread because one man or one ruler controlled who became a judge.
 - **Consolidation brings exclusivity.** al-Muʿizz b. Bādīs made Ifrīqiya hold to Mālik "and abandon the other schools". Ṣalāḥ al-Dīn's chief judge appointed only Shāfiʿīs. Baybars' system excluded every school but four from the judgeship, from testimony, from preaching and from teaching, and the jurists then declared that obligatory.
-- **Conquest brings change.** Egypt moved from Ismāʿīlī to Sunni law when Ṣalāḥ al-Dīn took it. Baghdad's chief judgeship moved from Ḥanafī to Shāfiʿī when a Shāfiʿī jurist gained influence at court. al-Andalus moved from al-Awzāʿī to Mālik through a favoured judge.
+- **Conquest brings change.** Egypt moved from Ismāʿīlī to Sunni law when Ṣalāḥ al-Dīn took it. In Baghdad a Shāfiʿī jurist with influence at court briefly took the chief judgeship from the Ḥanafīs, and the caliph gave it back to them after street conflict, citing his dynasty's custom. al-Andalus moved from al-Awzāʿī to Mālik through a favoured judge.
 - **Rulers could act outside the school.** The Ottoman sultan could order courts not to hear claims, and the Ḥanafī school gave this legal form. The Almohad ruler could burn the school's books and deny dhimma, and no school gave that legal form.
 
 ## 3.6 What this means for 2:256
 
 [Part 1](01-the-verse.md) showed that the dominant classical reading of 2:256 protects from compulsion only those whose religion the law allows to stand in return for jizya. Which non-Muslims belong to that class is a question on which the schools differ, and Part 4 sets out each school's answer from its own books. This part has shown that which school's answer applied in a given place was decided by the ruler's appointment of judges, not by the population or the scholars at large. A non-Muslim's protection under 2:256 therefore depended in practice on the school of the state that ruled him.
 
-The Almohad case shows the limit. A state could set the jurists' reading aside entirely, deny the dhimma, and make People of the Book profess Islam outwardly, while threatening death to those found to be unbelievers.
+The Almohad case shows the limit. A state could set the jurists' reading aside entirely and deny the dhimma, so that the Jews under it professed Islam, while its ruler threatened death to those found to be unbelievers.
 
 ## 3.7 The episodes under the project's presumption
 
@@ -368,12 +368,12 @@ The presumption: political and personal reasons first, unless the source gives a
 | Hārūn and Abū Yūsuf (after 170) | Ḥanafī control of judicial appointments across the empire | None | Political: patronage of one judge |
 | al-Ḥakam I and Yaḥyā b. Yaḥyā (from 180) | al-Andalus moves from al-Awzāʿī to Mālik | None | Political: patronage of one judge |
 | al-Muʿizz b. Bādīs (r. 406–454) | Ifrīqiya forced to Mālik alone | None; al-Maqrīzī gives "desire for what the sultan has" | Political, by the source's own statement |
-| al-Qādir and Abū Ḥāmid (before 406) | Baghdad judgeship moved from Ḥanafīs to Shāfiʿīs | None | Political: court influence |
+| al-Qādir and Abū Ḥāmid (before 406) | Baghdad judgeship moved to a Shāfiʿī, then returned to the Ḥanafīs | None; the reversal cites "what his forebears kept to" | Political: court influence, then dynastic custom and public order |
 | The Miḥna (218 to c. 234) | Muʿtazilī creed forced on scholars | Claimed as a religious duty; no clear text; reversed by a later caliph | Political first; the stated ground fails the test |
 | Ṣalāḥ al-Dīn (from 564) | Shīʿī judges removed; Shāfiʿī judiciary; Ashʿarī creed made a condition of endowments | Sunni against Ismāʿīlī; no specific text cited | Political first: removing the rival dynasty's legal and religious base |
 | Nūr al-Dīn (d. 569) | Ḥanafī school spread in Syria | "Partisanship" (*taʿaṣṣub*) | Personal |
 | Baybars (four judges, 665 in al-Maqrīzī) | Only four schools permitted in office | The jurists' fatwa making the four obligatory, issued after the fact | Political first; the fatwa follows the state's arrangement |
-| Abū Yūsuf Yaʿqūb al-Manṣūr, Almohad (r. 580–595) | Mālikī books burned; no dhimma; Jews forced to outward Islam | Return to the Qurʾān and ḥadīth; doubt about the Jews' Islam | The book-burning has a stated religious programme, but not a rule shared with any Sunni school; the denial of dhimma contradicts the schools' rule on jizya. Political and ideological first |
-| Ottoman sultans (Ibn ʿĀbidīn, d. 1252) | Judges bound to the Ḥanafī school; classes of claim closed by order | The Ḥanafī rule that the judgeship can be restricted | The school's own rule permits the order; the content of the order is political |
+| Abū Yūsuf Yaʿqūb al-Manṣūr, Almohad (r. 580–595) | Mālikī books burned; distinctive dress for Jews who professed Islam (no dhimma since the start of Almohad rule) | Return to the Qurʾān and ḥadīth; doubt about the Jews' Islam | The book-burning has a stated religious programme, but not a rule shared with any Sunni school; the denial of dhimma contradicts the schools' rule on jizya. Political and ideological first |
+| Ottoman sultans (Ibn ʿĀbidīn, d. 1252) | Judges bound to the Ḥanafī school; classes of claim closed by order | The Ḥanafī rule that the judgeship can be restricted; for the fifteen-year ban, stopping forgery | The school's own rule makes the order binding; the order itself is administrative policy |
 
-**Result.** No episode in this part meets the project's standard for a religious explanation: an explicit rule from clear text, consistent with the school and its creed. The two episodes with a stated religious ground, the Miḥna and the Almohad reforms, are the two in which the ground contradicted the schools' own reasoning. In the remaining episodes the sources give either no religious ground or, in al-Maqrīzī's words, "desire for what the sultan has".
+**Result.** No episode in this part meets the project's standard for a religious explanation: an explicit rule from clear text, consistent with the school and its creed. Two episodes rest on a stated religious programme, the Miḥna and the Almohad reforms, and in both the programme contradicted the schools' own reasoning. Two more give a ground that is religious only in a general sense: Ṣalāḥ al-Dīn's Sunni restoration against the Ismāʿīlīs (no specific text cited), and the Ottoman use of a school doctrine that makes the sultan's orders binding (the doctrine is religious; the orders are policy). In the remaining episodes the sources give no religious ground, or, in al-Maqrīzī's words, "desire for what the sultan has".
