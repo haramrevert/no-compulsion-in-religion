@@ -1,0 +1,18 @@
+# No compulsion in religion (Q 2:256): a source-based study
+
+A research article in parts, written as the basis for a later video script.
+
+| Part | File | Status |
+|---|---|---|
+| Primer: Islam's sources and how its law works | `00-primer.md` | planned |
+| 1. The verse, its date and the reasons given for it | [`01-the-verse.md`](01-the-verse.md) | draft |
+| 2. Mohammed and the four first caliphs | `02-mohammed-and-the-caliphs.md` | planned |
+| 3. The madhhabs and the empires | `03-madhhabs-and-empires.md` | planned |
+| 4. The interpreters and the rulings, in chronological order | `04-interpreters-and-rulings.md` | planned |
+
+## Method
+
+- Every Arabic quotation is cut programmatically from an OpenITI digital copy of the Shamela edition (`research/q.py cut …`, the command is kept in an HTML comment under each quotation) and linked to the printed page on shamela.ws. `research/q.py verify <file>` re-runs every cut.
+- Qurʾān text: Tanzil Uthmani (Ḥafṣ), linked to quran.com.
+- Ḥadīth numbers follow the ʿAbd al-Bāqī / Fatḥ al-Bārī numbering used by sunnah.com.
+- Templates in `research/build/*.tmpl.md` are filled by `research/build/fill.py` with the cut list `research/build/chNN.tsv`.

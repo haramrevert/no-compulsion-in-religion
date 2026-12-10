@@ -2,7 +2,7 @@
 # q.py find "<phrase>" <path>.. [-c N] [-m N] | cut <file> "<start>" "<end>" [-n K] | meta <file> | verify <report.md>
 import re, sys, os, argparse, shlex, subprocess
 D = re.compile(r'[ً-ْٰـۖ-ۭ]')
-M = re.compile(r'PageV\d+P\d+|ms\d+|~~|^#+ ?|\|+|[-]', re.M)
+M = re.compile(r'PageV\d+P\d+|ms\d+|~~|^#+ ?|\|+|[-]|@Q[BE]@|«\d+»|\[ص: \d+\]', re.M)
 P = re.compile(r'PageV(\d+)P(\d+)')
 T = str.maketrans('أإآٱىة', 'اااايه')
 def nq(s): return re.sub(r'\s+', ' ', D.sub('', s).translate(T)).strip()
