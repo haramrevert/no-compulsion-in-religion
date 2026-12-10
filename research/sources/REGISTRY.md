@@ -12,3 +12,10 @@ Text is cut with `q.py` from OpenITI copies of the Shamela editions; the Shamela
 | Aḥkām al-Qurʾān (ʿIlmiyya, ed. Shāhīn) | al-Jaṣṣāṣ (Ḥanafī, d. 370) | Shamela0007370 | 1/548–553 | [1/549](https://shamela.ws/book/7370/695) (1/548 = 694) |
 | Aḥkām al-Qurʾān | Ibn al-ʿArabī (Mālikī, d. 543) | Shamela0001464 | 1/310–311 | [1/310](https://shamela.ws/book/1464/308) |
 | Asbāb al-nuzūl | al-Wāḥidī (Shāfiʿī, d. 468) | Shamela0011456 (no page markers) | nos. 158–163 | pending |
+
+## Part 3 links (verified by WebFetch, 2026-12-10)
+- al-Maqrīzī, Khiṭaṭ, ed. Ayman Fuʾād Sayyid (al-Furqān 2002), shamela 11500: 4/366=2759, 4/367=2760, 4/368=2761, 4/396=2789, 4/397=2790 (OpenITI file is the ʿIlmiyya ed., 4/149–150, 4/166–167)
+- al-Marrākushī, al-Muʿjib, shamela 8559: 1/202=211, 1/203=212, 1/224=233
+- Ibn ʿĀbidīn, Radd al-muḥtār, shamela 21613: 5/420=3153, 5/692=3425
+- al-Ṭabarī, Tārīkh, Dār al-Turāth, shamela 9783: 7/557=4253, 7/560=4256 (Mālik's fatwa, year 145), 8/637=4983, 8/639=4985 (Aḥmad in the Miḥna); volume starts: v7=3703, v8=4353
+- Ibn Khaldūn Muqaddima: no online Shamela page found yet (33819 is a repository book)
