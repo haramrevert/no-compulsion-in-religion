@@ -25,3 +25,4 @@ Text is cut with `q.py` from OpenITI copies of the Shamela editions; the Shamela
 - Abū ʿUbayd Nāsikh no. 517 = islam-db page 449 (12523 not online); nos. 515-516 on 447-448
 - Abū ʿUbayd Amwāl no. 70 = 12999/68, no. 71 = 69, its end "حين نصروا أولادهم" = 70 (pp. 36-37)
 - Riḍā Manār 1/97 = 12304/96, 1/98 = 97 (id = page - 1)
+- Offset-inferred ids confirmed by the user on Shamela (2026-12-10): 21739/412, 21739/929, 2176/469, 2176/579, 767/2110, 21613/2376, 8183/1841.
