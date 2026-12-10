@@ -239,6 +239,68 @@ al-Maqrīzī, *al-Khiṭaṭ*, ed. Sayyid 4/397 · [shamela 11500/2790](https://
 
 This is the answer to the brief's fourth question for the central Islamic lands. The first Mamluk sultans (from 648) consolidated control of Egypt and Syria after the Mongol sack of Baghdad (656). Under Baybars (r. 658–676), the state fixed the number of schools at four, and the jurists then declared that number a religious obligation. The order of events in al-Maqrīzī's account is: state appointment first, fatwa after.
 
+**The dates.** Ibn Kathīr (d. 774) gives them in his annals. Under the year 647:
+
+<div dir="rtl" lang="ar">
+
+> فيها كانت وفاة الملك الصالح أيوب، وقتل ابنه المعظم تورانشاه، **وتولية المعز عز الدين أيبك التركماني**، على ما سيأتي
+
+</div>
+
+<!-- `q.py cut 0775AH/data/0774IbnKathir/0774IbnKathir.Bidaya/0774IbnKathir.Bidaya.Shamela0004445-ara1.completed 'فيها كانت وفاة الملك الصالح أيوب، وقتل ابنه المعظم تورانشاه' 'على ما سيأتي'` (OpenITI pages 17/303) -->
+
+> In it took place the death of al-Malik al-Ṣāliḥ Ayyūb, the killing of his son al-Muʿaẓẓam Tūrānshāh, **and the appointment of al-Muʿizz ʿIzz al-Dīn Aybak al-Turkumānī**, as will come.
+
+Of Tūrānshāh, the last Ayyubid ruler of Egypt, he adds that his victory over the Franks came "at the start of the following year" (648):
+
+<div dir="rtl" lang="ar">
+
+> وذلك في أول السنة الداخلة، **ثم قتلوه بعد شهرين من ملكه عليهم**
+
+</div>
+
+<!-- `q.py cut 0775AH/data/0774IbnKathir/0774IbnKathir.Bidaya/0774IbnKathir.Bidaya.Shamela0004445-ara1.completed 'وذلك في أول السنة الداخلة' 'بعد شهرين من ملكه عليهم'` (OpenITI pages 17/305) -->
+
+> That was at the start of the following year; **then they killed him two months after he began to rule them.**
+
+Ibn Kathīr, *al-Bidāya wa-l-nihāya*, ed. al-Turkī (Dār Hajar) 17/303, 305 · [shamela 4445/11047](https://shamela.ws/book/4445/11047), [11049](https://shamela.ws/book/4445/11049)
+
+<div dir="rtl" lang="ar">
+
+> **فيها أخذت التتار بغداد وقتلوا أكثر أهلها حتى الخليفة**، وانقضت دولة بني العباس منها
+
+</div>
+
+<!-- `q.py cut 0775AH/data/0774IbnKathir/0774IbnKathir.Bidaya/0774IbnKathir.Bidaya.Shamela0004445-ara1.completed 'فيها أخذت التتار بغداد' 'وانقضت دولة بني العباس منها'` (OpenITI pages 17/356) -->
+
+> [Year 656.] **In it the Tatars took Baghdad and killed most of its people, the caliph included**, and the state of the Banū l-ʿAbbās came to an end in it.
+
+Ibn Kathīr, *al-Bidāya* 17/356 · [shamela 4445/11100](https://shamela.ws/book/4445/11100)
+
+<div dir="rtl" lang="ar">
+
+> وقد اتفق في هذا العام أمور عجيبة، وهي أن أول هذه السنة كانت الشام للسلطان الناصر بن العزيز، ثم في النصف من صفر صارت لهولاكوقان ملك التتار، ثم في آخر رمضان صارت للمظفر قطز، **ثم في أواخر ذي القعدة انتقلت إلى مملكة السلطان الظاهر بيبرس**
+
+</div>
+
+<!-- `q.py cut 0775AH/data/0774IbnKathir/0774IbnKathir.Bidaya/0774IbnKathir.Bidaya.Shamela0004445-ara1.completed 'وقد اتفق في هذا العام أمور عجيبة' 'مملكة السلطان الظاهر بيبرس'` (OpenITI pages 17/407) -->
+
+> [Year 658.] Strange things happened in this year: at its start Syria belonged to the sultan al-Nāṣir b. al-ʿAzīz; in mid-Ṣafar it passed to Hülegü, king of the Tatars; at the end of Ramaḍān to al-Muẓaffar Quṭuz; **then at the end of Dhū l-Qaʿda it passed to the rule of the sultan al-Ẓāhir Baybars.**
+
+Ibn Kathīr, *al-Bidāya* 17/407 · [shamela 4445/11151](https://shamela.ws/book/4445/11151)
+
+<div dir="rtl" lang="ar">
+
+> **فيها كانت وفاة الملك الظاهر ركن الدين بيبرس**، صاحب البلاد المصرية والشامية
+
+</div>
+
+<!-- `q.py cut 0775AH/data/0774IbnKathir/0774IbnKathir.Bidaya/0774IbnKathir.Bidaya.Shamela0004445-ara1.completed 'فيها كانت وفاة الملك الظاهر ركن الدين بيبرس' 'صاحب البلاد المصرية والشامية'` (OpenITI pages 17/530) -->
+
+> [Year 676.] **In it took place the death of al-Malik al-Ẓāhir Rukn al-Dīn Baybars**, ruler of the Egyptian and Syrian lands.
+
+Ibn Kathīr, *al-Bidāya* 17/530 · [shamela 4445/11274](https://shamela.ws/book/4445/11274)
+
 Ibn Khaldūn describes the same closure from the scholars' side, and gives their reasons:
 
 <div dir="rtl" lang="ar">
