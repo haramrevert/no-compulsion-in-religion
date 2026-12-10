@@ -150,7 +150,7 @@ The **"sword verse"** (*āyat al-sayf*) in this literature usually means 9:5:
 
 > **Fiqh is knowledge of the rulings of God concerning the acts of those who are legally responsible**: obligation, prohibition, recommendation, disapproval and permission. They are taken from the Book, the Sunna, and the indicators that the Lawgiver set up for knowing them.
 
-Ibn Khaldūn, *al-Muqaddima* (in *Tārīkh Ibn Khaldūn*, Dār Iḥyāʾ al-Turāth) 1/445 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* (in *Tārīkh Ibn Khaldūn*, Dār Iḥyāʾ al-Turāth) 1/445 · [shamela 12320/561](https://shamela.ws/book/12320/561) (Dār al-Fikr ed., 1/563)
 
 The study of how rulings are derived from the sources is **uṣūl al-fiqh** ("the roots of law"). Its main sources are:
 
@@ -195,7 +195,7 @@ A **madhhab** is a school of law that follows the method and rulings of a foundi
 
 > **Following [taqlīd] came to a stop in the cities with these four**, and the followers of anyone else died out. People closed the door of disagreement and its paths, because technical terms in the sciences had multiplied, because reaching the rank of *ijtihād* [independent reasoning] had become difficult, and for fear that it would be claimed by the unqualified and by those whose opinion and religion could not be trusted. So they declared their inability and lack, and sent people back to following these [four], each follower to the one he belonged to. They forbade passing from one to another in following, because of the playing [with the law] in that. Nothing remained but transmitting their doctrines, and each follower acting on the school of the one he followed.
 
-Ibn Khaldūn, *al-Muqaddima* 1/446–448 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* 1/446–448 · [shamela 12320/562](https://shamela.ws/book/12320/562), [564](https://shamela.ws/book/12320/564) (Dār al-Fikr ed., 1/564–566)
 
 The five schools this study follows are:
 

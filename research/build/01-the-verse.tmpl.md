@@ -109,7 +109,7 @@ This report comes in three versions, and they do not agree on the details.
 
 > Masrūq said: A man of the Anṣār, from Banū Sālim b. ʿAwf, had two sons who became Christians before the Prophet was sent. Then they came to Medina with a group of Christians carrying food. Their father came to them, held on to them and said: By God, I will not let you go until you become Muslims. They refused, and they took the dispute to the Messenger of God. He said: O Messenger of God, will part of me enter the Fire while I watch? So God sent down *There is no compulsion in religion; right guidance has become distinct from error*, **and he let them go.**
 
-al-Wāḥidī, *Asbāb al-nuzūl*, no. 162 (Shamela book 11456; page link pending)
+al-Wāḥidī, *Asbāb al-nuzūl*, no. 162, p. 86 · [shamela 11456/85](https://shamela.ws/book/11456/85)
 
 3. **al-Suddī** (d. 127), who gives the story its sharpest ending:
 

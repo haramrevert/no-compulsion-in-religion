@@ -600,7 +600,7 @@ Everything above comes from the tradition's own books. This section is different
 
 > (The twenty-first rule) Fighting was legislated in Islam for two or three interests: the first is the defence of the Muslims and their homelands.
 
-Muḥammad Rashīd Riḍā, *Tafsīr al-Manār*, introduction, 1/97–98 (OpenITI ShamAY0012304; page link pending)
+Muḥammad Rashīd Riḍā, *Tafsīr al-Manār*, introduction, 1/97–98 · [shamela 12304/96](https://shamela.ws/book/12304/96), [97](https://shamela.ws/book/12304/97)
 
 Measured against Parts 1 to 4:
 

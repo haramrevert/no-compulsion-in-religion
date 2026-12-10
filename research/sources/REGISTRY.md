@@ -18,4 +18,10 @@ Text is cut with `q.py` from OpenITI copies of the Shamela editions; the Shamela
 - al-Marrākushī, al-Muʿjib, shamela 8559: 1/202=211, 1/203=212, 1/224=233
 - Ibn ʿĀbidīn, Radd al-muḥtār, shamela 21613: 5/420=3153, 5/692=3425
 - al-Ṭabarī, Tārīkh, Dār al-Turāth, shamela 9783: 7/557=4253, 7/560=4256 (Mālik's fatwa, year 145), 8/637=4983, 8/639=4985 (Aḥmad in the Miḥna); volume starts: v7=3703, v8=4353
-- Ibn Khaldūn Muqaddima: no online Shamela page found yet (33819 is a repository book)
+- Ibn Khaldūn Muqaddima: Dār Iḥyāʾ 1/445=12320/561, 1/446=562, 1/447=563, 1/447-448 and 1/448=564, 1/449=566 (Dār al-Fikr printed page = id+2)
+
+## Links added 2026-12-10 (user-supplied books, probed)
+- al-Wāḥidī Asbāb no. 162 = shamela 11456/85 (p. 86; footnote: mursal)
+- Abū ʿUbayd Nāsikh no. 517 = islam-db page 449 (12523 not online); nos. 515-516 on 447-448
+- Abū ʿUbayd Amwāl no. 70 = 12999/68, no. 71 = 69, its end "حين نصروا أولادهم" = 70 (pp. 36-37)
+- Riḍā Manār 1/97 = 12304/96, 1/98 = 97 (id = page - 1)

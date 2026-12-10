@@ -31,7 +31,7 @@ Mālik taught in Medina, which had been the capital of the first caliphs and los
 
 > He was distinguished by an additional source of rulings beyond the sources recognised by others, namely **the practice of the people of Medina**, because he held that in whatever they [*yanfusūn*, sic; evidently "agree on"] doing or leaving undone, they necessarily follow those before them, for their religion and their imitation [of their elders], and so on back to the generation that directly witnessed the acts of the Prophet and took them from him.
 
-Ibn Khaldūn, *al-Muqaddima* (in *Tārīkh Ibn Khaldūn*, Dār Iḥyāʾ al-Turāth) 1/447 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* (in *Tārīkh Ibn Khaldūn*, Dār Iḥyāʾ al-Turāth) 1/447 · [shamela 12320/563](https://shamela.ws/book/12320/563) (Dār al-Fikr ed., 1/565)
 
 The practice of Medina makes the city that had lost political power the measure of the law. Whether Mālik meant it as a claim against the new capitals is not stated in this source. What the sources do record is Mālik taking a political position through a legal one. In 145 Muḥammad b. ʿAbd Allāh ("the Pure Soul"), a descendant of ʿAlī, rose against the Abbasid caliph Abū Jaʿfar al-Manṣūr in Medina. al-Ṭabarī reports:
 
@@ -63,7 +63,7 @@ Abū Ḥanīfa's school was formed in Kufa, the garrison city of Iraq, and was t
 
 > Then after Mālik b. Anas came Muḥammad b. Idrīs al-Muṭṭalibī al-Shāfiʿī. He travelled to Iraq after Mālik, met the companions of the imam Abū Ḥanīfa and learned from them, **and blended the way of the people of the Ḥijāz with the way of the people of Iraq**, founded his own school, and differed from Mālik in much of his school.
 
-Ibn Khaldūn, *al-Muqaddima* 1/447–448 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* 1/447–448 · [shamela 12320/564](https://shamela.ws/book/12320/564) (Dār al-Fikr ed., 1/566)
 
 ### Aḥmad b. Ḥanbal (d. 241): a creed imposed by the caliph
 
@@ -97,7 +97,7 @@ The Ẓāhirī school, founded in Baghdad by Dāwūd b. ʿAlī, rejected analogy
 
 > Then the school of the Ẓāhirīs died out today, with the dying out of its imams and the majority's rejection of anyone who claims it. It remains only in bound books. Many students who take on the claim of their school apply themselves to those books, seeking to take their law and their school from them, and gain nothing, and end up opposing the majority and being rejected by them; and they are sometimes counted among the innovators for this affiliation, **for taking learning from books without the key of teachers**. Ibn Ḥazm did that in al-Andalus, despite his high rank in memorising ḥadīth: he went over to the school of the Ẓāhirīs and excelled in it, by an ijtihād he claimed in their views, differed from their imam Dāwūd, and attacked many of the imams of the Muslims. **People resented that in him and showered his school with contempt and rejection.** They received his books with neglect and abandonment, **to the point that their sale in the markets was banned** [*la-yuḥṣaru*, as printed; read *yuḥẓaru*, "banned"], and they were sometimes torn up.
 
-Ibn Khaldūn, *al-Muqaddima* 1/446–447 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* 1/446–447 · [shamela 12320/562](https://shamela.ws/book/12320/562), [563](https://shamela.ws/book/12320/563) (Dār al-Fikr ed., 1/564–565)
 
 Ibn Khaldūn does not say who banned the sale. Section 3.4 shows that the one state that turned against the Mālikī books, the Almohads, did so in the name of a return to the Qurʾān and ḥadīth, which is close to the Ẓāhirī programme.
 
@@ -161,7 +161,7 @@ al-Muʿizz b. Bādīs (r. 406–454) governed Ifrīqiya for the Shīʿī Fatimid
 
 > The people of the Maghrib all follow Mālik.
 
-Ibn Khaldūn, *al-Muqaddima* 1/449 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* 1/449 · [shamela 12320/566](https://shamela.ws/book/12320/566) (Dār al-Fikr ed., 1/568)
 
 **Baghdad: a judgeship moved from one school to another.**
 
@@ -237,7 +237,7 @@ Ibn Khaldūn describes the same closure from the scholars' side, and gives their
 
 > Imitation (*taqlīd*) in the cities stopped at these four, and the followers of anyone else died out. **People closed the door of disagreement and its paths**, because technical terms had multiplied in the sciences, because of what prevented [people] from reaching the rank of independent judgment (*ijtihād*), and for fear that it would be attributed to those not qualified for it, whose opinion and religion could not be trusted. So they declared their inability and their want, and sent people back to imitating these [four], each to whichever one he had taken up, **and forbade passing between them in imitation, because of the frivolity in that.** Nothing remained but to transmit their schools, and for each imitator to act on the school of the one he imitated.
 
-Ibn Khaldūn, *al-Muqaddima* 1/448 · Shamela book 33819 (page link pending)
+Ibn Khaldūn, *al-Muqaddima* 1/448 · [shamela 12320/564](https://shamela.ws/book/12320/564) (Dār al-Fikr ed., 1/566)
 
 Ibn Khaldūn's reasons are internal to scholarship: complexity, lack of qualified jurists, fear of unqualified ones. He cites no Qurʾānic verse or ḥadīth that limits the schools to four.
 

@@ -167,7 +167,7 @@ al-Naḥḥās, *al-Nāsikh wa-l-mansūkh*, 259 · [shamela 13073/218](https://s
 
 > [Wasq al-Rūmī said:] I was a slave of ʿUmar b. al-Khaṭṭāb. He said to me: "Wasq, become Muslim; if you become Muslim I will employ you in the trust of the Muslims, for I do not employ over them someone who is not one of them." I refused, so he said: *There is no compulsion in religion*. Then he freed me and said: "Go wherever you wish." Abū ʿUbayd said: **This is the sense of this verse, God willing: that it concerns the people of the dhimma because they pay the jizya, or slaves. As for the people of war [*ahl al-ḥarb*], it does not apply to them.**
 
-Abū ʿUbayd, *al-Nāsikh wa-l-mansūkh*, no. 517 (Shamela book 12523; page link pending)
+Abū ʿUbayd, *al-Nāsikh wa-l-mansūkh*, no. 517 · [islam-db, page 449](https://books.islam-db.com/book/%D8%A7%D9%84%D9%86%D8%A7%D8%B3%D8%AE_%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%88%D8%AE_%D9%84%D9%84%D9%82%D8%A7%D8%B3%D9%85_%D8%A8%D9%86_%D8%B3%D9%84%D8%A7%D9%85_%D9%85%D8%AE%D8%B1%D8%AC%D8%A7/449) (Shamela book 12523 does not open online)
 
 **The Christian Arabs of Banū Taghlib.** The Banū Taghlib were an Arab Christian tribe on the Euphrates. ʿUmar made a pact with them that allowed them to keep Christianity themselves, on one condition about their children. Abū ʿUbayd gives two versions:
 
@@ -191,7 +191,7 @@ Abū ʿUbayd, *al-Nāsikh wa-l-mansūkh*, no. 517 (Shamela book 12523; page link
 
 > So ʿUmar b. al-Khaṭṭāb made peace with them on condition that he doubled the alms-tax on them, **and he stipulated that they would not raise their children as Christians.** Mughīra said: I was told that ʿAlī said: If I get free to deal with Banū Taghlib, I will have my own view about them: **I will kill their fighting men and enslave their children**, for they have broken the pact and the dhimma no longer protects them, since they raised their children as Christians.
 
-Abū ʿUbayd, *Kitāb al-Amwāl*, nos. 70–71 (Shamela book 12999; page link pending)
+Abū ʿUbayd, *Kitāb al-Amwāl*, nos. 70–71, pp. 36–37 · [shamela 12999/68](https://shamela.ws/book/12999/68), [69](https://shamela.ws/book/12999/69), [70](https://shamela.ws/book/12999/70)
 
 The Taghlib pact shows the policy in its fullest form. The adults keep their religion. The next generation may not be raised in it. Breaking that condition, according to the report about ʿAlī, voids their protection and makes the men liable to be killed and the children to be enslaved. The ʿAlī report is introduced with "I was told" (*fa-ḥuddithtu*). Mughīra does not name his informant, so it is a hedged report.
 
