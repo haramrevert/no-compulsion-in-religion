@@ -1,0 +1,432 @@
+# Part 4. The interpreters and the rulings
+
+[Part 1](01-the-verse.md) set out what the commentators said 2:256 means. [Part 2](02-mohammed-and-the-caliphs.md) showed what Mohammed and the first caliphs did. [Part 3](03-madhhabs-and-empires.md) showed how states took up the schools of law. This part asks what each school's own law books rule on the three questions the verse touches:
+
+1. **Who may keep his religion** under Muslim rule by paying jizya, and who is given only Islam or the sword?
+2. **Is a forced conversion valid**, and does that depend on who was forced?
+3. **What happens to someone who leaves Islam**, including someone who was forced into it?
+
+It then follows the creed (*ʿaqīda*) thread, the related "freedom" verses in the abrogation books, the use of the verse in the spread of Islam, and finally modern scholarship, which is kept apart as external.
+
+For each school the study gives the position of the main manuals, the dissent inside the school, and, where the school states it, the later verdict on which view is followed. One jurist does not stand for his school unless his book is the school's reference work.
+
+## 4.1 The interpreters in chronological order
+
+Most of these voices are quoted in full in Parts 1 and 2. The table puts them in order of death. The letters refer to the four positions of [Part 1](01-the-verse.md), section 1.4: **A** abrogated, **B** limited to those who may pay jizya, **C** kept with "compulsion" redefined, **D** a statement that inner belief cannot be forced.
+
+| Generation | Interpreter (d. AH) | Place or school | What he held or reported | Where quoted |
+|---|---|---|---|---|
+| Companion | ʿUmar b. al-Khaṭṭāb (23) | Medina, caliph | Cited the verse to a Christian woman and to his Christian slave; forced neither | Part 2, 2.6 |
+| Companion | Ibn ʿAbbās (68) | Mecca, Medina | Gives the occasion: Anṣār parents wanted to force their Jewish-raised sons | Part 1, report 1 |
+| Follower | Saʿīd b. Jubayr (95), al-Shaʿbī (c. 104) | Kufa | Same occasion; the choice was Islam or leaving with the exiles | Part 1, report 1 |
+| Follower | Mujāhid (104) | Mecca | Same occasion (Aws boys) | Part 1, report 2 |
+| Follower | al-Ḍaḥḥāk (105) | Khurāsān | B in al-Ṭabarī; A in Ibn al-Jawzī | Part 1, A and B |
+| Follower | Qatāda (117) | Basra | B: the Arabs were forced; jizya-payers are not | Part 1, B |
+| Follower | Sulaymān b. Mūsā (119) | Damascus | A: abrogated by 9:73 | Part 1, A |
+| Follower | al-Suddī (127) | Kufa | A: abrogated by the command to fight the People of the Book | Part 1, report 3 and A |
+| Follower | Zayd b. Aslam (136) | Medina | "No compulsion" was the Meccan policy, ended by the permission to fight | Part 1, 1.2 |
+| Later | Ibn Zayd (182) | Medina | A: "This is abrogated" | Part 1, A |
+| Later | Abū ʿUbayd (224) | Baghdad | B: covers dhimmīs and slaves, not people at war | Part 2, 2.6 |
+| Later | al-Ṭabarī (310) | Baghdad, his own school | B, and rejects abrogation | Part 1, B |
+| Later | Ibn al-Anbārī (328) | Baghdad, grammarian | D | Part 1, D |
+| Later | al-Naḥḥās (338) | Egypt | B | Part 1, B |
+| Later | al-Jaṣṣāṣ (370) | Ḥanafī | C: the sword forced only the outward profession | Part 1, C |
+| Later | Ibn Ḥazm (456) | Ẓāhirī | B, restricted to the People of the Book | 4.6 below |
+| Later | al-Zamakhsharī (538) | Muʿtazilī | The verse describes how God deals with faith | 4.7 below |
+| Later | Ibn al-ʿArabī (543) | Mālikī | C: compulsion "by the truth" is allowed | Part 1, C |
+| Later | Ibn al-Jawzī (597) | Ḥanbalī | Reports A and D | Part 1; 4.8 below |
+| Later | Fakhr al-Dīn al-Rāzī (606) | Shāfiʿī, Ashʿarī | Lists the Muʿtazilī reading and the jurists' reading | 4.7 below |
+| Later | Ibn Qudāma (620) | Ḥanbalī | Uses the verse to forbid forcing a dhimmī | 4.3 below |
+| Later | al-Qurṭubī (671) | Mālikī | Counts six views | Part 1, 1.4 |
+| Later | Ibn Kathīr (774) | Shāfiʿī | Opens with D, then reports A and B | Part 1, A and D |
+
+Two things are constant across the list. No one in it reads the verse as forbidding the forcing of Arab idol-worshippers or apostates. And every jurist who uses the verse as a rule applies it to people who are, or may become, protected by a pact.
+
+## 4.2 What the schools agree on
+
+Ibn Rushd (d. 595), the Mālikī judge of Cordoba, wrote *Bidāyat al-mujtahid* to record where the schools agree and why they differ. On the aim of war he records agreement:
+
+{{Q:br-why|هو أحد أمرين: إما الدخول في الإسلام، وإما إعطاء الجزية}}
+
+> The Muslims agreed that the aim of fighting the People of the Book, except the People of the Book from Quraysh and the Arab Christians, **is one of two things: either entry into Islam, or payment of the jizya**, because of the words of the Most High: {Fight those who do not believe in God or the Last Day, who do not forbid what God and His Messenger have forbidden, and who do not follow the religion of truth, from among those who were given the Book, until they pay the jizya out of hand, humbled} [9:29]. Likewise the generality of jurists agreed on taking it from the Magians, because of his saying: "Treat them as the People of the Book are treated." They differed over polytheists other than the People of the Book: is jizya accepted from them or not? Some said: jizya is taken from every polytheist, and Mālik held this. Some excepted the Arab polytheists. al-Shāfiʿī, Abū Thawr and a group said: it is taken only from the People of the Book and the Magians.
+
+Ibn Rushd, *Bidāyat al-mujtahid* 2/151 · [shamela 21739/397](https://shamela.ws/book/21739/397)
+
+On the people from whom jizya may be taken:
+
+{{Q:br-ijma|فإن العلماء مجمعون على أنه يجوز أخذها من أهل الكتاب العجم، ومن المجوس}}
+
+> **The scholars are agreed that it may be taken from non-Arab People of the Book, and from the Magians**, as said before. They differed over taking it from those who have no book, and from Arabs who are People of the Book, after agreeing, as some report, that it is not taken from a Qurashī who is of the People of the Book.
+
+Ibn Rushd, *Bidāya* 2/166 · [shamela 21739/412](https://shamela.ws/book/21739/412)
+
+On the apostate:
+
+{{Q:br-ridda|فاتفقوا على أنه يقتل الرجل}}
+
+> The apostate, if he is captured before he has waged war: **they agreed that the man is killed**, because of his saying: "Whoever changes his religion, kill him." They differed over killing the woman, and over whether [the apostate] is asked to repent before he is killed. The majority said: the woman is killed. Abū Ḥanīfa said: she is not killed, and likened her to a woman who was an unbeliever from the start.
+
+Ibn Rushd, *Bidāya* 4/242 · [shamela 21739/929](https://shamela.ws/book/21739/929)
+
+On forcing a person at war into Islam, the Mālikī al-Qarāfī (d. 684) claims consensus:
+
+{{Q:qr-harbi|أن الإكراه على الإسلام في الحربي مشروع إجماعا}}
+
+> …**that forcing into Islam in the case of the ḥarbī [a non-Muslim of the enemy lands] is lawful by consensus**, and his Islam is established despite the coercion, unlike anyone else's: [for them] Islam must come from the inside of the heart.
+
+al-Qarāfī, *al-Dhakhīra* (Dār al-Gharb al-Islāmī, 1994) 12/39 · [shamela 1717/4579](https://shamela.ws/book/1717/4579)
+
+These claims of agreement are attributed to Ibn Rushd and al-Qarāfī. Within this study's sources no school contradicts them.
+
+## 4.3 Who may keep his religion: the jizya question
+
+### The ground of the disagreement
+
+Ibn Rushd explains why the schools split over idol-worshippers. It is a question of method: how a general text and a specific text relate when one is later.
+
+{{Q:br-cause|فمن رأى أن العموم إذا تأخر عن الخصوص فهو ناسخ له قال: لا تقبل الجزية من مشرك ما عدا أهل الكتاب|ومن رأى أن العموم يبنى على الخصوص تقدم أو تأخر، أو جهل التقدم والتأخر بينهما قال: تقبل الجزية من جميع المشركين}}
+
+> The cause of their disagreement is the conflict of the general with the specific. The general is the words of the Most High: {And fight them until there is no *fitna* and the religion is all for God} [8:39], and his saying: "I have been commanded to fight people until they say: There is no god but God. When they say it, they protect their blood and property from me, except by its right, and their reckoning is with God." The specific is his words to the commanders of the raiding parties he sent against the Arab polytheists, who are known not to have been People of the Book: "When you meet your enemy, invite them to three things", and he mentioned jizya among them; the ḥadīth was given above. **Whoever holds that the general, when it comes later than the specific, abrogates it, says: jizya is not accepted from any polytheist except the People of the Book**, because the verses commanding that they be fought in general are later than that ḥadīth: the command to fight the polytheists in general is in Sūra Barāʾa [Sūra 9], in the year of the conquest [of Mecca], and that ḥadīth is from before the conquest, as shown by its inviting them to emigrate. **Whoever holds that the general is built on the specific, whether it came before or after, or when the order between them is unknown, says: jizya is accepted from all polytheists.** As for the singling out of the People of the Book from the other polytheists, they were taken out of that general [command] by agreement, by the specific…
+
+Ibn Rushd, *Bidāya* 2/151–152 · [shamela 21739/397](https://shamela.ws/book/21739/397)
+
+The same method decides the fate of 2:256 itself. Those who let the later general command of Sūra 9 cancel earlier specific texts are the ones who hold the verse abrogated (Position A). Those who let the specific stand beside the general keep it, but only for the groups the specific texts protect (Position B).
+
+### Ḥanafī: everyone except Arab idol-worshippers
+
+{{Q:ks-dhimma|فإنه لا يقبل منهم إلا الإسلام أو السيف|فكان عقد الذمة لرجاء الإسلام}}
+
+> Among [the conditions] is that the party to the pact is not one of the Arab polytheists, **for nothing is accepted from them but Islam or the sword**, because of the words of the Most High {Kill the polytheists wherever you find them} [9:5] up to {then let them go their way} [9:5]. He commanded that the polytheists be killed, and did not command that they be let go except upon their repentance, which is Islam. The pact of protection may be made with the People of the Book, because of the words {Fight those who do not believe in God and the Last Day} [9:29] up to {from among those who were given the Book} [9:29], whether they are Arabs or non-Arabs, because the text is general. It may be made with the Magians, because they are joined to the People of the Book as regards jizya, because of what is reported from the Messenger of God that he said about the Magians, "Treat them as the People of the Book are treated", and our master ʿUmar did so with the Sawād of Iraq, imposing jizya on their heads and land tax on their lands. Then the reason for the difference between the Arab polytheists and the others, the People of the Book and the non-Arab polytheists, is that the People of the Book were left [in their religion] by the pact of protection and the acceptance of jizya not out of desire for what is taken from them or greed for it, but for the call to Islam: so that they mix with the Muslims, consider the merits of Islam and its laws, look into them and see that they are founded on what reason allows and accepts, so that this calls them to Islam and they come to desire it. **So the pact of protection is for the hope of Islam.**
+
+al-Kāsānī (d. 587), *Badāʾiʿ al-ṣanāʾiʿ* 7/110–111 · [shamela 8183/1841](https://shamela.ws/book/8183/1841)
+
+al-Kāsānī's *Badāʾiʿ* is one of the main reference works of the Ḥanafī school. In his account non-Arab polytheists may also receive the pact. Only Arab idol-worshippers (and apostates) are given Islam or the sword.
+
+### Mālikī: every unbeliever, with recorded exceptions
+
+{{Q:qr-jizya|وهو كل كافر ذكر بالغ حر قادر على أداء الجزية يجوز إقراره على دينه|قال في الجواهر هذا ظاهر المذهب}}
+
+> The third inquiry: on the one with whom the pact is made. In *al-Jawāhir*: **he is every unbeliever, male, adult, free, able to pay the jizya, whom it is permitted to leave in his religion**, not insane or of overpowered mind, and not a monk secluded in a monastery. **The author of *al-Jawāhir* said: this is the evident position of the school.** It is reported from Mālik that he excepted the Persians, because of the words in the verse {from among those who were given the Book}, and they have no book. Ibn al-Jahm excepted the unbelievers of Quraysh, either to honour them above the humiliation of jizya or because they became Muslim on the day of the conquest. Ibn Wahb excepted the Arab Magians; ʿAbd al-Malik and al-Shāfiʿī [excepted] whoever is not of the People of the Book; and Abū Ḥanīfa the Arab polytheists, because of the presumption of their Islam.
+
+al-Qarāfī, *al-Dhakhīra* 3/451–452 · [shamela 1717/1379](https://shamela.ws/book/1717/1379)
+
+al-Qarāfī is quoting Ibn Shās (d. 616), *ʿIqd al-jawāhir al-thamīna*, for the school's "evident position", and then lists the internal Mālikī dissents (a report from Mālik himself, Ibn al-Jahm, Ibn Wahb, ʿAbd al-Malik b. al-Mājishūn).
+
+### Shāfiʿī: only the People of the Book and the Magians
+
+{{Q:nw-jizya|فلا يقرون بالجزية، سواء فيهم العربي والعجمي}}
+
+> The third [kind]: those who have neither a book nor the semblance of one, such as worshippers of idols, angels and the sun, and whoever is like them: **they are not left [in their religion] by jizya, whether Arab or non-Arab.**
+
+al-Nawawī (d. 676), *Rawḍat al-ṭālibīn* 10/305 · [shamela 499/4234](https://shamela.ws/book/499/4234)
+
+### Ḥanbalī
+
+The Ḥanbalī position, from Ibn Qudāma's *al-Mughnī* 9/328, is quoted in the [primer](00-primer.md), section 8: jizya is accepted from the People of the Book and the Magians, and from no one else.
+
+### Ẓāhirī
+
+Ibn Ḥazm's position is in 4.6 below: only the People of the Book.
+
+### Summary
+
+| School | Jizya accepted from | Given only Islam or the sword | Source |
+|---|---|---|---|
+| Ḥanafī | People of the Book, Magians, non-Arab polytheists | Arab idol-worshippers, apostates | al-Kāsānī 7/110–111 |
+| Mālikī | Every unbeliever (school's evident position); internal exceptions recorded | Apostates; under the exceptions, Quraysh or non-scriptuaries | al-Qarāfī 3/451–452 |
+| Shāfiʿī | People of the Book, Magians | All idol-worshippers, Arab or not; apostates | al-Nawawī 10/305 |
+| Ḥanbalī | People of the Book, Magians | All others; apostates | Ibn Qudāma 9/328 (primer) |
+| Ẓāhirī | People of the Book | All others; apostates | Ibn Ḥazm 5/414 (4.6) |
+
+This table is also a table of how far 2:256 reaches in each school. al-Rāzī states the connection directly (4.7): where a school accepts jizya from every unbeliever, "no compulsion" covers every unbeliever who pays; where it does not, the verse is "specific to the People of the Book".
+
+## 4.4 Forcing a protected person: is the conversion valid?
+
+The second question is what happens when a person whom the law protects, a dhimmī or a foreigner with safe-conduct (*mustaʾmin*), is forced to say the shahāda anyway. Here 2:256 is quoted as a working rule.
+
+### Ḥanbalī: the conversion does not count
+
+{{Q:mg-ikrah|لم يثبت له حكم الإسلام، حتى يوجد منه ما يدل على إسلامه طوعا|والدليل على تحريم الإكراه قوله تعالى: {لا إكراه في الدين}|وفارق الحربي والمرتد؛ فإنه يجوز قتلهما، وإكراههما على الإسلام، بأن يقول: إن أسلمت وإلا قتلناك. فمتى أسلم، حكم بإسلامه ظاهرا}}
+
+> If someone who may not be coerced, such as a dhimmī or a holder of safe-conduct, is forced into Islam and becomes Muslim, **the ruling of Islam does not apply to him until something is found from him indicating his Islam voluntarily**, such as remaining in Islam after the coercion is removed. If he dies before that, his ruling is that of the unbelievers; if he returns to the religion of unbelief, it is not permitted to kill him or to force him into Islam. Abū Ḥanīfa and al-Shāfiʿī held this. Muḥammad b. al-Ḥasan said: he becomes Muslim outwardly, and if he goes back from it he is killed if he refuses Islam, because of the generality of his saying: "I have been commanded to fight people until they say: There is no god but God. When they say it, they protect their blood and property from me, except by its right", and because he uttered the word of truth, so its ruling binds him, like the ḥarbī when he is forced into it. Our [argument] is that he was forced into something he may not be forced into, so its ruling does not hold for him, as with a Muslim forced into unbelief. **The proof that coercion is forbidden is the words of the Most High: {There is no compulsion in religion} [2:256].** The people of knowledge are agreed that a dhimmī who keeps to the terms of his pact, and a holder of safe-conduct, may not have their pact broken or be forced into what they did not undertake; and because he was forced into what he may not be forced into, its ruling does not hold for him, as with a confession or a manumission. **The ḥarbī and the apostate are different: it is permitted to kill them and to force them into Islam, by saying: Become Muslim or we will kill you. When he becomes Muslim, he is judged Muslim outwardly**, and if he dies before the coercion is removed, his ruling is that of the Muslims, because he was coerced by right, so what he did is judged valid, as when a Muslim is forced to pray and prays. As for the inward, between them and their Lord: whoever believed Islam in his heart and submitted between himself and God is a Muslim before God, promised what is promised to those who became Muslim willingly; whoever did not believe Islam in his heart remains in his unbelief, with no share in Islam, whether he is one who may be coerced or one who may not; for Islam is not attained without belief in it, in a person of sound mind, as shown by the hypocrites, who displayed Islam and performed its duties, and were not Muslims.
+
+Ibn Qudāma, *al-Mughnī* (Maktabat al-Qāhira) 9/23–24 · [shamela 8463/3937](https://shamela.ws/book/8463/3937)
+
+This is the clearest statement in the schools of what 2:256 does as law. It protects the dhimmī and the holder of safe-conduct. In the same paragraph, the ḥarbī and the apostate may be told "Become Muslim or we will kill you", and the profession obtained that way counts.
+
+### Shāfiʿī: not valid, "according to the sounder view"
+
+{{Q:nw-ikrah|فيحصل من هذا أن إسلام المرتد والحربي مع الإكراه، صحيح، لأنه بحق، ولا يصح إسلام الذمي مكرها على الأصح}}
+
+> Verbal acts one is made to do by coercion without right are void, whether apostasy, sale, other transactions, marriage, divorce, manumission or others. What one is made to do by right is valid. **It follows from this that the Islam of the apostate and the ḥarbī under coercion is valid, because it is by right, and the Islam of a dhimmī under coercion is not valid, according to the sounder view (*al-aṣaḥḥ*).**
+
+al-Nawawī, *Rawḍat al-ṭālibīn* 8/56 · [shamela 499/3166](https://shamela.ws/book/499/3166)
+
+*Al-aṣaḥḥ* is the Shāfiʿī term for the stronger of two views inside the school, so there is an internal minority that would count the forced dhimmī's conversion as valid. al-Qarāfī (below) attributes the stricter view to al-Shāfiʿī himself.
+
+### Mālikī: a split between Mālik's two main students
+
+{{Q:qr-dhimmi|وقال أشهب لا يعذر ويقتل وإن علم أنه عن ضيق|أما الذمي فعهده يمنع الإكراه فلا يثبت منه إسلام حقيقي مع اختيار}}
+
+> The first [question]: in *al-Jawāhir*: Ibn al-Qāsim reported: if he became Muslim and then apostatised soon after, and said "I became Muslim out of distress", if it is known that it was because of distress that befell him, or fear and the like, he is excused; and Ibn al-Qāsim held this. **Ashhab said: he is not excused, and is killed, even if it is known that it was out of distress**; and al-Shāfiʿī held this, because forcing into Islam is lawful, as with the ḥarbīs. The answer to that is: it is granted for them, because there is no pact; **but the dhimmī: his pact prevents coercion, so a real Islam with free choice is not established from him.** Aṣbagh said: Mālik's view is better, unless he remains in Islam after the fear [has passed].
+
+al-Qarāfī, *al-Dhakhīra* 12/13 · [shamela 1717/4553](https://shamela.ws/book/1717/4553)
+
+Ibn al-Qāsim (d. 191) and Ashhab (d. 204) were Mālik's two leading Egyptian students. Ibn al-Qāsim's report from Mālik, endorsed by Aṣbagh, is the view al-Qarāfī defends: the dhimmī forced into Islam is excused if he reverts. Ashhab's view, that he is killed as an apostate, is recorded as a real dissent.
+
+### Ḥanafī: valid, and the forced convert who reverts is compelled back
+
+The Ḥanafī manuals start from the opposite premise. al-Kāsānī:
+
+{{Q:ks-ikrah|والإكراه لا يعمل على القلب|أنا إنما قبلنا ظاهر إيمانه مع الإكراه ليخالط المسلمين فيرى محاسن الإسلام فيئول أمره إلى الحقيقة، وإن كنا لا نعلم بإيمانه لا قطعا ولا غالبا}}
+
+> …unlike the one forced into faith, who is judged a believer. The difference between them is in two respects. The first is that faith in reality is assent (*taṣdīq*) and unbelief in reality is denial, and both are acts of the heart, **and coercion does not act on the heart**. If he assents in his heart he is a believer, because the reality of faith is present; if he denies in his heart he is an unbeliever, because the reality of unbelief is present. But the tongue's expression was made a sign of assent and denial outwardly in the state of free will, and this sign is cancelled by coercion, so faith or unbelief in him both remain possible. So it would follow that Islam should not be judged in the state of coercion, given this possibility, just as unbelief is not judged in it on a possibility. But it is judged so, for two reasons. One is that **we accept the outward appearance of his faith despite the coercion so that he mixes with the Muslims, sees the merits of Islam, and his affair ends up in the reality, even though we do not know of his faith either with certainty or with likelihood.**
+
+al-Kāsānī, *Badāʾiʿ al-ṣanāʾiʿ* 7/178 · [shamela 8183/1909](https://shamela.ws/book/8183/1909)
+
+{{Q:ks-return|يجبر على الإسلام، ولا يقتل بل يحبس ولكن لا يقتل}}
+
+> If he is forced into Islam, becomes Muslim, and then goes back, **he is compelled to Islam and is not killed: rather he is imprisoned, but not killed.** By analogy (*qiyās*) he should be killed, since apostasy, which is going back from Islam, has occurred. The ground for the preferred ruling (*istiḥsān*) is that we only accepted his word of Islam outwardly in hope of the reality, so that he would mix with the Muslims, see the merits of Islam, and assent would take root in his heart, as said before. When he went back, it became clear that there is no hope of the reality of Islam in him, and that he is on his first belief. So this was not a going back from Islam, but a showing of the denial that was in his heart; so he is not killed.
+
+al-Kāsānī, *Badāʾiʿ* 7/178 · [shamela 8183/1909](https://shamela.ws/book/8183/1909)
+
+The late Ḥanafī reference work, Ibn ʿĀbidīn's commentary on al-Ḥaṣkafī's *al-Durr al-mukhtār*, repeats the rule and states the reason plainly:
+
+{{Q:ra-mukrah|لأن قيام السيف على رأسه ظاهر في عدم الاعتقاد|وفي كل ذلك يجبر على الإسلام}}
+
+> (His words: "and the one forced into Islam") because the ruling of his Islam is only outward, **since the sword standing over his head is an outward sign that he does not believe**, so it becomes a doubt that removes the killing. [So in] *al-Fatḥ*, which, after quoting these cases from *al-Mabsūṭ*, says: **In all of these he is compelled to Islam**, and if someone kills him before he becomes Muslim, nothing is owed by [the killer].
+
+Ibn ʿĀbidīn, *Radd al-muḥtār* 4/245 · [shamela 21613/2376](https://shamela.ws/book/21613/2376)
+
+Does the Ḥanafī rule cover a dhimmī forced into Islam? The base text of *al-Durr al-mukhtār* records the dissent and the school's preferred answer:
+
+{{Q:ra-khaniyya|وقيد في الخانية وغيرها المكره بالحربي. أما الذمي المستأمن فلا يصح إسلامه|وفي الاستحسان يصح فليحفظ}}
+
+> **In *al-Khāniyya* and elsewhere, "the one forced" was restricted to the ḥarbī: "As for the dhimmī [and] the holder of safe-conduct, his Islam is not valid."** But the author [of the base text] took that, in the Book of Coercion, as the answer by analogy; **by the preferred ruling (*istiḥsān*) it is valid. Note this.**
+
+al-Ḥaṣkafī (d. 1088), *al-Durr al-mukhtār*, printed with Ibn ʿĀbidīn, *Radd al-muḥtār* 4/246 · [shamela 21613/2377](https://shamela.ws/book/21613/2377)
+
+So the Ḥanafī school has both views. Qāḍīkhān's *Fatāwā* (*al-Khāniyya*) holds that a forced dhimmī's Islam is not valid, which is the view Ibn Qudāma attributes to Abū Ḥanīfa. The base text of *al-Durr* and its author treat that as mere analogy and give *istiḥsān*, the school's preferred ruling, as: valid. On that view a dhimmī forced into Islam is a Muslim at law, and if he reverts he is imprisoned and "compelled to Islam".
+
+### Summary
+
+| School | Forced ḥarbī | Forced apostate | Forced dhimmī | Internal dissent recorded |
+|---|---|---|---|---|
+| Ḥanafī | Valid | Valid | Valid by *istiḥsān*; reverter imprisoned and compelled, not killed | *al-Khāniyya*: not valid; Muḥammad b. al-Ḥasan (per Ibn Qudāma): valid, reverter killed |
+| Mālikī | Valid ("by consensus") | Valid | Not established; reverter excused (Ibn al-Qāsim, Aṣbagh) | Ashhab: reverter killed |
+| Shāfiʿī | Valid | Valid | Not valid (*al-aṣaḥḥ*) | A weaker view inside the school; al-Qarāfī ascribes Ashhab's view to al-Shāfiʿī |
+| Ḥanbalī | Valid | Valid | Not valid until he stays Muslim freely; 2:256 cited | Muḥammad b. al-Ḥasan's view refuted |
+| Ẓāhirī | Ḥarbīs other than People of the Book may be forced | Forced | Not forced (4.6) | |
+
+Every school allows the threat "Become Muslim or we will kill you" against the ḥarbī and the apostate, and counts the result. The disagreement is only over the dhimmī. Where 2:256 is cited as a rule in this material, it is cited for the dhimmī.
+
+## 4.5 Leaving Islam
+
+All the schools kill the male apostate (Ibn Rushd, 4.2). The disputes are over women (Abū Ḥanīfa: not killed) and over whether repentance must first be offered. The forced convert who reverts is treated differently by school. Ibn Qudāma says he may not be killed or forced again, and Ibn al-Qāsim says he is excused. al-Nawawī's ruling that the forced dhimmī's Islam is void implies the same, since a void conversion cannot be left (this is an inference; the passage does not say so). The Ḥanafī *istiḥsān* imprisons and compels him. Ashhab, and Muḥammad b. al-Ḥasan as Ibn Qudāma reports him, have him killed.
+
+The Ḥanafī rule is the most revealing for this study. It does not kill the forced convert who reverts, on the ground that he never really believed. It still imprisons him until he professes Islam again. Ibn ʿĀbidīn's source gives the reason he cannot be executed: "the sword standing over his head" shows he never believed. The school thus admits that the conversion was produced by the sword, and still holds the convert to it.
+
+## 4.6 The Ẓāhirī view
+
+Ibn Ḥazm answers those who cite 2:256 against forcing idol-worshippers:
+
+{{Q:ih-256|وقد صح أن النبي صلى الله عليه وسلم أكره مشركي العرب على الإسلام، فصح أن [هذه] الآية ليست على ظاهرها وإنما هي فيمن نهانا الله تعالى أن نكرهه، وهم أهل الكتاب خاصة}}
+
+> They said: God said {There is no compulsion in religion} [2:256]. We said: You are the first to say that the idol-worshipping Arabs are forced into Islam, and that the apostate is forced into Islam. **And it is established that the Prophet forced the Arab polytheists into Islam. So it is established that this verse is not on its apparent sense, and that it concerns only those whom God forbade us to force, and they are the People of the Book specifically.** This view of ours is the view of al-Shāfiʿī and Abū Sulaymān [Dāwūd, the founder of the school].
+
+Ibn Ḥazm, *al-Muḥallā* (Dār al-Fikr) 5/414 · [shamela 767/2111](https://shamela.ws/book/767/2111)
+
+The school that is defined by holding to the apparent sense (*ẓāhir*) of the texts says here that this verse is "not on its apparent sense", because Mohammed's own practice contradicts it. Ibn Ḥazm then limits the verse's protection to belief, and not to law:
+
+{{Q:ih-hudud|ما نكرههم على الإسلام، ولا على الصلاة، ولا على الزكاة، ولا على الصيام، ولا الحج، لكن متى كان لهم حكم حكمنا فيه بحكم الإسلام}}
+
+> If they say: God said {There is no compulsion in religion}, we say: Yes, **we do not force them into Islam, nor into prayer, zakāt, fasting or pilgrimage; but whenever they have a case, we judge it by the ruling of Islam.**
+
+Ibn Ḥazm, *al-Muḥallā* 12/68 · [shamela 767/4979](https://shamela.ws/book/767/4979)
+
+## 4.7 Creed: did ʿaqīda change the meaning or the ruling?
+
+The schools of creed disagreed sharply on free will (see the [primer](00-primer.md), section 7). The Muʿtazila held that humans create their own acts and that God does not compel them. The Ashʿarīs and the Atharīs held that God creates all acts and wills whatever happens, including unbelief. This disagreement shows up directly in how the verse was read.
+
+**The Muʿtazilī reading.** al-Zamakhsharī (d. 538), the leading Muʿtazilī commentator:
+
+{{Q:zm-256|أى لم يجر الله أمر الإيمان على الإجبار والقسر، ولكن على التمكين والاختيار}}
+
+> {There is no compulsion in religion}: that is, **God did not conduct the matter of faith by force and constraint, but by enabling and choice.** Similar are the words of the Most High {Had your Lord willed, all who are on earth would have believed, all of them together. Will you then force people until they become believers?} [10:99], meaning: had He willed He would have constrained them to faith, but He did not do so, and He based the matter on choice.
+
+al-Zamakhsharī, *al-Kashshāf* 1/303 · [shamela 23627/306](https://shamela.ws/book/23627/306)
+
+On 10:99 he spells out whose compulsion is meant:
+
+{{Q:zm-1099|يعنى إنما يقدر على إكراههم واضطرارهم إلى الإيمان هو لا أنت}}
+
+> {Had your Lord willed}, with the will of constraint and compulsion, {all who are on earth would have believed}, entirely and inclusively, {all of them together}, united in faith, agreed upon it, not differing in it. Do you not see His words {Will you then force people}? That is, **only He is able to force them and compel them to faith, not you.** Putting the noun right after the interrogative particle makes known that coercion is possible and within [someone's] power, and that the point is who the coercer is; and it is only He alone, with no partner in it.
+
+al-Zamakhsharī, *al-Kashshāf* 2/372 · [shamela 23627/1071](https://shamela.ws/book/23627/1071)
+
+In this reading, the subject of 2:256 is God. The verse says how God deals with faith, not what Muslim rulers may do. al-Zamakhsharī draws no legal conclusion from it in these passages.
+
+**The Ashʿarī commentator's classification.** Fakhr al-Dīn al-Rāzī (d. 606), an Ashʿarī and a Shāfiʿī, lists the readings and labels the first by its creed:
+
+{{Q:rz-mutazila|وهو الأليق بأصول المعتزلة|وذلك مما لا يجوز في دار الدنيا التي هي دار الابتلاء، إذ في القهر والإكراه على الدين بطلان معنى الابتلاء والامتحان}}
+
+> One of them, the view of Abū Muslim and al-Qaffāl, **and the one most fitting to the principles of the Muʿtazila**: its meaning is that God did not base the matter of faith on force and constraint, but on enabling and choice. al-Qaffāl argued that this is what is meant: since God set out the proofs of His oneness in a full and decisive way that removes every excuse, He said after that, that no excuse remains for the unbeliever, after these proofs have been made clear, to remain in unbelief, except that he be constrained and forced into faith; **and that is not permissible in this world, which is the abode of testing, since in subjugation and coercion into religion lies the nullification of the meaning of testing and trial.**
+
+al-Rāzī, *Mafātīḥ al-ghayb* (Dār Iḥyāʾ al-Turāth) 7/15 · [shamela 23635/1162](https://shamela.ws/book/23635/1162)
+
+{{Q:rz-fiqh|على مذهب هؤلاء كان قوله لا إكراه في الدين عاما في كل الكفار|فعلى قوله يصح الإكراه في حقهم، وكان قوله لا إكراه مخصوصا بأهل الكتاب}}
+
+> The second view of its interpretation: compulsion is the Muslim saying to the unbeliever: Believe or I will kill you. So God said: there is no compulsion in religion. As for the People of the Book and the Magians, [this holds] because if they accept the jizya, killing is lifted from them. As for other unbelievers, if they become Jews or Christians, the jurists differ about them. Some said: he is left in it, and on this assumption killing is lifted from him if he accepts the jizya; **on the school of these, the words "no compulsion in religion" are general for all unbelievers.** But for the jurists who say that other unbelievers, if they become Jews or Christians, are not left in it, **on their view compulsion is valid in their case, and the words "no compulsion" are specific to the People of the Book.**
+
+al-Rāzī, *Mafātīḥ al-ghayb* 7/15 · [shamela 23635/1162](https://shamela.ws/book/23635/1162)
+
+**The common creedal premise.** All the schools share one premise about faith itself: it is an act of the heart that force cannot reach. al-Kāsānī (Ḥanafī, 4.4): "coercion does not act on the heart". Ibn Qudāma (Ḥanbalī, 4.4): the forced convert who does not believe "remains in his unbelief". Ibn al-Jawzī (Ḥanbalī, 4.8): "coercion is only conceivable on speech". The jurists did not use this premise to forbid forcing. They used it to separate two levels. Inward faith is between the person and God. The outward profession is what the law judges, and the law may obtain it by force from those it does not protect.
+
+**Answer to the brief's question.** Creed changed the *meaning* of the verse, and did not change the *ruling*:
+
+- For the Muʿtazilī reading, the verse is a statement about God's way with humans. It gives a ruler no rule and no prohibition.
+- For the jurists' reading (al-Rāzī's second view), the verse is a rule for Muslims. Its scope is fixed by the jizya question of 4.3, which is a question of legal method, not of creed.
+- No school of creed in this material produced a different legal ruling on forcing idol-worshippers, ḥarbīs or apostates. The Muʿtazila, in power during the Miḥna, used the state to force a creed on Muslims ([Part 3](03-madhhabs-and-empires.md), 3.1). The Ashʿarī creed was later enforced, according to al-Maqrīzī, so that "whoever opposed it had his neck struck" (Part 3, 3.3).
+
+## 4.8 The other "freedom" verses in the abrogation books
+
+Four further verses are often cited today as proof that Islam forbids forced belief. Ibn al-Jawzī's book on abrogation shows how the classical scholars handled them.
+
+**10:99**
+
+{{A:10:99}}
+
+{{Q:jw-1099|والصحيح أنها محكمة وبيان. ذلك: أن الإيمان لا يصح مع الإكراه، لأنه من أعمال القلب وإنما يتصور الإكراه على النطق لا على العقل}}
+
+> Mention of the fourth verse: the words of the Most High {Will you then force people until they become believers?} [10:99]. Some, among them Muqātil b. Sulaymān, claimed that it is abrogated by the verse of the sword. **The correct view is that it is in force, and the explanation of that is that faith is not valid with coercion, because it is one of the acts of the heart; coercion is only conceivable on speech, not on the mind.**
+
+Ibn al-Jawzī, *Nawāsikh al-Qurʾān*, ed. al-Malībārī 2/479 · [shamela 2176/444](https://shamela.ws/book/2176/444)
+
+**18:29**
+
+{{A:18:29}}
+
+{{Q:jw-1829|وإنما هو وعيد وتهديد، وليس بأمر}}
+
+> As for Sūrat al-Kahf, there is nothing abrogated in it, except that al-Suddī claims that the words {Whoever wills, let him believe, and whoever wills, let him disbelieve} [18:29] are a choice, abrogated by {And you do not will unless God wills} [76:30]. This is confused speech; **it is only a threat and a warning, not a command** (so said al-Zajjāj and others), and there is no basis for abrogation.
+
+Ibn al-Jawzī, *Nawāsikh* 2/505 · [shamela 2176/469](https://shamela.ws/book/2176/469)
+
+**88:21–22**
+
+{{A:88:21}}
+
+{{A:88:22}}
+
+{{Q:jw-8822|نسخ ذلك فقال: {فاقتلوا المشركين حيث وجدتموهم}|لست عليهم بمسلط فتكرههم على الإيمان}}
+
+> Chapter: mention of what abrogation was claimed for in Sūrat al-Ghāshiya. The words of the Most High {You are not a controller over them} [88:22]. [Ibn al-Jawzī's chain to Abū Dāwūd, who says:] Aḥmad b. Muḥammad told us, he said: I was told from Muʿāwiya b. Ṣāliḥ, from ʿAlī b. Abī Ṭalḥa, from Ibn ʿAbbās: {You are not a controller over them}: he said: **that was abrogated, and He said: {Kill the polytheists wherever you find them}** [9:5]. I say: some commentators have said about its meaning: **you are not given power over them so as to force them into faith**; on this [reading] there is no abrogation.
+
+Ibn al-Jawzī, *Nawāsikh* 2/625 · [shamela 2176/579](https://shamela.ws/book/2176/579)
+
+The chain has an unnamed link ("I was told from Muʿāwiya"), so as given here it is broken.
+
+**109:6**
+
+{{A:109:6}}
+
+{{Q:jw-1096|قال كثير من المفسرين هو منسوخ بآية السيف|وإنما يصح هذا إذا كان المعنى، قد أقررتم على دينكم}}
+
+> The words of the Most High {To you your religion, and to me mine} [109:6]. **Many of the commentators said it is abrogated by the verse of the sword. This is only correct if the meaning was: you have been confirmed in your religion**; and if that is not the sense of the verse, after the abrogation…
+
+Ibn al-Jawzī, *Nawāsikh* 2/627 · [shamela 2176/581](https://shamela.ws/book/2176/581)
+
+The last clause is printed as given; its sense appears to be that if the verse does not mean "you are confirmed in your religion", there is nothing to abrogate.
+
+**What the abrogation books show.** Each verse was either declared abrogated by the "verse of the sword" (9:5), or kept on a reading that does not forbid force: a statement that belief cannot be forced (10:99), a threat (18:29), a statement that Mohammed was not given power to force (88:22, on the commentators' reading), or a statement that does not "confirm" the unbelievers in their religion (109:6). Ibn al-Jawzī, who rejects most abrogation claims, keeps these verses only by reading them so that they do not restrict the sword.
+
+## 4.9 The verse in the spread of Islam
+
+Putting Parts 2 to 4 together, the classical framework that governed the conquests is:
+
+1. **The aim of war is Islam or jizya** (Ibn Rushd, 4.2: "the Muslims agreed"). This is *jihād al-ṭalab*, which this study takes as the first explanation of offensive war ([primer](00-primer.md), section 8; Ribʿī's speech, [Part 2](02-mohammed-and-the-caliphs.md), 2.6).
+2. **Those outside the jizya class are given Islam or the sword.** Which groups those are depends on the school (4.3): Arab idol-worshippers in all schools; all idol-worshippers for the Shāfiʿīs, Ḥanbalīs and Ẓāhirīs. Apostates in all schools.
+3. **The ḥarbī may be forced, and his forced profession counts** (4.4; al-Qarāfī: "by consensus").
+4. **The dhimmī may not be forced.** This is where 2:256 operates as a rule (Ibn Qudāma, 4.4). The Ḥanafī *istiḥsān* still counts a forced dhimmī's conversion as valid once it has happened.
+5. **Toleration is itself a means of conversion.** The Ḥanafī al-Kāsānī: "the pact of protection is for the hope of Islam". The Mālikī al-Qarāfī asks why the law tolerates unbelief for "this small sum" when it could fight, and answers:
+
+{{Q:qr-raja|فشرع الله تعالى الجزية رجاء أن يسلم في مستقبل الزمان}}
+
+> Question: the custom of the law is to ward off the greater of two harms by incurring the lesser, and to forgo the lesser benefit in expectation of the higher. The harm of unbelief outweighs the benefit of the property taken from unbelievers as jizya, indeed outweighs the whole world. So why did the law leave them in unbelief for this small sum, and not make fighting obligatory to ward off its harm? Answer: this belongs to incurring the lesser harm in expectation of the higher benefit. For if the unbeliever is killed, the door of faith and the station of bliss is closed to him; **so God laid down the jizya in hope that he will become Muslim in the future**, especially once he comes to know the merits of Islam; and if he dies in his unbelief, that is expected from his offspring and his offspring's offspring until the Day of Resurrection, and an hour of faith equals an age of unbelief. That is why God created Adam in accordance with wisdom though most of his offspring are unbelievers. So the pact of jizya is one of the effects of His mercy.
+
+al-Qarāfī, *al-Dhakhīra* 3/453–454 · [shamela 1717/1382](https://shamela.ws/book/1717/1382)
+
+So, on the schools' own account, jizya was not a neutral tax for religious freedom. The schools describe it as a temporary arrangement, tolerated in the hope that the payer or his descendants will convert. Al-Qarāfī treats unbelief itself as a harm that the law would otherwise fight.
+
+6. **Rulers sometimes went beyond the schools.** The Almohads denied the dhimma altogether and made Jews profess Islam outwardly ([Part 3](03-madhhabs-and-empires.md), 3.4). No school examined here gives that policy legal form.
+
+## 4.10 Modern scholarship (external)
+
+Everything above comes from the tradition's own books. This section is different in kind. Modern works are labelled external. They are not used to decide what the tradition holds. Where a modern author's reading departs from all of the classical positions above, it is flagged.
+
+### Muslim modernist reinterpretation
+
+**Muḥammad Rashīd Riḍā** (d. 1354 AH / 1935), with his teacher Muḥammad ʿAbduh, in *Tafsīr al-Manār*, lists the verse among the general rules of the Qurʾān:
+
+{{Q:rd-rule}}
+
+> (The twentieth rule) Freedom of religion and belief, and the prevention of religious persecution, even by fighting, until religion is all for God; and the prohibition of compulsion in religion.
+
+{{Q:rd-sword|وأما النهي عن الإكراه في الدين حتى الإسلام|ومع هذه النصوص لا يزال يوجد حتى في المسلمين من يصدق افتراء أعداء الإسلام بأنه قام بالسيف والإكراه على الدين، وأن النبي صلى الله عليه وسلم هو الذي كان يبدأ المشركين بالقتال}}
+
+> **As for the prohibition of compulsion in religion, even into Islam**, it is the words of the Most High {There is no compulsion in religion; right guidance has become distinct from error} (256). We have mentioned in its commentary what the ḥadīth scholars and the authors of transmitted commentary relate as the reason of its revelation. Its summary is that among Banū l-Naḍīr, of the Jews of Medina, there were children of the Companions whom they had raised and made Jews. When the Prophet ordered their expulsion because of their repeated harm, the Muslims wanted to take their sons from them and force them into Islam, and the verse came down. The Prophet said: "God has given your companions the choice; if they choose them, they are of them, and if they choose you, they are of you." **Despite these texts, there are still, even among Muslims, those who believe the slander of the enemies of Islam that it arose by the sword and compulsion in religion, and that the Prophet was the one who started fighting the polytheists.**
+
+{{Q:rd-defence}}
+
+> (The twenty-first rule) Fighting was legislated in Islam for two or three interests: the first is the defence of the Muslims and their homelands.
+
+Muḥammad Rashīd Riḍā, *Tafsīr al-Manār*, introduction, 1/97–98 (OpenITI ShamAY0012304; page link pending)
+
+Measured against Parts 1 to 4:
+
+- "Even into Islam" contradicts the consensus that al-Ṭabarī reports ([Part 1](01-the-verse.md), Position B) and that Ibn Qudāma and al-Qarāfī state (4.2, 4.4): the ḥarbī and the apostate may be forced into Islam.
+- "The Prophet was [not] the one who started fighting" contradicts the schools' agreed aim of war (Ibn Rushd, 4.2) and the Medinan raids in the sīra (Part 2). On this project's working presumption, a raid launched on a claimed threat counts as initiated by the Muslims.
+- Riḍā calls the classical position "the slander of the enemies of Islam". The classical position is the one recorded in the tradition's own reference works.
+
+**Flag: revisionist reading** under this project's definition: an interpretation of the Qurʾān and sunna that goes outside the tradition's own readings, with a stated aim of answering the charge that Islam spread by the sword.
+
+### Western scholarship
+
+- **Patricia Crone**, "No compulsion in religion: Q. 2:256 in mediaeval and modern interpretation" (2009), and a short version, ["No pressure, then: religious freedom in Islam"](https://www.opendemocracy.net/en/no-compulsion-in-religion/) (openDemocracy, 7 Nov 2009). Crone argues that medieval exegetes read the verse restrictively (abrogated, tied to one episode, or limited to dhimmīs), that the Muʿtazilī reading was descriptive, and that modern Muslim thinkers turned the descriptive readings into a moral prohibition, which she calls a "modernist (mis)interpretation". Her account of the classical material matches what Parts 1 to 4 found in the sources. **Not revisionist.**
+- **Yohanan Friedmann**, [*Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition*](https://www.cambridge.org/core/books/tolerance-and-coercion-in-islam/603974A9EFEDC7FBD00B38D0845AECAA) (Cambridge University Press, 2003), with a chapter titled "Is there no compulsion in religion?". A study of the classical legal and exegetical material. **Not revisionist.**
+- **Thomas W. Arnold**, [*The Preaching of Islam: A History of the Propagation of the Muslim Faith*](https://gutenberg.org/ebooks/66960) (1st ed. 1896; 2nd ed. 1913). The standard older account of the peaceful spread of Islam. By its own statement it is "not intended to be a history of Muhammadan persecutions but of Muhammadan missions", so forced conversions are outside its scope. **Flag: account of the spread not to be taken at face value.** It is selective by design. It cannot show that force was absent, because it excludes force from its subject.
+
+### Modern Muslim works on apostasy
+
+- **Ṭāhā Jābir al-ʿAlwānī**, [*Apostasy in Islam: A Historical and Scriptural Analysis*](https://iiit.org/?p=12244) (IIIT, English ed. 2011). Argues that neither the Qurʾān nor the sunna supports the death penalty for apostasy alone, and that "the Prophet never, in his entire life, put an apostate to death". **Flag: revisionist.** All five schools in this study kill the male apostate (Ibn Rushd, 4.2), on the basis of a ḥadīth the tradition grades sound (Bukhārī 6922, [Part 2](02-mohammed-and-the-caliphs.md), 2.7).
+- **Abdullah Saeed and Hassan Saeed**, [*Freedom of Religion, Apostasy and Islam*](https://www.routledge.com/Freedom-of-Religion-Apostasy-and-Islam/Saeed/p/book/9780754630838) (Ashgate, 2004). Argues that the apostasy law is "untenable in the modern period" and developed as a "religio-political tool". **Flag: revisionist** on the same ground.
+
+### The list of flagged authors
+
+| Author | Work | Flag | Ground |
+|---|---|---|---|
+| Muḥammad Rashīd Riḍā (with Muḥammad ʿAbduh) | *Tafsīr al-Manār* | Revisionist | "No compulsion even into Islam" and defensive-only war, against all classical positions found |
+| Thomas W. Arnold | *The Preaching of Islam* | Account of the spread not to be taken at face value | Excludes forced conversion from its scope by design |
+| Ṭāhā Jābir al-ʿAlwānī | *Apostasy in Islam* | Revisionist | Denies the apostasy penalty held by every school |
+| Abdullah Saeed and Hassan Saeed | *Freedom of Religion, Apostasy and Islam* | Revisionist | Same |
+
+## 4.11 Grounds of disagreement and points of agreement
+
+**Agreed in every school examined:**
+
+- The aim of war against the People of the Book is Islam or jizya.
+- Jizya is accepted from non-Arab People of the Book and from Magians.
+- The ḥarbī and the apostate may be forced into Islam, and the forced profession counts.
+- The male apostate is killed.
+- Inner faith cannot be forced; the law judges the outward profession.
+
+**Disputed, with the ground of the dispute:**
+
+| Question | Positions | Ground of disagreement |
+|---|---|---|
+| Is 2:256 abrogated? | Abrogated (A) / kept for jizya-payers (B) / kept with compulsion redefined (C) / a statement of fact (D) | Whether the later general command of Sūra 9 cancels earlier specific texts (Ibn Rushd) |
+| Who may pay jizya? | All unbelievers except Arab idolaters (Ḥanafī); all unbelievers (Mālikī); only People of the Book and Magians (Shāfiʿī, Ḥanbalī); only People of the Book (Ẓāhirī) | The same question of general and specific; whether the "three options" ḥadīth was abrogated by Sūra 9 |
+| Is a forced dhimmī's conversion valid? | Valid by *istiḥsān* (Ḥanafī) / not valid (Shāfiʿī *aṣaḥḥ*, Ḥanbalī, Mālikī through Ibn al-Qāsim) | Whether the dhimmī's pact makes the coercion "without right"; the general ḥadīth "until they say: there is no god but God" against 2:256 |
+| What happens to a forced dhimmī who reverts? | Imprisoned and compelled (Ḥanafī) / excused or left (Mālikī through Ibn al-Qāsim; Ḥanbalī; implied for the Shāfiʿīs) / killed (Ashhab; Muḥammad b. al-Ḥasan) | Whether the conversion was real enough to make reversion apostasy |
+| Is the female apostate killed? | Killed (majority) / not killed but compelled (Abū Ḥanīfa) | The general wording of "whoever changes his religion" against the analogy with the female unbeliever |
+| Whose act does the verse describe? | God's (Muʿtazila; Abū Muslim, al-Qaffāl) / Muslims' (the jurists) | Creed: free will and divine compulsion |

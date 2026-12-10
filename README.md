@@ -8,7 +8,7 @@ A research article in parts, written as the basis for a later video script.
 | 1. The verse, its date and the reasons given for it | [`01-the-verse.md`](01-the-verse.md) | draft |
 | 2. Mohammed and the four first caliphs | [`02-mohammed-and-the-caliphs.md`](02-mohammed-and-the-caliphs.md) | draft |
 | 3. The madhhabs and the empires | [`03-madhhabs-and-empires.md`](03-madhhabs-and-empires.md) | draft |
-| 4. The interpreters and the rulings, in chronological order | `04-interpreters-and-rulings.md` | planned |
+| 4. The interpreters and the rulings, in chronological order | [`04-interpreters-and-rulings.md`](04-interpreters-and-rulings.md) | draft |
 
 ## Method
 
