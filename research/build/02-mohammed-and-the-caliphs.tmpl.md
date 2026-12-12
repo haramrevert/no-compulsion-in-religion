@@ -279,7 +279,7 @@ The man was a Jew by origin, exactly the kind of person whom 2:256 protected on 
 | ʿAlī | Apostates burned; Ibn ʿAbbās objects only to the method | al-Bukhārī 6922 (2.8) |
 | ʿAlī's commander | Christian converts who reverted offered Islam, the one who refused beheaded; ʿAlī approves | al-Ṭabarī, year 38 (2.8) |
 
-No report in this material applies 2:256 to an apostate. The jurists later state this openly. Ibn Rushd reports that "they agreed that the man is killed" (Part 4, 4.2), and Ibn Ḥazm writes that "the community is agreed on forcing the apostate from his religion", which is why, he says, the verse "is not on its apparent sense" (Part 4, 4.6). The disputes are only over women, over whether repentance must first be offered and for how long, and over the forced convert (Part 4, 4.5).
+No report in this material applies 2:256 to an apostate. The jurists later state this openly. Ibn Rushd reports that "they agreed that the man is killed" (Part 4, 4.2), and Ibn Ḥazm writes that "the community is agreed on forcing the apostate from his religion", which is why, he says, the verse "is not on its apparent sense" (Part 4, 4.6). The disputes are only over women, over whether repentance must first be offered and for how long, and over the forced convert (Part 4, 4.5). The schools go further and compel Muslims to practise: a Muslim who does not pray is imprisoned, beaten or killed, depending on the school (Part 4, 4.11).
 
 ## 2.10 Summary: who was forced, and on what ground
 

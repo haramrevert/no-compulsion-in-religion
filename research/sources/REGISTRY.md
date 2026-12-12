@@ -35,3 +35,4 @@ Text is cut with `q.py` from OpenITI copies of the Shamela editions; the Shamela
 - Ibn Hazm Muhalla 767 vol 12: id = page + 4911 (117=5028, 119=5030, 120=5031, 163=5074).
 - Ibn Kathir Bidaya 4445 (ed. al-Turki, Dar Hajar) vol 17: id = OpenITI ordinal + 74 (303=11047, 305=11049, 356=11100, 407=11151, 530=11274).
 - Ibn Hisham al-Saqqa 23833: 2/409=1146 (Mecca exceptions, Ibn Abi Sarh), 2/410=1147 (Ibn Khatal), 2/592=1329 (Khalid to Banu al-Harith b. Ka'b).
+- Tarik al-salat (Part 4.11): Bidaya 21739/89-90 (1/97-98); Radd 21613/347-348 (1/352-353); Dhakhira 1717/863-864 (2/482-483); Rawda 499/546-547 (2/146-147); Mughni 8463/777, 779 (2/329, 331); Insaf 21609/402-403 (1/404-405); Kashshaf qina 21642/221 (1/228); Muhalla 767/5294, 5297, 5299 (12/383, 386, 388). All probed.

@@ -58,6 +58,8 @@ Every Arabic quotation in the parts is cut from an OpenITI digital copy (the com
 | Ḥanafī | al-Ḥaṣkafī (d. 1088) and Ibn ʿĀbidīn (d. 1252) | *al-Durr al-mukhtār* with *Radd al-muḥtār* | al-Ḥalabī | [21613](https://shamela.ws/book/21613) | 3, 4 |
 | Mālikī | al-Qarāfī (d. 684) | *al-Dhakhīra* | Dār al-Gharb al-Islāmī, 1994 | [1717](https://shamela.ws/book/1717) | 4 |
 | Shāfiʿī | al-Nawawī (d. 676) | *Rawḍat al-ṭālibīn* | | [499](https://shamela.ws/book/499) | 4 |
+| Ḥanbalī | al-Mardāwī (d. 885) | *al-Inṣāf* | ed. al-Fiqī | [21609](https://shamela.ws/book/21609) | 4 |
+| Ḥanbalī | al-Buhūtī (d. 1051) | *Kashshāf al-qināʿ* | | [21642](https://shamela.ws/book/21642) | 4 |
 | Ḥanbalī | Ibn Qudāma (d. 620) | *al-Mughnī* | Maktabat al-Qāhira, 1968 | [8463](https://shamela.ws/book/8463) | primer, 4 |
 | Ẓāhirī | Ibn Ḥazm (d. 456) | *al-Muḥallā* | Dār al-Fikr | [767](https://shamela.ws/book/767) | 4 |
 

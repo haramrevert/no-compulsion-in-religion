@@ -462,7 +462,151 @@ Measured against Parts 1 to 4:
 | Ṭāhā Jābir al-ʿAlwānī | *Apostasy in Islam* | Revisionist | Denies the apostasy penalty held by the four Sunni schools |
 | Abdullah Saeed and Hassan Saeed | *Freedom of Religion, Apostasy and Islam* | Revisionist | Same |
 
-## 4.11 Grounds of disagreement and points of agreement
+## 4.11 Muslims who do not pray: compulsion inside Islam
+
+The verse says "no compulsion in religion". The schools apply compulsion not only to entering Islam and staying in it, but to practising it. The clearest case is the Muslim who accepts that prayer is obligatory but does not pray (*tārik al-ṣalāt*). Whoever denies that prayer is obligatory is an apostate in every school. The question here is the one who affirms it and still does not pray.
+
+### The schools at a glance
+
+Ibn Rushd sets out the positions and their grounds:
+
+{{Q:ts-br|فإن قوما قالوا: يقتل، وقوما قالوا: يعزر ويحبس}}
+
+> As for what is due from someone who leaves it deliberately, and is ordered to pray and refuses, not denying that it is obligatory: **some said he is killed, and some said he is given a discretionary punishment and imprisoned.** Of those who said he is killed, some required killing him as an unbeliever, and that is the school of Aḥmad, Isḥāq and Ibn al-Mubārak; and some required it as a fixed penalty (*ḥadd*), and that is Mālik and al-Shāfiʿī; and Abū Ḥanīfa and his followers, and the Ẓāhirīs, are among those who held that he is imprisoned and punished until he prays.
+
+Ibn Rushd, *Bidāyat al-mujtahid* 1/97–98 · [shamela 21739/89](https://shamela.ws/book/21739/89), [90](https://shamela.ws/book/21739/90)
+
+The printed punctuation of the last sentence can be read as putting Abū Ḥanīfa among those who kill as a ḥadd. The Ḥanafī books quoted below show that he belongs with the Ẓāhirīs, among those who imprison. Ibn Rushd, a Mālikī judge, then judges his own school's position:
+
+{{Q:ts-br-weak|وأما من قال يقتل حدا فضعيف}}
+
+> **As for whoever said he is killed as a ḥadd, that is weak**, and it has no support except a weak analogy of resemblance, if that is even possible: likening prayer to killing, in that prayer is the head of the commands and killing the head of the prohibitions.
+
+Ibn Rushd, *Bidāya* 1/98 · [shamela 21739/90](https://shamela.ws/book/21739/90)
+
+### Ḥanafī: imprisoned until he prays
+
+{{Q:ts-durr|وتاركها عمدا مجانة) أي تكاسلا فاسق (يحبس حتى يصلي}}
+
+> (And whoever denies it becomes an unbeliever), because it is established by a decisive proof. **(And whoever leaves it deliberately out of indifference)**, that is, out of laziness, **is a sinner (*fāsiq*), (and is imprisoned until he prays)**, because a person is imprisoned for the right of a human being, so the right of God is more deserving. And it is said: he is beaten until the blood flows.
+
+al-Ḥaṣkafī, *al-Durr al-mukhtār* (matn, in Ibn ʿĀbidīn's edition) 1/352 · [shamela 21613/347](https://shamela.ws/book/21613/347)
+
+Ibn ʿĀbidīn's commentary gives the fuller Ḥanafī wording, and corrects the base text's report of the other schools:
+
+{{Q:ts-radd|بل يعزر ويحبس حتى يموت أو يتوب}}
+
+> (His words: "And it is said: he is beaten") Its author is the imām al-Maḥbūbī … The apparent sense of *al-Ḥilya* is that it is the school's position, for he said: Our companions said, together with a group including al-Zuhrī: he is not killed, **but is given a discretionary punishment and imprisoned until he dies or repents.** (His words: "And according to al-Shāfiʿī he is killed") And likewise according to Mālik and Aḥmad; and in a report from Aḥmad, **which is the one chosen by most of his followers, he is killed as an unbeliever.**
+
+Ibn ʿĀbidīn, *Radd al-muḥtār* 1/352–353 · [shamela 21613/347](https://shamela.ws/book/21613/347), [348](https://shamela.ws/book/21613/348)
+
+### Mālikī: killed as a ḥadd, by the sword verse
+
+{{Q:ts-qr1|وإن اعترف بالوجوب ولم يصل فليس بكافر خلافا لابن حنبل}}
+
+> [Sanad said:] **If he acknowledges that it is obligatory and does not pray, he is not an unbeliever, contrary to Ibn Ḥanbal.** And Ibn Ḥabīb said: he becomes an unbeliever by leaving prayer, zakāt, fasting and pilgrimage.
+
+{{Q:ts-qr2|فاشترط في ترك القتل بعد التوبة إقامة الصلاة ولم يقمها فيقتل}}
+
+> **If he is not an unbeliever, he is killed, according to Mālik and al-Shāfiʿī, as a ḥadd**, contrary to Abū Ḥanīfa and some of our companions, because of the words of God {Kill the polytheists wherever you find them … but if they repent, establish prayer and pay zakāt, let them go} [9:5]. **So he made establishing prayer a condition for leaving off killing after repentance, and this man has not established it, so he is killed.**
+
+{{Q:ts-qr3|ينخس بالحديد حتى يموت أو يصلي}}
+
+> al-Qāḍī Abū Bakr [Ibn al-ʿArabī] and the group of later scholars said: **he is jabbed with iron until he dies or prays.** Sanad said: it is said his neck is struck.
+
+al-Qarāfī, *al-Dhakhīra* 2/482–483 · [shamela 1717/863](https://shamela.ws/book/1717/863), [864](https://shamela.ws/book/1717/864)
+
+The Mālikīs apply 9:5, the "sword verse" that al-Jaṣṣāṣ cites as abrogating 2:256 for the Arab polytheists (Part 1), to a Muslim who affirms Islam but does not pray.
+
+### Shāfiʿī: killed as a ḥadd, after one missed prayer
+
+{{Q:ts-nw1|فعلى الصحيح: يقتل حدا}}
+
+> The second: he leaves it without excuse, out of laziness. **He does not become an unbeliever according to the sound view**; according to the anomalous view he is an apostate like the first. **On the sound view, he is killed as a ḥadd.** al-Muzanī said: he is imprisoned and disciplined, and not killed.
+
+{{Q:ts-nw2|الصحيح أنه يقتل بالسيف ضربا كالمرتد}}
+
+> **The sound view is that he is killed by a blow of the sword, like the apostate.** By one view, he is jabbed with an iron point and told "Pray!"; if he prays [he is left], and if not the jabbing is repeated until he dies. By another view, he is beaten with wood until he prays or dies.
+
+al-Nawawī, *Rawḍat al-ṭālibīn* 2/146–147 · [shamela 499/546](https://shamela.ws/book/499/546), [547](https://shamela.ws/book/499/547)
+
+al-Nawawī adds on the same page that the sound view is that he is killed for a single prayer, once its time has run out, and only after being asked to repent. al-Muzanī, al-Shāfiʿī's student, is the recorded dissent.
+
+### Ḥanbalī: killed, and the school's position is that he dies an unbeliever
+
+Ibn Qudāma sets out the procedure:
+
+{{Q:ts-mg1|إن صليت، وإلا قتلناك}}
+
+> If he leaves it out of disregard or laziness, he is called to do it, **and told: "If you pray [we will leave you]; if not, we will kill you."** If he prays [he is left]; if not, killing him becomes obligatory. He is not killed until he has been imprisoned for three days and pressed hard during them, and called to it at the time of every prayer, and threatened with death. **If he prays [he is left]; if not, he is killed by the sword.**
+
+Ibn Qudāma, *al-Mughnī* 2/329 · [shamela 8463/777](https://shamela.ws/book/8463/777)
+
+Ibn Qudāma himself prefers the view that he is killed as a ḥadd and remains a Muslim:
+
+{{Q:ts-mg2|يقتل حدا، مع الحكم بإسلامه}}
+
+> The second report: **he is killed as a ḥadd, while being judged a Muslim**, like the married adulterer. This is the choice of Abū ʿAbd Allāh b. Baṭṭa, who rejected the view that he becomes an unbeliever, and said that the school was on this; he found no disagreement in the school about it.
+
+Ibn Qudāma, *al-Mughnī* 2/331 · [shamela 8463/779](https://shamela.ws/book/8463/779)
+
+The later Ḥanbalī books, which record the school's relied-upon position, side with the other report:
+
+{{Q:ts-in1|يقتل لكفره، وهو المذهب}}
+
+> (Is he killed as a ḥadd, or for his unbelief?) There are two reports … **One of them: he is killed for his unbelief, and this is the school's position, and most of the companions hold it.**
+
+{{Q:ts-in2|فعلى المذهب: حكمه حكم الكفار}}
+
+> **On the school's position, his ruling is that of the unbelievers**: he is not washed, not prayed over, not buried in the Muslims' graveyards; he does not inherit from a Muslim and no Muslim inherits from him. **So he is like the apostate.**
+
+al-Mardāwī (d. 885), *al-Inṣāf* 1/404–405 · [shamela 21609/402](https://shamela.ws/book/21609/402), [403](https://shamela.ws/book/21609/403)
+
+{{Q:ts-kq|قتل بضرب عنقه) بالسيف}}
+
+> (Otherwise), that is, if he does not repent by doing the prayer, **(he is killed by the striking of his neck)** with the sword … **(for his unbelief)**: the reason for killing him.
+
+al-Buhūtī (d. 1051), *Kashshāf al-qināʿ* 1/228 · [shamela 21642/221](https://shamela.ws/book/21642/221)
+
+al-Mardāwī lists Ibn Qudāma among those who chose the ḥadd view. So the Ḥanbalī position of the manuals is killing for unbelief, and Ibn Qudāma's preference is the internal dissent.
+
+### Ẓāhirī: not killed, but beaten at every prayer until he prays or dies
+
+Ibn Ḥazm reports the positions:
+
+{{Q:ts-ih1|وقال أبو حنيفة، وأبو سليمان، وأصحابهما: لا قتل عليه، لكن يعزر حتى يصلي}}
+
+> Question: the one who leaves prayer deliberately until its time has gone out. Mālik and al-Shāfiʿī held that whoever says "Prayer is a true obligation, but I do not want to pray" is given time until the time of the prayer goes out, then is killed. **Abū Ḥanīfa and Abū Sulaymān [Dāwūd], and their followers, said: he is not to be killed, but is punished until he prays.**
+
+Ibn Ḥazm, *al-Muḥallā* 12/383 · [shamela 767/5294](https://shamela.ws/book/767/5294)
+
+He rejects killing, because the man is still a Muslim and his blood is protected. Then he states the general rule for every duty:
+
+{{Q:ts-ih2|فإذا قدر عليهم أجبروا على أداء ما عليهم بالتعزير والسجن}}
+
+> And likewise everyone who refuses a work for God that is binding on him, and holds out against it: no difference. **When they are in our power, they are forced to perform what is due from them, by discretionary punishment and prison.**
+
+Ibn Ḥazm, *al-Muḥallā* 12/386 · [shamela 767/5297](https://shamela.ws/book/767/5297)
+
+{{Q:ts-ih3|فواجب أن يضرب كل من ذكرنا عشر جلدات}}
+
+> **So it is obligatory that each of those we have mentioned be struck ten lashes.** If he performs what is due from him, of prayer or anything else, he is clear and owes nothing. If he persists in refusing, he has committed another wrong by the further refusal, so he is lashed ten more, and so on forever, until he performs the right of God that is on him or dies, without killing him being intended. **The beating is not lifted from him at all until the time of the prayer goes out and another comes in, and he is beaten to pray the one whose time has come**, and so on forever until midnight. When the time of the night prayer has gone out he is left, because he cannot pray what has gone out of its time. Then the beating is renewed when the time of the dawn prayer comes in, until its time goes out; then he is left until the start of the noon prayer. One who has already prayed takes charge of beating him; when another has prayed, this one goes out to pray and the other takes over beating him … until he stops the wrong he is committing, or dies. **And if he dies, that is the right of his killing, and he is a Muslim nonetheless.**
+
+Ibn Ḥazm, *al-Muḥallā* 12/388 · [shamela 767/5299](https://shamela.ws/book/767/5299)
+
+### Summary
+
+| School | Status of the one who does not pray (not denying it) | What is done to him | Recorded dissent |
+|---|---|---|---|
+| Ḥanafī | Muslim, sinner | Imprisoned until he prays (or "until he dies or repents"); a reported view adds beating until blood flows | None on killing |
+| Mālikī | Muslim (Sanad) | Killed as a ḥadd once the time runs out; later Mālikīs: jabbed with iron until he prays or dies | Ibn Ḥabīb: he is an unbeliever; Ibn Rushd calls the ḥadd view weak |
+| Shāfiʿī | Muslim (*al-ṣaḥīḥ*) | Killed by the sword as a ḥadd after one prayer and an offer of repentance | al-Muzanī: imprisoned, not killed; an anomalous view: apostate |
+| Ḥanbalī | Unbeliever (*al-madhhab*) | Imprisoned three days, threatened, then beheaded; buried as an apostate | Ibn Qudāma and Ibn Baṭṭa: killed as a ḥadd, still Muslim |
+| Ẓāhirī | Muslim | Ten lashes, repeated at every prayer time, until he prays or dies | |
+
+All five schools force the Muslim who does not pray, and none of them cites 2:256 in his favour. The schools differ on the means (prison, lashes, iron points, the sword), and on whether he dies a Muslim. They do not differ on whether a Muslim may be compelled to perform his religion. Three of the five kill him. The other two (the Ḥanafīs and the Ẓāhirīs) hold him in prison or under the lash until he prays or dies. This matches Ibn Ḥazm's statement on dhimmīs in 4.6, "we do not force them into Islam, nor into prayer", read the other way round: the protection the verse gives covers non-Muslims under Muslim rule, and does not cover Muslims.
+
+## 4.12 Grounds of disagreement and points of agreement
 
 **Agreed in every school examined:**
 
