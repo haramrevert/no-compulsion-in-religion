@@ -551,55 +551,115 @@ al-Ṭabarī notes that the definite article in *al-dīn* can mean "the religion
 
 ## 1.6 The connected verses
 
-These are the verses that the commentators above set against 2:256 or use to read it. The text is the standard Madinan *muṣḥaf* (Ḥafṣ reading).
+These are the verses that the commentators above set against 2:256 or use to read it. The Arabic is the standard Madinan *muṣḥaf* (Ḥafṣ reading). The English is this study's own literal translation; words in square brackets are added for sense, and terms whose meaning the commentators dispute are given in transliteration.
 
-| Verse | Text | How it figures in the debate |
-|---|---|---|
-| 2:193 | <div dir="rtl" lang="ar">
+**2:193**
+
+<div dir="rtl" lang="ar">
 
 > وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ لِلَّهِ فَإِنِ ٱنتَهَوْا۟ فَلَا عُدْوَٰنَ إِلَّا عَلَى ٱلظَّٰلِمِينَ ([2:193](https://quran.com/2/193))
 
-</div> | Ibn al-ʿArabī: the source of "compulsion by the truth" (1.4 C). |
-| 8:39 | <div dir="rtl" lang="ar">
+</div>
+
+> And fight them until there is no *fitna* [trial, strife], and the religion is for God. If they desist, there is no hostility except against the wrongdoers.
+
+*In the debate:* Ibn al-ʿArabī: the source of "compulsion by the truth" (1.4 C).
+
+**8:39**
+
+<div dir="rtl" lang="ar">
 
 > وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ كُلُّهُۥ لِلَّهِ فَإِنِ ٱنتَهَوْا۟ فَإِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ بَصِيرٌ ([8:39](https://quran.com/8/39))
 
-</div> | The same command, adding "all of it" (*kulluhu*). |
-| 9:5 | <div dir="rtl" lang="ar">
+</div>
+
+> And fight them until there is no *fitna*, and the religion is all of it for God. If they desist, God sees what they do.
+
+*In the debate:* The same command, adding "all of it" (*kulluhu*).
+
+**9:5**
+
+<div dir="rtl" lang="ar">
 
 > فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ ([9:5](https://quran.com/9/5))
 
-</div> | The "sword verse": cited by al-Jaṣṣāṣ as abrogating "no compulsion" for the Arab polytheists. |
-| 9:29 | <div dir="rtl" lang="ar">
+</div>
+
+> Then, when the sacred months have passed, kill the polytheists wherever you find them, and seize them, besiege them and lie in wait for them at every place of ambush. But if they repent, establish prayer and pay zakāt, let them go their way. God is forgiving, merciful.
+
+*In the debate:* The "sword verse": cited by al-Jaṣṣāṣ as abrogating "no compulsion" for the Arab polytheists. The jurists also cite it against the Muslim who does not pray (Part 4, 4.11).
+
+**9:29**
+
+<div dir="rtl" lang="ar">
 
 > قَٰتِلُوا۟ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَلَا بِٱلْيَوْمِ ٱلْـَٔاخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ ٱللَّهُ وَرَسُولُهُۥ وَلَا يَدِينُونَ دِينَ ٱلْحَقِّ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ حَتَّىٰ يُعْطُوا۟ ٱلْجِزْيَةَ عَن يَدٍ وَهُمْ صَٰغِرُونَ ([9:29](https://quran.com/9/29))
 
-</div> | The "jizya verse": the basis of Position B (People of the Book keep their religion by paying). |
-| 9:73 | <div dir="rtl" lang="ar">
+</div>
+
+> Fight those who do not believe in God or the Last Day, who do not forbid what God and His Messenger have forbidden, and who do not follow the religion of truth, from among those who were given the Book, until they pay the jizya by hand (*ʿan yadin*), while they are humbled (*ṣāghirūn*).
+
+*In the debate:* The "jizya verse": the basis of Position B (People of the Book keep their religion by paying).
+
+**9:73**
+
+<div dir="rtl" lang="ar">
 
 > يَٰٓأَيُّهَا ٱلنَّبِىُّ جَٰهِدِ ٱلْكُفَّارَ وَٱلْمُنَٰفِقِينَ وَٱغْلُظْ عَلَيْهِمْ وَمَأْوَىٰهُمْ جَهَنَّمُ وَبِئْسَ ٱلْمَصِيرُ ([9:73](https://quran.com/9/73))
 
-</div> | Named as the abrogating verse by Sulaymān b. Mūsā. |
-| 9:123 | <div dir="rtl" lang="ar">
+</div>
+
+> O Prophet, strive (*jāhid*) against the unbelievers and the hypocrites, and be harsh with them. Their refuge is Hell, and an evil destination.
+
+*In the debate:* Named as the abrogating verse by Sulaymān b. Mūsā.
+
+**9:123**
+
+<div dir="rtl" lang="ar">
 
 > يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قَٰتِلُوا۟ ٱلَّذِينَ يَلُونَكُم مِّنَ ٱلْكُفَّارِ وَلْيَجِدُوا۟ فِيكُمْ غِلْظَةً وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَعَ ٱلْمُتَّقِينَ ([9:123](https://quran.com/9/123))
 
-</div> | Cited by Ibn Kathīr's "others" for abrogation. |
-| 48:16 | <div dir="rtl" lang="ar">
+</div>
+
+> O you who believe, fight those of the unbelievers who are near you, and let them find harshness in you. And know that God is with those who fear him.
+
+*In the debate:* Cited by Ibn Kathīr's "others" for abrogation.
+
+**48:16**
+
+<div dir="rtl" lang="ar">
 
 > قُل لِّلْمُخَلَّفِينَ مِنَ ٱلْأَعْرَابِ سَتُدْعَوْنَ إِلَىٰ قَوْمٍ أُو۟لِى بَأْسٍ شَدِيدٍ تُقَٰتِلُونَهُمْ أَوْ يُسْلِمُونَ فَإِن تُطِيعُوا۟ يُؤْتِكُمُ ٱللَّهُ أَجْرًا حَسَنًا وَإِن تَتَوَلَّوْا۟ كَمَا تَوَلَّيْتُم مِّن قَبْلُ يُعَذِّبْكُمْ عَذَابًا أَلِيمًا ([48:16](https://quran.com/48/16))
 
-</div> | "You will fight them, or they will submit (*yuslimūn*)": cited by Ibn Kathīr's "others". |
-| 4:65 | <div dir="rtl" lang="ar">
+</div>
+
+> Say to the Bedouin who stayed behind: You will be called against a people of great might; **you will fight them, or they will submit** (*yuslimūn*, also "become Muslims"). If you obey, God will give you a good reward; and if you turn away as you turned away before, he will punish you with a painful punishment.
+
+*In the debate:* Cited by Ibn Kathīr's "others".
+
+**4:65**
+
+<div dir="rtl" lang="ar">
 
 > فَلَا وَرَبِّكَ لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ ثُمَّ لَا يَجِدُوا۟ فِىٓ أَنفُسِهِمْ حَرَجًا مِّمَّا قَضَيْتَ وَيُسَلِّمُوا۟ تَسْلِيمًا ([4:65](https://quran.com/4/65))
 
-</div> | Linked by al-Suddī to the father of the two Christian sons. |
-| 16:106 | <div dir="rtl" lang="ar">
+</div>
+
+> But no, by your Lord, they will not believe until they make you judge in what is disputed between them, and then find in themselves no resentment at what you have decided, and submit in full submission.
+
+*In the debate:* Linked by al-Suddī to the father of the two Christian sons.
+
+**16:106**
+
+<div dir="rtl" lang="ar">
 
 > مَن كَفَرَ بِٱللَّهِ مِنۢ بَعْدِ إِيمَٰنِهِۦٓ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُۥ مُطْمَئِنٌّۢ بِٱلْإِيمَٰنِ وَلَٰكِن مَّن شَرَحَ بِٱلْكُفْرِ صَدْرًا فَعَلَيْهِمْ غَضَبٌ مِّنَ ٱللَّهِ وَلَهُمْ عَذَابٌ عَظِيمٌ ([16:106](https://quran.com/16/106))
 
-</div> | The verse on a Muslim *forced* to say words of unbelief; al-Qurṭubī says the jurists' rules on compulsion belong here, not under 2:256. |
+</div>
+
+> Whoever disbelieves in God after his belief, **except one who is forced while his heart is at rest in belief**, but whoever opens his breast to unbelief: on them is wrath from God, and theirs is a great punishment.
+
+*In the debate:* The verse on a Muslim *forced* to say words of unbelief; al-Qurṭubī says the jurists' rules on compulsion belong here, not under 2:256.
 
 The verses that modern readers set beside 2:256 as "tolerance" verses (10:99, 18:29, 88:21–22 and 109:6) are Meccan, and the classical abrogation literature makes claims about them too. They are dealt with in Part 4, where the abrogation books are examined verse by verse.
 

@@ -343,19 +343,79 @@ al-Ṭabarī notes that the definite article in *al-dīn* can mean "the religion
 
 ## 1.6 The connected verses
 
-These are the verses that the commentators above set against 2:256 or use to read it. The text is the standard Madinan *muṣḥaf* (Ḥafṣ reading).
+These are the verses that the commentators above set against 2:256 or use to read it. The Arabic is the standard Madinan *muṣḥaf* (Ḥafṣ reading). The English is this study's own literal translation; words in square brackets are added for sense, and terms whose meaning the commentators dispute are given in transliteration.
 
-| Verse | Text | How it figures in the debate |
-|---|---|---|
-| 2:193 | {{A:2:193}} | Ibn al-ʿArabī: the source of "compulsion by the truth" (1.4 C). |
-| 8:39 | {{A:8:39}} | The same command, adding "all of it" (*kulluhu*). |
-| 9:5 | {{A:9:5}} | The "sword verse": cited by al-Jaṣṣāṣ as abrogating "no compulsion" for the Arab polytheists. |
-| 9:29 | {{A:9:29}} | The "jizya verse": the basis of Position B (People of the Book keep their religion by paying). |
-| 9:73 | {{A:9:73}} | Named as the abrogating verse by Sulaymān b. Mūsā. |
-| 9:123 | {{A:9:123}} | Cited by Ibn Kathīr's "others" for abrogation. |
-| 48:16 | {{A:48:16}} | "You will fight them, or they will submit (*yuslimūn*)": cited by Ibn Kathīr's "others". |
-| 4:65 | {{A:4:65}} | Linked by al-Suddī to the father of the two Christian sons. |
-| 16:106 | {{A:16:106}} | The verse on a Muslim *forced* to say words of unbelief; al-Qurṭubī says the jurists' rules on compulsion belong here, not under 2:256. |
+**2:193**
+
+{{A:2:193}}
+
+> And fight them until there is no *fitna* [trial, strife], and the religion is for God. If they desist, there is no hostility except against the wrongdoers.
+
+*In the debate:* Ibn al-ʿArabī: the source of "compulsion by the truth" (1.4 C).
+
+**8:39**
+
+{{A:8:39}}
+
+> And fight them until there is no *fitna*, and the religion is all of it for God. If they desist, God sees what they do.
+
+*In the debate:* The same command, adding "all of it" (*kulluhu*).
+
+**9:5**
+
+{{A:9:5}}
+
+> Then, when the sacred months have passed, kill the polytheists wherever you find them, and seize them, besiege them and lie in wait for them at every place of ambush. But if they repent, establish prayer and pay zakāt, let them go their way. God is forgiving, merciful.
+
+*In the debate:* The "sword verse": cited by al-Jaṣṣāṣ as abrogating "no compulsion" for the Arab polytheists. The jurists also cite it against the Muslim who does not pray (Part 4, 4.11).
+
+**9:29**
+
+{{A:9:29}}
+
+> Fight those who do not believe in God or the Last Day, who do not forbid what God and His Messenger have forbidden, and who do not follow the religion of truth, from among those who were given the Book, until they pay the jizya by hand (*ʿan yadin*), while they are humbled (*ṣāghirūn*).
+
+*In the debate:* The "jizya verse": the basis of Position B (People of the Book keep their religion by paying).
+
+**9:73**
+
+{{A:9:73}}
+
+> O Prophet, strive (*jāhid*) against the unbelievers and the hypocrites, and be harsh with them. Their refuge is Hell, and an evil destination.
+
+*In the debate:* Named as the abrogating verse by Sulaymān b. Mūsā.
+
+**9:123**
+
+{{A:9:123}}
+
+> O you who believe, fight those of the unbelievers who are near you, and let them find harshness in you. And know that God is with those who fear him.
+
+*In the debate:* Cited by Ibn Kathīr's "others" for abrogation.
+
+**48:16**
+
+{{A:48:16}}
+
+> Say to the Bedouin who stayed behind: You will be called against a people of great might; **you will fight them, or they will submit** (*yuslimūn*, also "become Muslims"). If you obey, God will give you a good reward; and if you turn away as you turned away before, he will punish you with a painful punishment.
+
+*In the debate:* Cited by Ibn Kathīr's "others".
+
+**4:65**
+
+{{A:4:65}}
+
+> But no, by your Lord, they will not believe until they make you judge in what is disputed between them, and then find in themselves no resentment at what you have decided, and submit in full submission.
+
+*In the debate:* Linked by al-Suddī to the father of the two Christian sons.
+
+**16:106**
+
+{{A:16:106}}
+
+> Whoever disbelieves in God after his belief, **except one who is forced while his heart is at rest in belief**, but whoever opens his breast to unbelief: on them is wrath from God, and theirs is a great punishment.
+
+*In the debate:* The verse on a Muslim *forced* to say words of unbelief; al-Qurṭubī says the jurists' rules on compulsion belong here, not under 2:256.
 
 The verses that modern readers set beside 2:256 as "tolerance" verses (10:99, 18:29, 88:21–22 and 109:6) are Meccan, and the classical abrogation literature makes claims about them too. They are dealt with in Part 4, where the abrogation books are examined verse by verse.
 
