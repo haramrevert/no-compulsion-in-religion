@@ -335,6 +335,16 @@ Ibn Kathir's first two sentences are real. They are just not the whole passage. 
 
 In the words of the Maliki judge Ibn al-Arabi: "Compulsion by the truth is part of the religion."
 
+And if you think that is only medieval, here is a couplet that modern preachers still quote with approval. A Saudi book on "wisdom in calling people to God" uses it in a chapter on why force is used against unbelievers:
+
+[ON SCREEN, Arabic with English]
+دعا المصطفى دهرًا بمكة لم يُجَب ... وقد لان منه جانبٌ وخطابُ
+فلما دعا والسيفُ صَلتٌ بكفه ... له أسلموا واستسلموا وأنابوا
+
+"The Chosen One called for years in Mecca and no one answered, though he was gentle in manner and in speech. But when he called with a drawn sword in his hand, they became Muslim, surrendered, and turned back to God."
+
+Ten years of gentle preaching and no one answered. Then the sword, and they converted. That is not a critic's summary of how Islam spread. That is how its own preachers sum it up.
+
 All sources, with the pages and links, are in the description.
 
 [END CARD]

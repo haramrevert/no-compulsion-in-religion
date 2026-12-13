@@ -118,3 +118,9 @@ Verses only; this section is the video's own argument, not a classical legal cat
 ## 8. Replies
 
 Uses quotations already listed above (al-Jaṣṣāṣ, Abū Sufyān, Muslim 1731, Khālid, Ribʿī). The modern reformist readings are treated in Part 4 (Rashīd Riḍā, *Tafsīr al-Manār*, flagged there as revisionist in this study's sense).
+
+## 9. Close
+
+| Quote | Source | Note |
+|---|---|---|
+| «دعا المصطفى دهرًا بمكة لم يُجَب … فلما دعا والسيف صلتٌ بكفه / له أسلموا واستسلموا وأنابوا» | Saʿīd b. Wahf al-Qaḥṭānī (modern), *al-Ḥikma fī al-daʿwa ilā Allāh taʿālā* 2/522, in the section "Reasons for using actual force with the unbelievers" · [shamela 30919/489](https://shamela.ws/book/30919/489); his footnote cites *Fatāwā* of Ibn Bāz 3/184, 204 | The book introduces the couplet as "what someone else said" and names no poet. No early source found attributes it to Ḥassān b. Thābit, so the script does not name a poet. |
