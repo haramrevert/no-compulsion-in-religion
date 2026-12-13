@@ -82,6 +82,9 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 | Ibn Abī Sarḥ: excluded from the amnesty; "ordered him killed only because he had become Muslim … then apostatised"; "I kept silent so that one of you would … strike his neck" (marked "they claim") | Ibn Hishām 2/409 · [shamela 23833/1146](https://shamela.ws/book/23833/1146) | 2.9 |
 | Banū Nājiya: apostates offered Islam or death, one killed; Christians enslaved "to be a deterrent to the people of the dhimma … so that they do not withhold the jizya"; ʿAlī: "You did well and acted rightly" | al-Ṭabarī, *Tārīkh* 5/128–129 · [shamela 9783/2589](https://shamela.ws/book/9783/2589), [2590](https://shamela.ws/book/9783/2590) | 2.8 |
 | "They agreed that the man is killed" | Ibn Rushd, *Bidāyat al-mujtahid* 4/242 · [shamela 21739/929](https://shamela.ws/book/21739/929) | 4.2 |
+| Ḥanafī apostate woman: "forced to Islam … imprisoned and brought out every day … until she becomes Muslim or dies"; al-Karkhī adds lashes each time; "killing was legislated only as a means to Islam" | al-Kāsānī, *Badāʾiʿ al-ṣanāʾiʿ* 7/135 · [shamela 8183/1866](https://shamela.ws/book/8183/1866) | apostasy paper, entry 47 |
+| Thirty-nine lashes daily (al-Ḥasan from Abū Ḥanīfa): "this is killing in effect, because continuous beating leads to it" | Ibn al-Humām, *Fatḥ al-qadīr* 6/71 · [shamela 21744/2645](https://shamela.ws/book/21744/2645) | apostasy paper, entry 49 |
+| al-Karkhī: after the third apostasy, killed unless he repents at once; if he repents, "a painful beating", then prison "until he sees on him the humility of repentance" | Ibn al-Humām, *Fatḥ al-qadīr* 6/70 · [shamela 21744/2644](https://shamela.ws/book/21744/2644) | apostasy paper, entry 54 |
 | "the community is agreed on forcing the apostate from his religion … this verse is not on its apparent sense" | Ibn Ḥazm, *al-Muḥallā* 12/118–119 · [shamela 767/5030](https://shamela.ws/book/767/5030) | 4.6 |
 
 ## 6. Not praying

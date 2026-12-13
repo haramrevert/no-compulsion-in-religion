@@ -1,6 +1,6 @@
 # "No compulsion in religion": what the verse actually means
 
-*Video script. About 4,600 words of narration, roughly 30 minutes at 150 words a minute. Every quotation here is taken from the research article (Parts 1, 2 and 4); the page and link for each one are in [05-video-script-sources.md](05-video-script-sources.md), keyed by section number. Lines marked ON SCREEN are for the editor. Arabic on screen is the Qur'an text or the scholar's own words; the English under it is the study's own translation.*
+*Video script. About 4,900 words of narration, roughly 32 to 33 minutes at 150 words a minute. Every quotation here is taken from the research article (Parts 1, 2 and 4); the page and link for each one are in [05-video-script-sources.md](05-video-script-sources.md), keyed by section number. Lines marked ON SCREEN are for the editor. Arabic on screen is the Qur'an text or the scholar's own words; the English under it is the study's own translation.*
 
 ---
 
@@ -251,7 +251,11 @@ The jurists later say all of this openly. The Maliki philosopher-jurist Ibn Rush
 [ON SCREEN: Ibn Rushd, Bidayat al-mujtahid]
 "They agreed that the man is killed."
 
-They argue about women, about how long the apostate is given to repent. Not about the principle.
+They argue about women, and about how long the apostate is given to repent. Not about the principle. And look at what the "mild" side of those arguments looks like.
+
+The Hanafis are the school that does not kill the female apostate. Instead, in the words of their jurist al-Kasani, "she is forced to Islam; and forcing her to Islam is that she is imprisoned and brought out every day, asked to repent", and sent back, "until she becomes Muslim or dies." Another Hanafi report adds thirty-nine lashes each time, and the Hanafi commentator Ibn al-Humam admits what that means: "this is killing in effect, because continuous beating leads to it." And al-Kasani explains why the man is killed and the woman is not: "killing was legislated only as a means to Islam." A woman, he says, follows her husband in religion anyway, so killing her would not help bring her to Islam. Killing the man does.
+
+The Hanafis are also the school known for accepting an apostate's repentance again and again. But their jurist al-Karkhi sets a limit: after the third time, if he leaves again, he is killed unless he repents on the spot, and even if he repents, the ruler "beats him a painful beating, then imprisons him and does not release him until he sees on him the humility of repentance." He stays in prison until the authorities decide his return to Islam looks sincere enough.
 
 And here is my favourite admission. Ibn Hazm belongs to the Zahiri school, the school whose whole identity is reading texts by their plain, literal sense. If any school should take "no compulsion" at face value, it is his. He writes:
 
