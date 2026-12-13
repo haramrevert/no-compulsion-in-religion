@@ -270,15 +270,15 @@ So you can be forced in, and forced to stay. Can you at least be a non-practisin
 
 The **Hanafi** school, the most lenient: he is imprisoned until he prays. One of the major Hanafi authorities says "until he dies or repents", and a reported Hanafi view adds that he is beaten until the blood flows.
 
-The **Maliki** school: he is killed, as a fixed punishment, once the time for the prayer has run out. Later Malikis add a method: "he is jabbed with iron until he dies or prays."
+The **Maliki** school: while the time for the prayer runs out, he is held, threatened with death, and beaten; the commentator al-Dasuqi says that on beating the lazy man "they agree". If he still does not pray, he is killed by the sword as a fixed punishment. Later Malikis add another method: "he is jabbed with iron until he dies or prays."
 
-The **Shafi'i** school: "The sound view is that he is killed by a blow of the sword, like the apostate."
+The **Shafi'i** school: "The sound view is that he is killed by a blow of the sword, like the apostate." The other views in the school are not milder, just slower: he is jabbed with iron, or beaten with a stick, "until he prays or dies"; as one commentator puts it, "because the aim is to make him pray."
 
-The **Hanbali** school: he is called to pray and told, in so many words: "If you pray, we will leave you; if not, we will kill you." He is imprisoned for three days, pressed hard, and then killed by the sword. And in the school's main position he is killed as an unbeliever: not washed, not prayed over, not buried with Muslims.
+The **Hanbali** school: he is called to pray and told, in so many words: "If you pray, we will leave you; if not, we will kill you." He is imprisoned for three days and pressed hard, and then killed by the sword. And for anyone who refuses a religious duty short of the sword, the Hanbali scholars Ibn Taymiyya and Ibn al-Qayyim give the general rule: he "is beaten time after time until he performs it", one day and then the next, "according to what he can bear". And in the school's main position he is killed as an unbeliever: not washed, not prayed over, not buried with Muslims.
 
 And the **Zahiris**, the literalists again: he is not killed. Instead, he is given ten lashes, and ten more, and ten more, at every prayer time, "until he performs the right of God that is on him or dies." And if he dies, Ibn Hazm says, he died by right, and he is a Muslim nonetheless.
 
-Five schools. Prison, the whip, the iron spike or the sword. Not one of them leaves a lazy Muslim alone. That is not "no compulsion in religion". That is compulsion in religion, written into the law of every Sunni school.
+Five schools. Prison, the whip, the stick, the iron spike or the sword. Not one of them leaves a lazy Muslim alone. That is not "no compulsion in religion". That is compulsion in religion, written into the law of every Sunni school.
 
 ---
 

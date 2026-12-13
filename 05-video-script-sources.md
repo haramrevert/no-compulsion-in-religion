@@ -1,6 +1,6 @@
 # Sources for the video script
 
-Keyed to the section numbers of [05-video-script.md](05-video-script.md). Every quotation in the script is taken from the research article, where the Arabic, the full passage and its context are given; the "Article" column says where. All Arabic quotations in the article are checked against the OpenITI text by `q.py verify`, and every page link was opened and confirmed. This list can go into the video description as it stands. Rows marked "jizya paper" come from the earlier source archive "The Jizya and Its Ṣaghār in the Sources" (entry numbers given).
+Keyed to the section numbers of [05-video-script.md](05-video-script.md). Every quotation in the script is taken from the research article, where the Arabic, the full passage and its context are given; the "Article" column says where. All Arabic quotations in the article are checked against the OpenITI text by `q.py verify`, and every page link was opened and confirmed. This list can go into the video description as it stands. Rows marked "jizya paper" come from the source archive "The Jizya and Its Ṣaghār in the Sources", and rows marked "apostasy paper" from "Apostasy in Islam: The Forcing of Religion" (entry numbers given).
 
 Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Tanzil Uthmani text); English is the study's own literal translation. Verse links: quran.com/<sura>/<verse>.
 
@@ -94,6 +94,10 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 | Shāfiʿī | "killed by a blow of the sword, like the apostate" | al-Nawawī, *Rawḍat al-ṭālibīn* 2/146–147 · [shamela 499/546](https://shamela.ws/book/499/546), [547](https://shamela.ws/book/499/547) | 4.11 |
 | Ḥanbalī | "If you pray [we will leave you]; if not, we will kill you"; three days' imprisonment | Ibn Qudāma, *al-Mughnī* 2/329 · [shamela 8463/777](https://shamela.ws/book/8463/777) | 4.11 |
 | Ḥanbalī | School's position: ruling of the unbelievers, not washed, not prayed over, not buried with Muslims | al-Mardāwī, *al-Inṣāf* 1/404–405 · [shamela 21609/402](https://shamela.ws/book/21609/402), [403](https://shamela.ws/book/21609/403) | 4.11 |
+| Mālikī | Held, threatened with death and "beaten according to the preponderant view"; al-Dasūqī: on beating the lazy abandoner "they agree" | al-Dardīr with al-Dasūqī, *al-Sharḥ al-Kabīr* 1/189–190 · [shamela 21604/188](https://shamela.ws/book/21604/188) | apostasy paper, entry 81 |
+| Shāfiʿī | Views: jabbed with iron, or beaten with a stick (Ibn Surayj), "until he prays or dies … because the aim is to make him pray" | al-Damīrī, *al-Najm al-wahhāj* 2/592 · [shamela 13783/929](https://shamela.ws/book/13783/929) | apostasy paper, entry 86 |
+| Ḥanbalī (general rule) | Whoever refuses an obligation "is beaten time after time until he performs it … across several days" | Ibn Taymiyya, *Majmūʿ al-fatāwā* 30/39 · [shamela 7289/14847](https://shamela.ws/book/7289/14847) | apostasy paper, entry 88 |
+| Ḥanbalī (general rule) | "beaten one day, and if he does the obligation [well and good], otherwise he is beaten another day, according to what he can bear" | Ibn al-Qayyim, *al-Ṭuruq al-ḥukmiyya* 1/282–283 · [shamela 18159/379](https://shamela.ws/book/18159/379) | apostasy paper, entry 87 |
 | Ẓāhirī | Ten lashes at every prayer time "until he performs the right of God … or dies" | Ibn Ḥazm, *al-Muḥallā* 12/388 · [shamela 767/5299](https://shamela.ws/book/767/5299) | 4.11 |
 
 ## 7. The fire
