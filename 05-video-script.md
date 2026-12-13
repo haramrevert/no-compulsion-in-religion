@@ -1,0 +1,297 @@
+# "No compulsion in religion": what the verse actually means
+
+*Video script. About 3,750 words of narration, roughly 25 minutes at 150 words a minute. Every quotation here is taken from the research article (Parts 1, 2 and 4); the page and link for each one are in [05-video-script-sources.md](05-video-script-sources.md), keyed by section number. Lines marked ON SCREEN are for the editor. Arabic on screen is the Qur'an text or the scholar's own words; the English under it is the study's own translation.*
+
+---
+
+## 0. Cold open (about 1 minute)
+
+[ON SCREEN: 2:256 in Arabic, the first words highlighted: لَآ إِكْرَاهَ فِى ٱلدِّينِ]
+
+"There is no compulsion in religion."
+
+If you have ever argued about Islam online, you have seen this verse. It is chapter 2, verse 256 of the Qur'an. It is printed on posters, quoted by politicians, and dropped into every debate about apostasy, jihad or freedom of belief. And usually it comes with a scholar attached, to show that this is not a modern spin. The scholar is Ibn Kathir, one of the most widely read Qur'an commentators in the Sunni world. This is the line they quote:
+
+[ON SCREEN: Ibn Kathir, Tafsir, on 2:256, Arabic with English]
+"Do not force anyone to enter the religion of Islam, for it is clear and evident, its proofs and demonstrations plain; there is no need to force anyone to enter it. … Entering the religion forced and constrained will not benefit him."
+
+Case closed, right? Islam does not force anyone.
+
+In this video I am going to show you that this line is two sentences long, that the very next lines go on to say the opposite, and that the jurists, the commentators, Muhammad himself and the men who ruled after him all understood "no compulsion" in a way that leaves room for forcing people into Islam, forcing them to stay in it, and forcing them to practise it. Not from critics. From their own books.
+
+[TITLE CARD]
+
+---
+
+## 1. The rule of the game: the Qur'an cannot contradict itself (about 2 minutes)
+
+Let's start with a rule every Muslim scholar accepts, because the Qur'an states it about itself.
+
+[ON SCREEN: 4:82]
+أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًا كَثِيرًا
+"Do they not reflect on the Qur'an? Had it been from anyone other than God, they would have found in it much contradiction."
+
+So, on the Qur'an's own terms, if two verses seem to clash, the clash can only be apparent. The scholars have two tools for removing it, and you need to know both, because the whole debate turns on them.
+
+The first tool is **abrogation**, in Arabic *naskh*. A later verse cancels the ruling of an earlier one. The earlier verse stays in the book, but its law no longer applies.
+
+The second tool is **specification**, in Arabic *takhsis*. A verse sounds general, but it was only ever meant for a particular group. Everyone outside that group was never covered by it.
+
+The great early commentator al-Tabari, who died in the year 310 of the Islamic calendar, explains the difference in one sentence, and it happens to be in his commentary on this very verse:
+
+[ON SCREEN: al-Tabari, Jami' al-bayan, on 2:256]
+"An abrogating text is abrogating only when it negates the ruling of the abrogated text so that the two cannot stand together. Whatever is general in its outward wording … and particular in its inner meaning has nothing to do with abrogation."
+
+Hold on to that phrase: *general in its outward wording, particular in its inner meaning.* That is exactly how the tradition reads "no compulsion in religion". It sounds universal. The scholars say it is not. The only question is who is left out, and as we'll see, the answer is: a lot of people.
+
+---
+
+## 2. Two verses on a collision course (about 3 minutes)
+
+So which verse does 2:256 seem to clash with? Here is the most famous one, from chapter 9.
+
+[ON SCREEN: 9:5, Arabic with English, last clause highlighted]
+"Then, when the sacred months have passed, kill the polytheists wherever you find them, and seize them, besiege them and lie in wait for them at every place of ambush. **But if they repent, establish prayer and pay zakat, let them go their way.**"
+
+Look at the way out the verse gives. Not "if they stop fighting". Not "if they make peace". If they *repent*, *establish prayer* and *pay zakat*, the alms tax that only Muslims pay. In plain terms: if they become Muslims. Prayer and zakat are the visible marks of Islam. The fighting stops when the polytheist converts.
+
+Now put that next to "there is no compulsion in religion" and ask the obvious question: which came first?
+
+The tradition gives a clear answer. The early sources place 2:256 in the first years after Muhammad moved to Medina. One early report ties it to the expulsion of the Jewish tribe of Banu al-Nadir; al-Zuhri, one of the earliest historians, puts that expulsion six months after the battle of Badr. So we are in the year 3 or 4 after the migration. Early Medina, when Muhammad was strong enough to have a city but not yet a state that ruled Arabia.
+
+Chapter 9 is the opposite end. A companion of Muhammad, al-Bara', is reported in the most respected Sunni hadith collection, Sahih al-Bukhari, saying:
+
+[ON SCREEN] "The last sura revealed was Bara'a." (Bara'a is another name for chapter 9.)
+
+And there is an early report that puts the whole thing in a single sentence. A student asked Zayd ibn Aslam, a scholar of the generation after the companions, about "no compulsion in religion". He answered:
+
+[ON SCREEN: Zayd ibn Aslam, quoted by al-Tabari]
+"The Messenger of God was in Mecca for ten years not forcing anyone in religion. Then the polytheists refused anything but that they fight them, so he asked God's permission to fight them, and He gave him permission."
+
+Ten years of no compulsion while there was no power. Then permission to fight. That is a before and after, told by the tradition itself.
+
+So now go back to Ibn Kathir. The apologists stop after two sentences. Here is what comes next, running onto the next page:
+
+[ON SCREEN: Ibn Kathir, continuing]
+"A large group of scholars held that this applies to the People of the Book … if they pay the jizya. Others said: rather it is abrogated by the verse of fighting, and all nations must be called to enter … the religion of Islam; if any of them refuses to enter it and neither submits to it nor pays the jizya, **he is fought until he is killed, and this is the meaning of compulsion.**"
+
+"And this is the meaning of compulsion." Ibn Kathir reports that view and then lines up the verses that support it, and a hadith from al-Bukhari:
+
+[ON SCREEN] "Your Lord marvels at a people who are led to Paradise in chains."
+
+And he explains who those people are: captives brought into Muslim lands in fetters and irons, who then become Muslims.
+
+So the commentator the apologists quote gives you, within a few lines, three readings: "don't force anyone", "it only covers people who pay the jizya", and "it was abrogated, and the man who refuses is fought until he is killed". Quoting only the first one is not quoting Ibn Kathir. It is quoting the part of Ibn Kathir you like.
+
+---
+
+## 3. The story behind the verse: a choice between Islam and exile (about 2 minutes)
+
+Every apologist video skips the reason the verse was revealed. Let's not.
+
+The report the scholars rate as the strongest comes from Ibn Abbas, Muhammad's cousin. Before Islam, some women in Medina whose children kept dying would vow that if a child survived, they would raise it as a Jew. So when Muhammad expelled the Jewish tribe of Banu al-Nadir, there were sons of Muslim families living among them. The parents said: we will not abandon our sons. And the verse came down: "There is no compulsion in religion."
+
+Sounds like freedom of religion, doesn't it? Now look at how the early scholars who passed on this story described the outcome. Sa'id ibn Jubayr, the student of Ibn Abbas, said:
+
+[ON SCREEN] "Whoever wished to stay, stayed; whoever wished to go, went."
+
+And al-Sha'bi, another early scholar:
+
+[ON SCREEN] "Whoever went with them chose Judaism, and whoever stayed chose Islam."
+
+Think about what that means. The choice was not "stay in Medina and be a Jew". There was no such option. The choice was: become Muslim and stay, or remain a Jew and go into exile with the expelled tribe. That is the setting in which "no compulsion" was first applied.
+
+And there is a second version. The early commentator Mujahid tells it this way: when the expulsion was ordered, the sons said they would go with the Jews and follow their religion, and **"their families prevented them and forced them into Islam."** On that version, the very event the verse is attached to includes young men being forced into Islam.
+
+One more early voice, al-Suddi, gives the end of the story directly:
+
+[ON SCREEN] "Then 'no compulsion' was abrogated, and he was commanded to fight the People of the Book in Bara'a."
+
+---
+
+## 4. Who is outside "no compulsion"? Those who cannot pay the jizya (about 4 minutes)
+
+So if the verse is "general in wording and particular in meaning", who is it actually about? Here al-Tabari gives his verdict, and it is the answer most of the tradition settled on. "No compulsion in religion" means:
+
+[ON SCREEN: al-Tabari]
+"There is no compulsion in religion for anyone from whom jizya has been taken."
+
+The *jizya* is the poll tax that certain non-Muslims pay to keep their religion under Muslim rule. The Qur'an orders it in chapter 9 as well:
+
+[ON SCREEN: 9:29]
+"Fight those who do not believe in God or the Last Day … from among those who were given the Book, until they pay the jizya by hand, while they are humbled."
+
+So "no compulsion" protects a non-Muslim who has been fought, has lost, and is paying a tax "while humbled". That is the person the verse is about. And al-Tabari says what happens to everyone else, in a sentence I would put on screen in large letters:
+
+[ON SCREEN: al-Tabari]
+"The Muslims have all transmitted from their prophet that **he forced a people into Islam, refused to accept anything from them but Islam, and ruled that they be killed if they refused it**, such as the idol-worshippers among the Arab polytheists and the apostate."
+
+That is not a critic. That is the father of Qur'an commentary, saying that all Muslims transmit this from Muhammad.
+
+The early commentators say the same thing in plainer words. Qatada:
+
+[ON SCREEN] "This tribe of the Arabs was forced into it … so nothing but Islam was accepted from them."
+
+Al-Dahhak:
+
+[ON SCREEN] "Nothing was accepted from them but 'There is no god but God', or the sword."
+
+And this is not just theory. Muhammad's standing order to his commanders, recorded in Sahih Muslim, gives three steps:
+
+[ON SCREEN] "Invite them to Islam; if they accept, accept it from them … If they refuse, invite them to give the jizya … If they refuse, seek God's help and fight them."
+
+Islam, or tax and humiliation, or war. And for those who were not offered the tax, only the first and the last.
+
+Here is how that looked in practice. The night before Muhammad entered Mecca, his old enemy Abu Sufyan, the leader of Mecca, was brought to him. Muhammad asked whether it was not time for him to accept that he was God's messenger. Abu Sufyan answered honestly: "As for this, by God, there is still something in my soul about it." He still had doubts. Muhammad's uncle al-Abbas told him:
+
+[ON SCREEN: Ibn Hisham, Sira]
+"Woe to you! Become Muslim and bear witness that there is no god but God and that Muhammad is the Messenger of God, before your neck is struck."
+
+And he did. That is the earliest biography of Muhammad, not a hostile source.
+
+In the year 10, Muhammad sent Khalid ibn al-Walid to the tribe of Banu al-Harith at Najran with these orders:
+
+[ON SCREEN] "Invite them to Islam three [times, or for three days] before fighting them: if they respond, accept it from them; if they do not, fight them."
+
+No jizya offered. The tribe became Muslim.
+
+And after Muhammad, when the Muslim armies reached Persia, the envoy Rib'i ibn Amir told the Persian commander what the deal was:
+
+[ON SCREEN: al-Tabari, History]
+"Whoever accepts that from us, we accept it from him and turn back from him … **Whoever refuses, we fight him forever until we reach God's promise.**" And God's promise, he explained, is Paradise for whoever dies fighting.
+
+So now you see what "no compulsion" means in the tradition: the people allowed to keep their religion are the ones who pay. Who counts as eligible differs between the schools of law. For the Shafi'is and Hanbalis it is Jews, Christians and Zoroastrians only, and every other unbeliever is given Islam or the sword. For the Hanafis it is everyone except the idol-worshippers of Arabia. The Malikis are the most lenient here and accept the tax from every unbeliever. But every school has a group, at the very least the apostate, to whom the only offer is Islam or death.
+
+Now, the apologist will say: "But you cannot force faith. Ibn Kathir said forced belief is worthless." And the jurists agree with him. That is exactly the point. The Hanafi jurist al-Jassas answers the objection like this:
+
+[ON SCREEN: al-Jassas, Ahkam al-Qur'an]
+"They were forced only to profess Islam outwardly, not to believe it."
+
+So "no compulsion" does not mean nobody is forced. It means the sword is aimed at the tongue, not the heart. And the forced profession counts. In the Hanafi school, even a protected non-Muslim who is wrongly forced into Islam "is a Muslim outwardly and is not left to return to his religion." The Hanbali jurist Ibn Qudama is stricter about the protected non-Muslim, but in the same paragraph he allows an enemy unbeliever or an apostate to be told "become Muslim or we will kill you", and counts the result.
+
+The Maliki judge Ibn al-Arabi goes further. He says the verse is general in negating compulsion *to falsehood*, but:
+
+[ON SCREEN: Ibn al-Arabi, Ahkam al-Qur'an]
+"As for compulsion by the truth, it is part of the religion."
+
+And about Muhammad after he gained power: God "commanded him to call [to Islam] by the sword." And about the converts: "they are taken at first by force"; the sincere belief, he hopes, comes later.
+
+"Compulsion by the truth is part of the religion." Remember that sentence. It is the honest version of what the apologists won't say.
+
+---
+
+## 5. Leaving Islam: compulsion to stay (about 3 minutes)
+
+So far we have talked about getting people into Islam. Now let's talk about getting out.
+
+If "no compulsion in religion" meant what people think, the first person it would protect is the person who wants to leave. In fact, not one of the classical commentators I went through for this video reads it that way. Not one.
+
+The hadith every school builds on is in al-Bukhari. Muhammad is reported to have said:
+
+[ON SCREEN] "Whoever changes his religion, kill him."
+
+It comes in a story about Ali, the fourth caliph, who burned a group of apostates. Ibn Abbas objected, not to the killing, but to the fire: he would not have burned them, he said, but he would have killed them, because of these words.
+
+The next report in al-Bukhari is even sharper. Muhammad's governor in Yemen, Mu'adh ibn Jabal, arrives at the camp of another governor and finds a man tied up. He asks what is going on. "He was a Jew, became Muslim, then became a Jew again." Mu'adh refuses to sit down:
+
+[ON SCREEN] "I will not sit until he is killed: the judgement of God and His Messenger." Three times. And the man is killed.
+
+Notice what this case does to the apologetic reading. A Jew is a member of a protected religion. As a Jew, he was covered by "no compulsion". The moment he became Muslim, he lost that protection for good. Going back to the religion he was allowed to hold the day before is now a capital crime. "No compulsion" is a door that only opens one way.
+
+When Mecca was taken, Muhammad told his commanders to fight only those who fought them, but he named a few people to be killed "even if they were found under the curtains of the Ka'ba". One of them was Abdallah ibn Sa'd ibn Abi Sarh, who had become Muslim, had even written down revelation for Muhammad, and then left Islam. The earliest biography is explicit about the reason:
+
+[ON SCREEN: Ibn Hisham, Sira]
+"The Messenger of God ordered him killed only because he had become Muslim … then apostatised."
+
+He survived only because his foster-brother Uthman hid him and begged for his life. The biography adds, introduced with "they claim", that Muhammad stayed silent a long time before agreeing, and then told his companions: "I kept silent so that one of you would get up and strike his neck."
+
+And under Ali, when the tribe of Banu Najiya rebelled, his commander divided them up: those who had stayed Muslim were spared; those who had left Islam were told to return or be killed. They returned, except one man, and he was beheaded. The Christians among them, who had never been Muslim, were not forced to convert, but they were enslaved, and the commander gave the reason in his own words: "to be a deterrent to the people of the dhimma after them, so that they do not withhold the jizya." Ali's reply: "You did well and acted rightly."
+
+The jurists later say all of this openly. The Maliki philosopher-jurist Ibn Rushd, in his book on where the schools agree and disagree:
+
+[ON SCREEN: Ibn Rushd, Bidayat al-mujtahid]
+"They agreed that the man is killed."
+
+They argue about women, about how long the apostate is given to repent. Not about the principle.
+
+And here is my favourite admission. Ibn Hazm belongs to the Zahiri school, the school whose whole identity is reading texts by their plain, literal sense. If any school should take "no compulsion" at face value, it is his. He writes:
+
+[ON SCREEN: Ibn Hazm, al-Muhalla]
+"No one in the whole community has disagreed that this verse is not on its apparent sense, because **the community is agreed on forcing the apostate from his religion**: some say he is forced and not killed, and some say he is forced and killed."
+
+"Not on its apparent sense." From the literalists. That is the verse's plain meaning, discarded by the school of plain meanings, because the practice it inherited could not be squared with it.
+
+---
+
+## 6. Not praying: compulsion to practise (about 2 minutes)
+
+So you can be forced in, and forced to stay. Can you at least be a non-practising Muslim in peace? Let's take the most basic duty: the five daily prayers. What do the schools say about a Muslim who believes in the prayer but skips it out of laziness?
+
+[ON SCREEN: a table that builds row by row]
+
+The **Hanafi** school, the most lenient: he is imprisoned until he prays. One of the major Hanafi authorities says "until he dies or repents", and a reported Hanafi view adds that he is beaten until the blood flows.
+
+The **Maliki** school: he is killed, as a fixed punishment, once the time for the prayer has run out. Later Malikis add a method: "he is jabbed with iron until he dies or prays."
+
+The **Shafi'i** school: "The sound view is that he is killed by a blow of the sword, like the apostate."
+
+The **Hanbali** school: he is called to pray and told, in so many words: "If you pray, we will leave you; if not, we will kill you." He is imprisoned for three days, pressed hard, and then killed by the sword. And in the school's main position he is killed as an unbeliever: not washed, not prayed over, not buried with Muslims.
+
+And the **Zahiris**, the literalists again: he is not killed. Instead, he is given ten lashes, and ten more, and ten more, at every prayer time, "until he performs the right of God that is on him or dies." And if he dies, Ibn Hazm says, he died by right, and he is a Muslim nonetheless.
+
+Five schools. Prison, the whip, the iron spike or the sword. Not one of them leaves a lazy Muslim alone. That is not "no compulsion in religion". That is compulsion in religion, written into the law of every Sunni school.
+
+---
+
+## 7. The fire: compulsion of the mind (about 2 minutes)
+
+Everything so far is law: things a Muslim state is supposed to do to people. My last point is not a legal category, and I want to be honest about that. The jurists would not call this compulsion. I do, and here is why.
+
+Read the very next verse after "no compulsion in religion". Verse 257:
+
+[ON SCREEN: 2:257, last part]
+"And those who disbelieve, their allies are the false gods; they bring them out of light into darkness. Those are the companions of the Fire; they will abide in it forever."
+
+One verse says "no compulsion". The next says: refuse, and you burn forever.
+
+There is a verse the apologists love even more than 2:256. Chapter 18, verse 29: "Whoever wills, let him believe, and whoever wills, let him disbelieve." Here is the rest of the sentence they never read out:
+
+[ON SCREEN: 18:29, full]
+"We have prepared for the wrongdoers a fire whose walls surround them, and if they cry for help, they will be helped with water like molten metal that scalds the faces."
+
+And chapter 4:
+
+[ON SCREEN: 4:56]
+"Those who disbelieve in our signs, we will burn them in a fire; every time their skins are cooked through, we will replace them with other skins, so that they may taste the punishment."
+
+And who are these people? Chapter 3: "Whoever seeks a religion other than Islam, it will never be accepted from him." Chapter 98: those who disbelieve among the People of the Book and the polytheists are in the fire of Hell, forever; "they are the worst of creatures."
+
+Now, the reply will be: "A warning is not compulsion. You are still free to choose." But ask yourself whether you would accept that anywhere else. If someone said, "You are completely free to disagree with me, but if you do, I will burn you, regrow your skin and burn you again, forever," would you call that freedom of thought? The whole point of a threat is to change the choice you make. And this threat is aimed at children, who learn it before they can weigh it. The state's sword can only reach your tongue. Hell is designed to reach the heart, which is exactly the place the jurists admitted the sword could not reach.
+
+---
+
+## 8. "But…" The replies, and the answers (about 2 minutes)
+
+Let me take the three replies you'll hear most.
+
+**"Faith cannot be forced, so Islam doesn't force."** The jurists agree that faith cannot be forced. That is why they force the profession instead: al-Jassas, "they were forced only to profess Islam outwardly." Abu Sufyan said the testimony with doubt in his soul and a sword over his neck, and it counted.
+
+**"These were defensive wars."** Then read Muhammad's own orders: invite to Islam, then the tax, then war. Read Khalid's orders at Najran: Islam, or fighting. Read Rib'i ibn Amir: "whoever refuses, we fight him forever." None of that is about who attacked first. It is about what the other side believes. And the apostate, the woman's son who wanted to go with the Jews, and the man who skips prayer did not attack anyone.
+
+**"Modern scholars read the verse as full religious freedom."** Some do. Those readings are recent. They come from reformers in roughly the last hundred and fifty years, and they work by setting aside what the classical commentators and all the schools of law wrote. You are free to prefer them. But you cannot call them "what Islam has always said", because the people who wrote down what Islam has always said said something else.
+
+---
+
+## 9. Close (about 1 minute)
+
+So what does "there is no compulsion in religion" mean, according to the tradition itself?
+
+It means that a Jew, a Christian or a Zoroastrian, after being fought and defeated, may keep his religion as long as he pays the tax and accepts a humbled status. That's it. It does not protect the idol-worshipper; he gets Islam or the sword. It does not protect the person who leaves Islam; the schools agree he is killed. It does not protect the Muslim who stops praying; he is imprisoned, whipped or killed. And behind all of it stands the promise of a fire that never goes out for anyone who refuses.
+
+Ibn Kathir's first two sentences are real. They are just not the whole passage. And when apologists quote those two lines and leave out the rest, they are not explaining the tradition. They are hiding it.
+
+In the words of the Maliki judge Ibn al-Arabi: "Compulsion by the truth is part of the religion."
+
+All sources, with the pages and links, are in the description.
+
+[END CARD]

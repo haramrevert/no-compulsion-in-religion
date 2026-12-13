@@ -9,6 +9,7 @@ A research article in parts, written as the basis for a later video script.
 | 2. Mohammed and the four first caliphs | [`02-mohammed-and-the-caliphs.md`](02-mohammed-and-the-caliphs.md) | draft |
 | 3. The madhhabs and the empires | [`03-madhhabs-and-empires.md`](03-madhhabs-and-empires.md) | draft |
 | 4. The interpreters and the rulings, in chronological order | [`04-interpreters-and-rulings.md`](04-interpreters-and-rulings.md) | draft |
+| 5. Video script (about 25 minutes), with its source sheet | [`05-video-script.md`](05-video-script.md) · [`05-video-script-sources.md`](05-video-script-sources.md) | draft |
 
 ## Method
 
