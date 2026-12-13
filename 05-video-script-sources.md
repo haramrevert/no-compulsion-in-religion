@@ -16,16 +16,16 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 | Quote | Source | Article |
 |---|---|---|
 | 4:82 | [quran.com/4/82](https://quran.com/4/82) | (fetched for the script) |
-| "An abrogating text is abrogating only when … has nothing to do with abrogation" | al-Ṭabarī, *Jāmiʿ al-bayān*, ed. Shākir 5/414 · [shamela 43/2721](https://shamela.ws/book/43/2721) | 1.4 B |
+| "A text abrogates another only when it cancels the earlier ruling … has nothing to do with abrogation" | al-Ṭabarī, *Jāmiʿ al-bayān*, ed. Shākir 5/414 · [shamela 43/2721](https://shamela.ws/book/43/2721) | 1.4 B |
 
 ## 2. Two verses on a collision course
 
 | Quote | Source | Article |
 |---|---|---|
 | 9:5 | [quran.com/9/5](https://quran.com/9/5) | 1.6 |
-| Banū l-Naḍīr expelled "six months after the battle of Badr" (al-Zuhrī) | al-Bukhārī, *al-Ṣaḥīḥ*, Kitāb al-Maghāzī, before no. 4028 · [sunnah.com/bukhari:4028](https://sunnah.com/bukhari:4028) | 1.2 |
+| Banū l-Naḍīr expelled "six months after the battle of Badr" (al-Zuhrī) | al-Bukhārī, *al-Ṣaḥīḥ*, Kitāb al-Maghāzī, before no. 4028 (chapter heading; ed. al-Bughā 4/1478) · [shamela 735/6080](https://shamela.ws/book/735/6080) | 1.2 |
 | "The last sūra revealed was Barāʾa" (al-Barāʾ) | al-Bukhārī no. 4605 · [sunnah.com/bukhari:4605](https://sunnah.com/bukhari:4605) | 1.2 |
-| "in Mecca for ten years not forcing anyone in religion … He gave him permission" (Zayd b. Aslam) | al-Ṭabarī, *Jāmiʿ al-bayān* 5/413–414 · [shamela 43/2720](https://shamela.ws/book/43/2720) | 1.2 |
+| "ten years in Mecca without forcing anyone into the religion … God gave it" (Zayd b. Aslam) | al-Ṭabarī, *Jāmiʿ al-bayān* 5/414 · [shamela 43/2721](https://shamela.ws/book/43/2721) | 1.2 |
 | "A large group of scholars held … he is fought until he is killed, and this is the meaning of compulsion" | Ibn Kathīr, *Tafsīr* 1/522 · [shamela 23604/519](https://shamela.ws/book/23604/519) | 1.4 A |
 | "led to Paradise in chains", with Ibn Kathīr's explanation (captives in fetters) | Ibn Kathīr 1/522 (same link); the ḥadīth: al-Bukhārī no. 3010 · [sunnah.com/bukhari:3010](https://sunnah.com/bukhari:3010) | 1.4 A |
 
@@ -34,9 +34,9 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 | Quote | Source | Article |
 |---|---|---|
 | The *miqlāt* vow; "We will not abandon our sons" (Ibn ʿAbbās) | al-Ṭabarī 5/408 · [shamela 43/2715](https://shamela.ws/book/43/2715); also Abū Dāwūd no. 2682 · [sunnah.com/abudawud:2682](https://sunnah.com/abudawud:2682) | 1.3 |
-| Ibn ʿAbbās's report rated the strongest | al-Naḥḥās, *al-Nāsikh wa-l-mansūkh* 259 · [shamela 13073/218](https://shamela.ws/book/13073/218) | 1.3 |
-| "Whoever wished to stay, stayed; whoever wished to go, went" (Saʿīd b. Jubayr) | al-Ṭabarī 5/408–410 · [shamela 43/2715](https://shamela.ws/book/43/2715) | 1.3 |
-| "Whoever went with them chose Judaism, and whoever stayed chose Islam" (al-Shaʿbī) | al-Ṭabarī 5/408–410 (same link) | 1.3 |
+| Ibn ʿAbbās's report rated the strongest | al-Naḥḥās, *al-Nāsikh wa-l-mansūkh* 259 · [shamela 13073/221](https://shamela.ws/book/13073/221) | 1.3 |
+| "Whoever wished to stay, stayed; whoever wished to go, went" (Saʿīd b. Jubayr) | al-Ṭabarī 5/408 · [shamela 43/2715](https://shamela.ws/book/43/2715) | 1.3 |
+| "Whoever went with them chose Judaism, and whoever stayed chose Islam" (al-Shaʿbī) | al-Ṭabarī 5/409 · [shamela 43/2716](https://shamela.ws/book/43/2716) | 1.3 |
 | "Their families prevented them and forced them into Islam" (Mujāhid) | al-Ṭabarī 5/411 · [shamela 43/2718](https://shamela.ws/book/43/2718) | 1.3 |
 | "Then 'no compulsion' was abrogated … fight the People of the Book in Barāʾa" (al-Suddī) | al-Ṭabarī 5/410 · [shamela 43/2717](https://shamela.ws/book/43/2717) | 1.3 |
 
@@ -44,7 +44,7 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 
 | Quote | Source | Article |
 |---|---|---|
-| "no compulsion in religion for anyone from whom jizya has been taken"; "the Muslims have all transmitted from their prophet that he forced a people into Islam …" | al-Ṭabarī 5/414 · [shamela 43/2721](https://shamela.ws/book/43/2721) | 1.4 B |
+| "no compulsion in religion for anyone from whom jizya has been taken"; "the Muslims have all transmitted from their prophet that he forced a people into Islam …" | al-Ṭabarī 5/414–415 · [shamela 43/2721](https://shamela.ws/book/43/2721), [2722](https://shamela.ws/book/43/2722) | 1.4 B |
 | 9:29 | [quran.com/9/29](https://quran.com/9/29) | 1.6 |
 | "This tribe of the Arabs was forced into it … nothing but Islam was accepted from them" (Qatāda) | al-Ṭabarī 5/413 · [shamela 43/2720](https://shamela.ws/book/43/2720) | 1.4 B |
 | "nothing was accepted from them but 'There is no god but God', or the sword" (al-Ḍaḥḥāk) | al-Ṭabarī 5/413 (same link) | 1.4 B |
@@ -78,14 +78,14 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 |---|---|---|
 | No classical commentator reads 2:256 as protecting the right to leave Islam | Survey of the commentaries | 1.5 |
 | "Whoever changes his religion, kill him"; Ibn ʿAbbās on ʿAlī burning apostates | al-Bukhārī no. 6922 · [sunnah.com/bukhari:6922](https://sunnah.com/bukhari:6922) | 2.8 |
-| Muʿādh in Yemen: "I will not sit until he is killed: the judgement of God and His Messenger" | al-Bukhārī no. 6923 · [sunnah.com/bukhari:6923](https://sunnah.com/bukhari:6923) | 2.9 |
+| Muʿādh in Yemen: "I will not sit until he is killed: the judgement of God and His Messenger" | al-Bukhārī no. 6923 · [sunnah.com/bukhari:6923](https://sunnah.com/bukhari:6923); also ed. al-Bughā no. 6525, 6/2537 · [shamela 735/10419](https://shamela.ws/book/735/10419) | 2.9 |
 | Ibn Abī Sarḥ: excluded from the amnesty; "ordered him killed only because he had become Muslim … then apostatised"; "I kept silent so that one of you would … strike his neck" (marked "they claim") | Ibn Hishām 2/409 · [shamela 23833/1146](https://shamela.ws/book/23833/1146) | 2.9 |
 | Banū Nājiya: apostates offered Islam or death, one killed; Christians enslaved "to be a deterrent to the people of the dhimma … so that they do not withhold the jizya"; ʿAlī: "You did well and acted rightly" | al-Ṭabarī, *Tārīkh* 5/128–129 · [shamela 9783/2589](https://shamela.ws/book/9783/2589), [2590](https://shamela.ws/book/9783/2590) | 2.8 |
 | "They agreed that the man is killed" | Ibn Rushd, *Bidāyat al-mujtahid* 4/242 · [shamela 21739/929](https://shamela.ws/book/21739/929) | 4.2 |
 | Ḥanafī apostate woman: "forced to Islam … imprisoned and brought out every day … until she becomes Muslim or dies"; al-Karkhī adds lashes each time; "killing was legislated only as a means to Islam" | al-Kāsānī, *Badāʾiʿ al-ṣanāʾiʿ* 7/135 · [shamela 8183/1866](https://shamela.ws/book/8183/1866) | apostasy paper, entry 47 |
 | Thirty-nine lashes daily (al-Ḥasan from Abū Ḥanīfa): "this is killing in effect, because continuous beating leads to it" | Ibn al-Humām, *Fatḥ al-qadīr* 6/71 · [shamela 21744/2645](https://shamela.ws/book/21744/2645) | apostasy paper, entry 49 |
 | al-Karkhī: after the third apostasy, killed unless he repents at once; if he repents, "a painful beating", then prison "until he sees on him the humility of repentance" | Ibn al-Humām, *Fatḥ al-qadīr* 6/70 · [shamela 21744/2644](https://shamela.ws/book/21744/2644) | apostasy paper, entry 54 |
-| "the community is agreed that the apostate is to be forced out of his new religion … this verse is not to be taken at face value" | Ibn Ḥazm, *al-Muḥallā* 12/118–119 · [shamela 767/5030](https://shamela.ws/book/767/5030) | 4.6 |
+| "the community is agreed that the apostate is to be forced out of his new religion … this verse is not to be taken at face value" | Ibn Ḥazm, *al-Muḥallā* 12/118–119 · [shamela 767/5029](https://shamela.ws/book/767/5029), [5030](https://shamela.ws/book/767/5030) | 4.6 |
 
 ## 6. Not praying
 
