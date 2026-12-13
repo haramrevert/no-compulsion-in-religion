@@ -1,6 +1,6 @@
 # "No compulsion in religion": what the verse actually means
 
-*Video script. About 3,750 words of narration, roughly 25 minutes at 150 words a minute. Every quotation here is taken from the research article (Parts 1, 2 and 4); the page and link for each one are in [05-video-script-sources.md](05-video-script-sources.md), keyed by section number. Lines marked ON SCREEN are for the editor. Arabic on screen is the Qur'an text or the scholar's own words; the English under it is the study's own translation.*
+*Video script. About 4,300 words of narration, roughly 28 minutes at 150 words a minute. Every quotation here is taken from the research article (Parts 1, 2 and 4); the page and link for each one are in [05-video-script-sources.md](05-video-script-sources.md), keyed by section number. Lines marked ON SCREEN are for the editor. Arabic on screen is the Qur'an text or the scholar's own words; the English under it is the study's own translation.*
 
 ---
 
@@ -119,9 +119,25 @@ So if the verse is "general in wording and particular in meaning", who is it act
 The *jizya* is the poll tax that certain non-Muslims pay to keep their religion under Muslim rule. The Qur'an orders it in chapter 9 as well:
 
 [ON SCREEN: 9:29]
-"Fight those who do not believe in God or the Last Day … from among those who were given the Book, until they pay the jizya by hand, while they are humbled."
+"Fight those who do not believe in God or the Last Day … from among those who were given the Book, until they pay the jizya by hand, while they are brought low."
 
-So "no compulsion" protects a non-Muslim who has been fought, has lost, and is paying a tax "while humbled". That is the person the verse is about. And al-Tabari says what happens to everyone else, in a sentence I would put on screen in large letters:
+"Brought low" translates one Arabic word, *saghirun*. You will hear it softened to "humbled" or "submissive". So let's ask the same Ibn Kathir the apologists quoted what it means:
+
+[ON SCREEN: Ibn Kathir, Tafsir, on 9:29]
+"*While they are saghirun*, that is: humiliated, despised, disgraced. That is why it is not allowed to honour the people of the dhimma or to raise them above the Muslims; rather they are abased, small and wretched."
+
+And he says the conditions the caliph Umar imposed on the Christians of Syria were laid down "for their humiliation, belittling and contempt".
+
+How was that humiliation carried out? The Hanafi commentator al-Zamakhshari describes the payment itself:
+
+[ON SCREEN: al-Zamakhshari, al-Kashshaf, on 9:29]
+"It is taken from them in abasement and humiliation: he brings it himself, on foot, not riding; he hands it over standing while the one who receives it sits; he is shaken hard and seized by the collar, and told 'Pay the jizya!', even though he is paying it, and he is shoved on the back of the neck."
+
+The Shafi'i school's standard manual opens its section the same way: "The jizya is taken by way of abasement and humiliation." The non-Muslim stands, the Muslim collector sits, the payer bends his back and lowers his head, and the collector takes him by the beard and strikes him on the jaw. To be fair to the school: al-Nawawi, who wrote that manual, adds that this ritual has no reliable basis and that most of his colleagues say the tax is collected gently, like a debt. But look at what humiliation means even on his gentle reading. The soundest view, he reports, is that the abasement is being made subject to Islamic law, because "the greatest abasement for a man is to be ruled by what he does not believe, and to be forced to bear it."
+
+So even the mildest reading in the school says the tax exists to abase the man who pays it. And the harsh version was not only on paper. Sahih Muslim records that a companion of Muhammad, Hisham ibn Hakim, came across a group of Nabataean peasants in Syria who had been made to stand in the sun. He asked why. "They have been detained over the jizya." He protested, and the governor let them go. It happened under the companions' own governors, and it took a protest to stop it.
+
+So this is the "freedom" that "no compulsion" protects: a non-Muslim who has been fought, has lost, and pays a tax designed to keep him low for as long as he refuses Islam. Ask yourself what a lifetime of that is for, if not to make Islam the easier choice. That is the person the verse is about. And al-Tabari says what happens to everyone else, in a sentence I would put on screen in large letters:
 
 [ON SCREEN: al-Tabari]
 "The Muslims have all transmitted from their prophet that **he forced a people into Islam, refused to accept anything from them but Islam, and ruled that they be killed if they refused it**, such as the idol-worshippers among the Arab polytheists and the apostate."
@@ -148,6 +164,13 @@ Here is how that looked in practice. The night before Muhammad entered Mecca, hi
 "Woe to you! Become Muslim and bear witness that there is no god but God and that Muhammad is the Messenger of God, before your neck is struck."
 
 And he did. That is the earliest biography of Muhammad, not a hostile source.
+
+And how was Mecca taken? Not by fighting only those who fought back. Abu Hurayra, in Sahih Muslim, says Muhammad called the Ansar, pointed at the rabble Quraysh had gathered, and gestured one hand over the other; in another chain of the same report he says: "Mow them down." Abu Hurayra goes on:
+
+[ON SCREEN: Sahih Muslim]
+"So we set off, and none of us wanted to kill anyone without killing him, and none of them turned anything against us."
+
+Abu Sufyan came and said: "Messenger of God, the mass of Quraysh has been made fair game; there is no Quraysh after today." Only then did Muhammad announce: "Whoever enters the house of Abu Sufyan is safe."
 
 In the year 10, Muhammad sent Khalid ibn al-Walid to the tribe of Banu al-Harith at Najran with these orders:
 
@@ -198,7 +221,7 @@ The next report in al-Bukhari is even sharper. Muhammad's governor in Yemen, Mu'
 
 Notice what this case does to the apologetic reading. A Jew is a member of a protected religion. As a Jew, he was covered by "no compulsion". The moment he became Muslim, he lost that protection for good. Going back to the religion he was allowed to hold the day before is now a capital crime. "No compulsion" is a door that only opens one way.
 
-When Mecca was taken, Muhammad told his commanders to fight only those who fought them, but he named a few people to be killed "even if they were found under the curtains of the Ka'ba". One of them was Abdallah ibn Sa'd ibn Abi Sarh, who had become Muslim, had even written down revelation for Muhammad, and then left Islam. The earliest biography is explicit about the reason:
+When Mecca was taken, Muhammad named a few people to be killed "even if they were found under the curtains of the Ka'ba". One of them was Abdallah ibn Sa'd ibn Abi Sarh, who had become Muslim, had even written down revelation for Muhammad, and then left Islam. The earliest biography is explicit about the reason:
 
 [ON SCREEN: Ibn Hisham, Sira]
 "The Messenger of God ordered him killed only because he had become Muslim … then apostatised."
@@ -286,7 +309,7 @@ Let me take the three replies you'll hear most.
 
 So what does "there is no compulsion in religion" mean, according to the tradition itself?
 
-It means that a Jew, a Christian or a Zoroastrian, after being fought and defeated, may keep his religion as long as he pays the tax and accepts a humbled status. That's it. It does not protect the idol-worshipper; he gets Islam or the sword. It does not protect the person who leaves Islam; the schools agree he is killed. It does not protect the Muslim who stops praying; he is imprisoned, whipped or killed. And behind all of it stands the promise of a fire that never goes out for anyone who refuses.
+It means that a Jew, a Christian or a Zoroastrian, after being fought and defeated, may keep his religion as long as he pays a tax that, in the commentators' own words, is taken "in abasement and humiliation". That's it. It does not protect the idol-worshipper; he gets Islam or the sword. It does not protect the person who leaves Islam; the schools agree he is killed. It does not protect the Muslim who stops praying; he is imprisoned, whipped or killed. And behind all of it stands the promise of a fire that never goes out for anyone who refuses.
 
 Ibn Kathir's first two sentences are real. They are just not the whole passage. And when apologists quote those two lines and leave out the rest, they are not explaining the tradition. They are hiding it.
 
