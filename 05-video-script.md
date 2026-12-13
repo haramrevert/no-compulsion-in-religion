@@ -335,7 +335,7 @@ Ibn Kathir's first two sentences are real. They are just not the whole passage. 
 
 In the words of the Maliki judge Ibn al-Arabi: "Compulsion by the truth is part of the religion."
 
-And if you think that is only medieval, here is a couplet that modern preachers still quote with approval. A Saudi book on "wisdom in calling people to God" uses it in a chapter on why force is used against unbelievers:
+And if you think that is only medieval, here is a couplet commonly attributed to Muhammad's own poet, Hassan ibn Thabit, that modern preachers still quote with approval. A Saudi book on "wisdom in calling people to God" uses it in a chapter on why force is used against unbelievers:
 
 [ON SCREEN, Arabic with English]
 دعا المصطفى دهرًا بمكة لم يُجَب ... وقد لان منه جانبٌ وخطابُ
