@@ -1,6 +1,6 @@
 # "No compulsion in religion": what the verse actually means
 
-*Video script. About 4,300 words of narration, roughly 28 minutes at 150 words a minute. Every quotation here is taken from the research article (Parts 1, 2 and 4); the page and link for each one are in [05-video-script-sources.md](05-video-script-sources.md), keyed by section number. Lines marked ON SCREEN are for the editor. Arabic on screen is the Qur'an text or the scholar's own words; the English under it is the study's own translation.*
+*Video script. About 4,600 words of narration, roughly 30 minutes at 150 words a minute. Every quotation here is taken from the research article (Parts 1, 2 and 4); the page and link for each one are in [05-video-script-sources.md](05-video-script-sources.md), keyed by section number. Lines marked ON SCREEN are for the editor. Arabic on screen is the Qur'an text or the scholar's own words; the English under it is the study's own translation.*
 
 ---
 
@@ -128,16 +128,32 @@ The *jizya* is the poll tax that certain non-Muslims pay to keep their religion 
 
 And he says the conditions the caliph Umar imposed on the Christians of Syria were laid down "for their humiliation, belittling and contempt".
 
-How was that humiliation carried out? The Hanafi commentator al-Zamakhshari describes the payment itself:
+How was that humiliation carried out? The earliest commentary reports describe the payment itself. A report attributed to Ibn Abbas says: "It is taken from him, and his neck is trodden on." When the companion al-Mughira was asked by a Persian commander what "brought low" meant, he answered: "You give it standing while I sit, with the whip over your head." The Hanafi commentator al-Zamakhshari describes the handover:
 
 [ON SCREEN: al-Zamakhshari, al-Kashshaf, on 9:29]
 "It is taken from them in abasement and humiliation: he brings it himself, on foot, not riding; he hands it over standing while the one who receives it sits; he is shaken hard and seized by the collar, and told 'Pay the jizya!', even though he is paying it, and he is shoved on the back of the neck."
 
-The Shafi'i school's standard manual opens its section the same way: "The jizya is taken by way of abasement and humiliation." The non-Muslim stands, the Muslim collector sits, the payer bends his back and lowers his head, and the collector takes him by the beard and strikes him on the jaw. To be fair to the school: al-Nawawi, who wrote that manual, adds that this ritual has no reliable basis and that most of his colleagues say the tax is collected gently, like a debt. But look at what humiliation means even on his gentle reading. The soundest view, he reports, is that the abasement is being made subject to Islamic law, because "the greatest abasement for a man is to be ruled by what he does not believe, and to be forced to bear it."
+And the schools turned this into law. Every non-Muslim man had to come in person. A Hanbali manual explains why he may not send the money with someone else:
 
-So even the mildest reading in the school says the tax exists to abase the man who pays it. And the harsh version was not only on paper. Sahih Muslim records that a companion of Muhammad, Hisham ibn Hakim, came across a group of Nabataean peasants in Syria who had been made to stand in the sun. He asked why. "They have been detained over the jizya." He protested, and the governor let them go. It happened under the companions' own governors, and it took a protest to stop it.
+[ON SCREEN: al-Ba'li, Hanbali]
+"Their standing is prolonged and their hands are dragged until they feel pain or become exhausted. Sending it is not accepted, because the humiliation would be lost. … They are degraded at every payment of jizya."
 
-So this is the "freedom" that "no compulsion" protects: a non-Muslim who has been fought, has lost, and pays a tax designed to keep him low for as long as he refuses Islam. Ask yourself what a lifetime of that is for, if not to make Islam the easier choice. That is the person the verse is about. And al-Tabari says what happens to everyone else, in a sentence I would put on screen in large letters:
+The Hanafi manuals likewise refuse payment through a deputy, and one of them adds what is said to the payer while he is held by the collar and shaken: "Pay the jizya, O dhimmi," or "O enemy of God", "to make him feel that it is a substitute for his blood, which is forfeit."
+
+To be fair, the schools are not all alike here. The Shafi'i scholar al-Nawawi rejects the beard-and-slap ritual some of his colleagues described, and says most of them collect the tax gently, like a debt. But even his gentle reading keeps the humiliation; it just moves it: "the greatest abasement for a man is to be ruled by what he does not believe, and to be forced to bear it."
+
+Now the most important question: what is all this humiliation for? You don't have to guess. The jurists tell you. Al-Kiya al-Harrasi, a Shafi'i jurist who died in the year 504, explains why the unbeliever is kept alive on payment of the tax instead of being killed:
+
+[ON SCREEN: al-Kiya al-Harrasi, Ahkam al-Qur'an, on 9:29]
+"If he is left on condition of the jizya, there attaches to him such abasement as wears him down and drives him to Islam. … The jizya is a punishment, by which his deterrence from his unbelief is achieved."
+
+And the commentator al-Naysaburi says the same thing in other words: the humiliation must be inflicted because a rational person shrinks from bearing harm, so when the unbeliever lives under it and sees "the might of Islam and the abasement of unbelief", "the apparent outcome is that all of this together drives him to move over to Islam."
+
+That is why the moment he converts, the tax disappears, even if the year is over and he is standing in front of the collector. A Hanbali manual gives the reason in one line: "because it is a punishment whose cause is unbelief, so it falls with Islam."
+
+And this was not only theory. A report the modern editor of Ibn Abi Shayba's collection grades as sound says the caliph Umar "used to seal the people of the jizya on their necks." Sahih Muslim records that a companion of Muhammad, Hisham ibn Hakim, came across a group of Nabataean peasants in Syria who had been made to stand in the sun. He asked why. "They have been detained over the jizya." He protested, and the governor let them go. It happened under the companions' own governors, and it took a protest to stop it.
+
+So this is the "freedom" that "no compulsion" protects: a non-Muslim who has been fought, has lost, and pays a tax that, in the jurists' own words, is a punishment meant to wear him down until he becomes Muslim. The sword is put away, and the pressure is put on a schedule. That is the person the verse is about. And al-Tabari says what happens to everyone else, in a sentence I would put on screen in large letters:
 
 [ON SCREEN: al-Tabari]
 "The Muslims have all transmitted from their prophet that **he forced a people into Islam, refused to accept anything from them but Islam, and ruled that they be killed if they refused it**, such as the idol-worshippers among the Arab polytheists and the apostate."
