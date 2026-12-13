@@ -1,6 +1,6 @@
 # "No compulsion in religion": what the verse actually means
 
-*Video script, revision 7, pronunciation edition. About 4,900 words of narration, roughly 32 to 33 minutes. Arabic script is in [square brackets]. Screen cues are in (parentheses). Words the sources' translators added for sense, which the article prints in square brackets, are here in {curly braces}. Sources: 05-video-script-sources.md.*
+*Video script, revision 8, pronunciation edition. About 4,900 words of narration, roughly 32 to 33 minutes. Arabic script is in [square brackets]. Screen cues are in (parentheses). Words the sources' translators added for sense, which the article prints in square brackets, are here in {curly braces}. Sources: 05-video-script-sources.md.*
 
 **How to read the marks.** A line over a vowel (ā, ī, ū) means it is long: Kathīr is "ka-THEER". A dot under a letter (ḥ, ṣ, ḍ, ṭ, ẓ) is the heavy Arabic version of that sound: ḥ is a breathy h from the throat, ṣ ḍ ṭ ẓ are s, d, t, z said with the tongue pulled back. ʿ (as in ʿUmar, ʿAlī) is the ʿayn, a tight sound from the throat; if you can't make it, just start the vowel cleanly. ʾ (as in Qurʾān) is a short catch in the voice, like the break in "uh-oh". kh is like the ch in German "Bach", gh is a gargled r like the French r, dh is the th in "this", th is the th in "think", q is a k from deep in the throat. "al-" is the article: before letters like t, d, s, z, n, r, sh it blends in, so al-Ṭabarī is said "aṭ-Ṭabarī", al-Nawawī "an-Nawawī", al-Suddī "as-Suddī", al-Shaʿbī "ash-Shaʿbī", al-Zuhrī "az-Zuhrī", al-Dasūqī "ad-Dasūqī".
 
@@ -15,7 +15,7 @@
 If you have ever argued about Islam online, you have seen this verse. It is chapter 2, verse 256 of the Qurʾān. It is printed on posters, quoted by politicians, and dropped into every debate about apostasy, jihād or freedom of belief. And usually it comes with a scholar attached, to show that this is not a modern spin. The scholar is Ibn Kathīr, one of the most widely read Qurʾān commentators in the Sunni world. This is the line they quote:
 
 (ON SCREEN: Ibn Kathīr, Tafsīr, on 2:256, Arabic with English)
-"Do not force anyone to enter the religion of Islam, for it is clear and evident, its proofs and demonstrations plain; there is no need to force anyone to enter it. … Entering the religion forced and constrained will not benefit him."
+"Do not force anyone to enter the religion of Islam, for it is clear and evident, its proofs and demonstrations plain; there is no need to force anyone to enter it. … Someone who enters the religion under force and compulsion gains nothing by it."
 
 Case closed, right? Islam does not force anyone.
 
@@ -32,7 +32,7 @@ Let's start with a rule every Muslim scholar accepts, because the Qurʾān state
 (ON SCREEN: 4:82)
 [أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًا كَثِيرًا]
 (Transliteration: a-fa-lā yatadabbarūna l-Qurʾān, wa-law kāna min ʿindi ghayri llāhi la-wajadū fīhi khtilāfan kathīrā)
-"Do they not reflect on the Qurʾān? Had it been from anyone other than God, they would have found in it much contradiction."
+"Do they not reflect on the Qurʾān? Had it been from anyone other than God, they would have found many contradictions in it."
 
 So, on the Qurʾān's own terms, if two verses seem to clash, the clash can only be apparent. The scholars have two tools for removing it, and you need to know both, because the whole debate turns on them.
 
@@ -43,9 +43,9 @@ The second tool is **specification**, in Arabic *takhṣīṣ*. A verse sounds g
 The great early commentator al-Ṭabarī, who died in the year 310 of the Islamic calendar, explains the difference in one sentence, and it happens to be in his commentary on this very verse:
 
 (ON SCREEN: al-Ṭabarī, Jāmiʿ al-bayān, on 2:256)
-"An abrogating text is abrogating only when it negates the ruling of the abrogated text so that the two cannot stand together. Whatever is general in its outward wording … and particular in its inner meaning has nothing to do with abrogation."
+"A text abrogates another only when it cancels the earlier ruling, so that the two cannot both stand. A text that is general in its wording … but specific in what it means has nothing to do with abrogation."
 
-Hold on to that phrase: *general in its outward wording, particular in its inner meaning.* That is exactly how the tradition reads "no compulsion in religion". It sounds universal. The scholars say it is not. The only question is who is left out, and as we'll see, the answer is: a lot of people.
+Hold on to that phrase: *general in its wording, but specific in what it means.* That is exactly how the tradition reads "no compulsion in religion". It sounds universal. The scholars say it is not. The only question is who is left out, and as we'll see, the answer is: a lot of people.
 
 ---
 
@@ -69,7 +69,7 @@ Chapter 9 is the opposite end. A companion of Muḥammad, al-Barāʾ, is reporte
 And there is an early report that puts the whole thing in a single sentence. A student asked Zayd ibn Aslam, a scholar of the generation after the companions, about "no compulsion in religion". He answered:
 
 (ON SCREEN: Zayd ibn Aslam, quoted by al-Ṭabarī)
-"The Messenger of God was in Mecca for ten years not forcing anyone in religion. Then the polytheists refused anything but that they fight them, so he asked God's permission to fight them, and He gave him permission."
+"The Messenger of God spent ten years in Mecca without forcing anyone into the religion. Then the polytheists would accept nothing short of war, so he asked God for permission to fight them, and God gave it."
 
 Ten years of no compulsion while there was no power. Then permission to fight. That is a before and after, told by the tradition itself.
 
@@ -114,7 +114,7 @@ One more early voice, al-Suddī, gives the end of the story directly:
 
 ## 4. Who is outside "no compulsion"? Those who cannot pay the jizya (about 4 minutes)
 
-So if the verse is "general in wording and particular in meaning", who is it actually about? Here al-Ṭabarī gives his verdict, and it is the answer most of the tradition settled on. "No compulsion in religion" means:
+So if the verse is "general in its wording, but specific in what it means", who is it actually about? Here al-Ṭabarī gives his verdict, and it is the answer most of the tradition settled on. "No compulsion in religion" means:
 
 (ON SCREEN: al-Ṭabarī)
 "There is no compulsion in religion for anyone from whom jizya has been taken."
@@ -139,20 +139,20 @@ How was that humiliation carried out? The earliest commentary reports describe t
 And the schools turned this into law. Every non-Muslim man had to come in person. A Ḥanbalī manual explains why he may not send the money with someone else:
 
 (ON SCREEN: al-Baʿlī, Ḥanbalī)
-"Their standing is prolonged and their hands are dragged until they feel pain or become exhausted. Sending it is not accepted, because the humiliation would be lost. … They are degraded at every payment of jizya."
+"They are kept standing a long time and their hands are yanked until they are in pain or worn out. Sending the money with someone else is not accepted, because then the humiliation would be lost. … They are humiliated afresh at every payment."
 
-The Ḥanafī manuals likewise refuse payment through a deputy, and one of them adds what is said to the payer while he is held by the collar and shaken: "Pay the jizya, O dhimmī," or "O enemy of God", "to make him feel that it is a substitute for his blood, which is forfeit."
+The Ḥanafī manuals likewise refuse payment through a deputy, and one of them adds what is said to the payer while he is held by the collar and shaken: "Pay the jizya, O dhimmī," or "O enemy of God", "to make him feel that the money is the price of his life, which is forfeit."
 
 To be fair, the schools are not all alike here. The Shāfiʿī scholar al-Nawawī rejects the beard-and-slap ritual some of his colleagues described, and says most of them collect the tax gently, like a debt. But even his gentle reading keeps the humiliation; it just moves it: "the greatest abasement for a man is to be ruled by what he does not believe, and to be forced to bear it."
 
 Now the most important question: what is all this humiliation for? You don't have to guess. The jurists tell you. Al-Kiyā al-Harrāsī, a Shāfiʿī jurist who died in the year 504, explains why the unbeliever is kept alive on payment of the tax instead of being killed:
 
 (ON SCREEN: al-Kiyā al-Harrāsī, Aḥkām al-Qurʾān, on 9:29)
-"If he is left on condition of the jizya, there attaches to him such abasement as wears him down and drives him to Islam. … The jizya is a punishment, by which his deterrence from his unbelief is achieved."
+"If he is spared on condition that he pays the jizya, he suffers a humiliation that wears him down and drives him into Islam. … The jizya is a punishment, meant to deter him from his unbelief."
 
 And the commentator al-Naysābūrī says the same thing in other words: the humiliation must be inflicted because a rational person shrinks from bearing harm, so when the unbeliever lives under it and sees "the might of Islam and the abasement of unbelief", "the apparent outcome is that all of this together drives him to move over to Islam."
 
-That is why the moment he converts, the tax disappears, even if the year is over and he is standing in front of the collector. A Ḥanbalī manual gives the reason in one line: "because it is a punishment whose cause is unbelief, so it falls with Islam."
+That is why the moment he converts, the tax disappears, even if the year is over and he is standing in front of the collector. A Ḥanbalī manual gives the reason in one line: "because it is a punishment for unbelief, so it lapses once he becomes Muslim."
 
 And this was not only theory. A report the modern editor of Ibn Abī Shayba's collection grades as sound says the caliph ʿUmar "used to seal the people of the jizya on their necks." Ṣaḥīḥ Muslim records that a companion of Muḥammad, Hishām ibn Ḥakīm, came across a group of Nabataean peasants in Syria who had been made to stand in the sun. He asked why. "They have been detained over the jizya." He protested, and the governor let them go. It happened under the companions' own governors, and it took a protest to stop it.
 
@@ -177,19 +177,19 @@ And this is not just theory. Muḥammad's standing order to his commanders, reco
 
 Islam, or tax and humiliation, or war. And for those who were not offered the tax, only the first and the last.
 
-Here is how that looked in practice. The night before Muḥammad entered Mecca, his old enemy Abū Sufyān, the leader of Mecca, was brought to him. Muḥammad asked whether it was not time for him to accept that he was God's messenger. Abū Sufyān answered honestly: "As for this, by God, there is still something in my soul about it." He still had doubts. Muḥammad's uncle al-ʿAbbās told him:
+Here is how that looked in practice. The night before Muḥammad entered Mecca, his old enemy Abū Sufyān, the leader of Mecca, was brought to him. Muḥammad asked whether it was not time for him to accept that he was God's messenger. Abū Sufyān answered honestly: "As for that, by God, I still have some doubt about it." He still had doubts. Muḥammad's uncle al-ʿAbbās told him:
 
 (ON SCREEN: Ibn Hishām, Sīra)
-"Woe to you! Become Muslim and bear witness that there is no god but God and that Muḥammad is the Messenger of God, before your neck is struck."
+"Woe to you! Become Muslim and bear witness that there is no god but God and that Muḥammad is the Messenger of God, before your head is cut off."
 
 And he did. That is the earliest biography of Muḥammad, not a hostile source.
 
 And how was Mecca taken? Not by fighting only those who fought back. Abū Hurayra, in Ṣaḥīḥ Muslim, says Muḥammad called the Anṣār, pointed at the rabble Quraysh had gathered, and gestured one hand over the other; in another chain of the same report he says: "Mow them down." Abū Hurayra goes on:
 
 (ON SCREEN: Ṣaḥīḥ Muslim)
-"So we set off, and none of us wanted to kill anyone without killing him, and none of them turned anything against us."
+"So we set off, and any one of us who wanted to kill someone killed him, and not one of them put up any resistance."
 
-Abū Sufyān came and said: "Messenger of God, the mass of Quraysh has been made fair game; there is no Quraysh after today." Only then did Muḥammad announce: "Whoever enters the house of Abū Sufyān is safe."
+Abū Sufyān came and said: "Messenger of God, the people of Quraysh have been given over to slaughter; after today there will be no Quraysh." Only then did Muḥammad announce: "Whoever enters the house of Abū Sufyān is safe."
 
 In the year 10, Muḥammad sent Khālid ibn al-Walīd to the tribe of Banū al-Ḥārith at Najrān with these orders:
 
@@ -200,7 +200,7 @@ No jizya offered. The tribe became Muslim.
 And after Muḥammad, when the Muslim armies reached Persia, the envoy Ribʿī ibn ʿĀmir told the Persian commander what the deal was:
 
 (ON SCREEN: al-Ṭabarī, History)
-"Whoever accepts that from us, we accept it from him and turn back from him … **Whoever refuses, we fight him forever until we reach God's promise.**" And God's promise, he explained, is Paradise for whoever dies fighting.
+"Whoever accepts it, we accept it from him and leave him alone … **Whoever refuses, we will fight him for ever, until we attain what God has promised.**" And God's promise, he explained, is Paradise for whoever dies fighting.
 
 So now you see what "no compulsion" means in the tradition: the people allowed to keep their religion are the ones who pay. Who counts as eligible differs between the schools of law. For the Shāfiʿīs and Ḥanbalīs it is Jews, Christians and Zoroastrians only, and every other unbeliever is given Islam or the sword. For the Ḥanafīs it is everyone except the idol-worshippers of Arabia. The Mālikīs are the most lenient here and accept the tax from every unbeliever. But every school has a group, at the very least the apostate, to whom the only offer is Islam or death.
 
@@ -209,16 +209,16 @@ Now, the apologist will say: "But you cannot force faith. Ibn Kathīr said force
 (ON SCREEN: al-Jaṣṣāṣ, Aḥkām al-Qurʾān)
 "They were forced only to profess Islam outwardly, not to believe it."
 
-So "no compulsion" does not mean nobody is forced. It means the sword is aimed at the tongue, not the heart. And the forced profession counts. In the Ḥanafī school, even a protected non-Muslim who is wrongly forced into Islam "is a Muslim outwardly and is not left to return to his religion." The Ḥanbalī jurist Ibn Qudāma is stricter about the protected non-Muslim, but in the same paragraph he allows an enemy unbeliever or an apostate to be told "become Muslim or we will kill you", and counts the result.
+So "no compulsion" does not mean nobody is forced. It means the sword is aimed at the tongue, not the heart. And the forced profession counts. In the Ḥanafī school, even a protected non-Muslim who is wrongly forced into Islam "counts outwardly as a Muslim and is not allowed to go back to his religion." The Ḥanbalī jurist Ibn Qudāma is stricter about the protected non-Muslim, but in the same paragraph he allows an enemy unbeliever or an apostate to be told "become Muslim or we will kill you", and counts the result.
 
 The Mālikī judge Ibn al-ʿArabī goes further. He says the verse is general in negating compulsion *to falsehood*, but:
 
 (ON SCREEN: Ibn al-ʿArabī, Aḥkām al-Qurʾān)
-"As for compulsion by the truth, it is part of the religion."
+"But compulsion to the truth is part of the religion."
 
-And about Muḥammad after he gained power: God "commanded him to call {to Islam} by the sword." And about the converts: "they are taken at first by force"; the sincere belief, he hopes, comes later.
+And about Muḥammad after he gained power: God "commanded him to call {to Islam} by the sword." And about the converts: "at first they are taken by force"; the sincere belief, he hopes, comes later.
 
-"Compulsion by the truth is part of the religion." Remember that sentence. It is the honest version of what the apologists won't say.
+"Compulsion to the truth is part of the religion." Remember that sentence. It is the honest version of what the apologists won't say.
 
 ---
 
@@ -245,7 +245,7 @@ When Mecca was taken, Muḥammad named a few people to be killed "even if they w
 (ON SCREEN: Ibn Hishām, Sīra)
 "The Messenger of God ordered him killed only because he had become Muslim … then apostatised."
 
-He survived only because his foster-brother ʿUthmān hid him and begged for his life. The biography adds, introduced with "they claim", that Muḥammad stayed silent a long time before agreeing, and then told his companions: "I kept silent so that one of you would get up and strike his neck."
+He survived only because his foster-brother ʿUthmān hid him and begged for his life. The biography adds, introduced with "they claim", that Muḥammad stayed silent a long time before agreeing, and then told his companions: "I kept silent so that one of you would get up and cut off his head."
 
 And under ʿAlī, when the tribe of Banū Nājiya rebelled, his commander divided them up: those who had stayed Muslim were spared; those who had left Islam were told to return or be killed. They returned, except one man, and he was beheaded. The Christians among them, who had never been Muslim, were not forced to convert, but they were enslaved, and the commander gave the reason in his own words: "to be a deterrent to the people of the dhimma after them, so that they do not withhold the jizya." ʿAlī's reply: "You did well and acted rightly."
 
@@ -258,14 +258,14 @@ They argue about women, and about how long the apostate is given to repent. Not 
 
 The Ḥanafīs are the school that does not kill the female apostate. Instead, in the words of their jurist al-Kāsānī, "she is forced to Islam; and forcing her to Islam is that she is imprisoned and brought out every day, asked to repent", and sent back, "until she becomes Muslim or dies." Another Ḥanafī report adds thirty-nine lashes each time, and the Ḥanafī commentator Ibn al-Humām admits what that means: "this is killing in effect, because continuous beating leads to it." And al-Kāsānī explains why the man is killed and the woman is not: "killing was legislated only as a means to Islam." A woman, he says, follows her husband in religion anyway, so killing her would not help bring her to Islam. Killing the man does.
 
-The Ḥanafīs are also the school known for accepting an apostate's repentance again and again. But their jurist al-Karkhī sets a limit: after the third time, if he leaves again, he is killed unless he repents on the spot, and even if he repents, the ruler "beats him a painful beating, then imprisons him and does not release him until he sees on him the humility of repentance." He stays in prison until the authorities decide his return to Islam looks sincere enough.
+The Ḥanafīs are also the school known for accepting an apostate's repentance again and again. But their jurist al-Karkhī sets a limit: after the third time, if he leaves again, he is killed unless he repents on the spot, and even if he repents, the ruler "beats him a painful beating, then imprisons him and does not release him until he sees in him the humility of true repentance." He stays in prison until the authorities decide his return to Islam looks sincere enough.
 
 And here is my favourite admission. Ibn Ḥazm belongs to the Ẓāhirī school, the school whose whole identity is reading texts by their plain, literal sense. If any school should take "no compulsion" at face value, it is his. He writes:
 
 (ON SCREEN: Ibn Ḥazm, al-Muḥallā)
-"No one in the whole community has disagreed that this verse is not on its apparent sense, because **the community is agreed on forcing the apostate from his religion**: some say he is forced and not killed, and some say he is forced and killed."
+"No one in the whole community disputes that this verse is not to be taken at face value, because **the community is agreed that the apostate is to be forced out of his new religion**: some say he is forced and not killed, others that he is forced and killed."
 
-"Not on its apparent sense." From the literalists. That is the verse's plain meaning, discarded by the school of plain meanings, because the practice it inherited could not be squared with it.
+"Not to be taken at face value." From the literalists. That is the verse's plain meaning, discarded by the school of plain meanings, because the practice it inherited could not be squared with it.
 
 ---
 
@@ -283,7 +283,7 @@ The **Shāfiʿī** school: "The sound view is that he is killed by a blow of the
 
 The **Ḥanbalī** school: he is called to pray and told, in so many words: "If you pray, we will leave you; if not, we will kill you." He is imprisoned for three days and pressed hard, and then killed by the sword. And for anyone who refuses a religious duty short of the sword, the Ḥanbalī scholars Ibn Taymiyya and Ibn al-Qayyim give the general rule: he "is beaten time after time until he performs it", one day and then the next, "according to what he can bear". And in the school's main position he is killed as an unbeliever: not washed, not prayed over, not buried with Muslims.
 
-And the **Ẓāhirīs**, the literalists again: he is not killed. Instead, he is given ten lashes, and ten more, and ten more, at every prayer time, "until he performs the right of God that is on him or dies." And if he dies, Ibn Ḥazm says, he died by right, and he is a Muslim nonetheless.
+And the **Ẓāhirīs**, the literalists again: he is not killed. Instead, he is given ten lashes, and ten more, and ten more, at every prayer time, "until he does what he owes God, or dies." And if he dies, Ibn Ḥazm says, he died by right, and he is a Muslim nonetheless.
 
 Five schools. Prison, the whip, the stick, the iron spike or the sword. Not one of them leaves a lazy Muslim alone. That is not "no compulsion in religion". That is compulsion in religion, written into the law of every Sunni school.
 
@@ -336,7 +336,7 @@ It means that a Jew, a Christian or a Zoroastrian, after being fought and defeat
 
 Ibn Kathīr's first two sentences are real. They are just not the whole passage. And when apologists quote those two lines and leave out the rest, they are not explaining the tradition. They are hiding it.
 
-In the words of the Mālikī judge Ibn al-ʿArabī: "Compulsion by the truth is part of the religion."
+In the words of the Mālikī judge Ibn al-ʿArabī: "Compulsion to the truth is part of the religion."
 
 And if you think that is only medieval, here is a couplet commonly attributed to Muḥammad's own poet, Ḥassān ibn Thābit, that modern preachers still quote with approval. A Saudi book on "wisdom in calling people to God" uses it in a chapter on why force is used against unbelievers:
 

@@ -1,6 +1,6 @@
 # Sources for the video script
 
-Keyed to the section numbers of [05-video-script.md](05-video-script.md). Every quotation in the script is taken from the research article, where the Arabic, the full passage and its context are given; the "Article" column says where. All Arabic quotations in the article are checked against the OpenITI text by `q.py verify`, and every page link was opened and confirmed. This list can go into the video description as it stands. Rows marked "jizya paper" come from the source archive "The Jizya and Its Ṣaghār in the Sources", and rows marked "apostasy paper" from "Apostasy in Islam: The Forcing of Religion" (entry numbers given).
+Translations in the script are meaning-for-meaning renderings of the Arabic (revision 8); the sheet's short labels may use the earlier literal wording. Keyed to the section numbers of [05-video-script.md](05-video-script.md). Every quotation in the script is taken from the research article, where the Arabic, the full passage and its context are given; the "Article" column says where. All Arabic quotations in the article are checked against the OpenITI text by `q.py verify`, and every page link was opened and confirmed. This list can go into the video description as it stands. Rows marked "jizya paper" come from the source archive "The Jizya and Its Ṣaghār in the Sources", and rows marked "apostasy paper" from "Apostasy in Islam: The Forcing of Religion" (entry numbers given).
 
 Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Tanzil Uthmani text); English is the study's own literal translation. Verse links: quran.com/<sura>/<verse>.
 
@@ -52,7 +52,7 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 | Abū Sufyān: "there is still something in my soul about it"; "Become Muslim … before your neck is struck" | Ibn Hishām, *al-Sīra al-nabawiyya*, ed. al-Saqqā 2/403 · [shamela 23833/1140](https://shamela.ws/book/23833/1140) | 2.3 |
 | Khālid to the Banū l-Ḥārith at Najrān, year 10: "invite them to Islam three [times, or for three days] before fighting them" | Ibn Hishām 2/592 · [shamela 23833/1329](https://shamela.ws/book/23833/1329) | 2.3 |
 | Ribʿī b. ʿĀmir: "Whoever refuses, we fight him forever until we reach God's promise" | al-Ṭabarī, *Tārīkh*, ed. Dār al-Turāth 3/520 · [shamela 9783/1792](https://shamela.ws/book/9783/1792) | 2.6 |
-| Mecca: "Mow them down"; "none of us wanted to kill anyone without killing him, and none of them turned anything against us"; Abū Sufyān: "the mass of Quraysh has been made fair game" (Abū Hurayra) | Muslim no. 1780 · [sunnah.com/muslim:1780a](https://sunnah.com/muslim:1780a) ("Mow them down" is in the second chain, [1780b](https://sunnah.com/muslim:1780b)) | new |
+| Mecca: "Mow them down"; "any one of us who wanted to kill someone killed him, and not one of them put up any resistance"; Abū Sufyān: "the people of Quraysh have been given over to slaughter" (Abū Hurayra) | Muslim no. 1780 · [sunnah.com/muslim:1780a](https://sunnah.com/muslim:1780a) ("Mow them down" is in the second chain, [1780b](https://sunnah.com/muslim:1780b)) | new |
 | *ṣāghirūn*: "humiliated, despised, disgraced … they are abased, small and wretched"; ʿUmar's conditions "for their humiliation, belittling and contempt" | Ibn Kathīr, *Tafsīr* 4/117 · [shamela 23604/1604](https://shamela.ws/book/23604/1604) | new |
 | "taken from them in abasement and humiliation … standing while the one who receives it sits … seized by the collar … shoved on the back of the neck" | al-Zamakhsharī, *al-Kashshāf* 2/263 · [shamela 23627/962](https://shamela.ws/book/23627/962) | new |
 | Ibn ʿAbbās (attributed): "It is taken from him, and his neck is trodden on"; al-Mughīra: "You give it standing while I sit, with the whip over your head" | *Mawsūʿat al-Tafsīr al-Maʾthūr* (modern compilation) 10/337, reports 32114 and 32117 · [shamela 639/6715](https://shamela.ws/book/639/6715). Ibn ʿAbbās's report is cited there from al-Baghawī 4/33 | jizya paper 2.1 |
@@ -69,7 +69,7 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 | "They were forced only to profess Islam outwardly, not to believe it" | al-Jaṣṣāṣ, *Aḥkām al-Qurʾān* 1/549 · [shamela 7370/695](https://shamela.ws/book/7370/695) | 1.4 C |
 | Forced dhimmī "is a Muslim outwardly and is not left to return to his religion" (Ḥanafī) | al-Jaṣṣāṣ 1/549 (same link) | 1.4 C |
 | Ibn Qudāma: forced dhimmī not counted; ḥarbī and apostate may be forced and it counts | Ibn Qudāma, *al-Mughnī* 9/23–24 · [shamela 8463/3937](https://shamela.ws/book/8463/3937) | 4.4 |
-| "As for compulsion by the truth, it is part of the religion" | Ibn al-ʿArabī, *Aḥkām al-Qurʾān* 1/310–311 · [shamela 1464/308](https://shamela.ws/book/1464/308) | 1.4 C |
+| "But compulsion to the truth is part of the religion" | Ibn al-ʿArabī, *Aḥkām al-Qurʾān* 1/310–311 · [shamela 1464/308](https://shamela.ws/book/1464/308) | 1.4 C |
 | "commanded him to call [to Islam] by the sword"; "they are taken at first by force" | Ibn al-ʿArabī 1/311 · [shamela 1464/309](https://shamela.ws/book/1464/309) | 1.4 C |
 
 ## 5. Leaving Islam
@@ -85,7 +85,7 @@ Qur'an verses: Arabic from the standard Madinan muṣḥaf (Ḥafṣ reading, Ta
 | Ḥanafī apostate woman: "forced to Islam … imprisoned and brought out every day … until she becomes Muslim or dies"; al-Karkhī adds lashes each time; "killing was legislated only as a means to Islam" | al-Kāsānī, *Badāʾiʿ al-ṣanāʾiʿ* 7/135 · [shamela 8183/1866](https://shamela.ws/book/8183/1866) | apostasy paper, entry 47 |
 | Thirty-nine lashes daily (al-Ḥasan from Abū Ḥanīfa): "this is killing in effect, because continuous beating leads to it" | Ibn al-Humām, *Fatḥ al-qadīr* 6/71 · [shamela 21744/2645](https://shamela.ws/book/21744/2645) | apostasy paper, entry 49 |
 | al-Karkhī: after the third apostasy, killed unless he repents at once; if he repents, "a painful beating", then prison "until he sees on him the humility of repentance" | Ibn al-Humām, *Fatḥ al-qadīr* 6/70 · [shamela 21744/2644](https://shamela.ws/book/21744/2644) | apostasy paper, entry 54 |
-| "the community is agreed on forcing the apostate from his religion … this verse is not on its apparent sense" | Ibn Ḥazm, *al-Muḥallā* 12/118–119 · [shamela 767/5030](https://shamela.ws/book/767/5030) | 4.6 |
+| "the community is agreed that the apostate is to be forced out of his new religion … this verse is not to be taken at face value" | Ibn Ḥazm, *al-Muḥallā* 12/118–119 · [shamela 767/5030](https://shamela.ws/book/767/5030) | 4.6 |
 
 ## 6. Not praying
 
